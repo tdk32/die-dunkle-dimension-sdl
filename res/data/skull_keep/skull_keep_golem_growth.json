@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "atlas_path": "res://assets/generated/skull_keep/skull_keep_golem_growth.png",
+  "frame_count": 17,
+  "color_index": 12,
+  "guardian_tile": 40,
+  "floor_tile": 11,
+  "golem_tile": 18,
+  "source_reference": "ddd.twnq.prg Z. 410 (Grundbild) und Z. 426-428 (16 Schritte)",
+  "notes": [
+    "Bild 0 ist der Zustand nach Z. 410 -- Kachel 40 traegt die Zeichen der Gangkachel 11 und ist damit unsichtbar; das ist der Endzustand fuer Phantome.",
+    "Bild 16 ist der fertige Golem (Zeichen der Kachel 18) in der Farbe der Kachel 40, nicht in der der Kachel 18.",
+    "Der ausgelieferte Zeichensatz traegt an 235-238 uninitialisierten Speicher; der Atlaseintrag der Kachel 40 zeigt deshalb Rauschen und darf fuer den Waechter nicht benutzt werden."
+  ],
+  "source_hashes": {
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.chrq.prg": "7d8db2af0aee4106b0cb966026455568a842315ac0ebf05571233cd2283fe087"
+  }
+}

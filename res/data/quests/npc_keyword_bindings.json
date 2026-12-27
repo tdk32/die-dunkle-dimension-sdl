@@ -1,0 +1,197 @@
+{
+  "bindings": [
+    {
+      "binding_id": "castle_king_01_mubr",
+      "confidence": "high",
+      "keyword_id": "kw_mubr",
+      "location_id": "castle",
+      "npc_id": "castle_king_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 440, 2000-2030"
+    },
+    {
+      "binding_id": "mubrak_beggar_01_bett",
+      "confidence": "high",
+      "keyword_id": "kw_bett",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_beggar_01",
+      "source_reference": "source/full/ddd.twnj.prg lines 412, 1120-1129"
+    },
+    {
+      "binding_id": "mubrak_beggar_01_floe",
+      "confidence": "high",
+      "keyword_id": "kw_floe",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_beggar_01",
+      "source_reference": "source/full/ddd.twnj.prg lines 423, 1130-1134"
+    },
+    {
+      "binding_id": "mubrak_weaponsmith_01_blas",
+      "confidence": "high",
+      "keyword_id": "kw_blas",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_weaponsmith_01",
+      "source_reference": "source/full/ddd.twnj.prg lines 449, 2200-2230"
+    },
+    {
+      "binding_id": "damraskan_armorer_01_magi",
+      "confidence": "high",
+      "keyword_id": "kw_magi",
+      "location_id": "damraskan",
+      "npc_id": "damraskan_armorer_01",
+      "source_reference": "source/full/ddd.twnh.prg lines 417, 1130-1134"
+    },
+    {
+      "binding_id": "damraskan_armorer_01_held",
+      "confidence": "high",
+      "keyword_id": "kw_held",
+      "location_id": "damraskan",
+      "npc_id": "damraskan_armorer_01",
+      "source_reference": "source/full/ddd.twnh.prg lines 418, 1135-1180"
+    },
+    {
+      "binding_id": "castle_king_01_toch",
+      "confidence": "high",
+      "keyword_id": "kw_toch",
+      "location_id": "castle",
+      "npc_id": "castle_king_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 425, 1113-1114"
+    },
+    {
+      "binding_id": "castle_king_01_abko",
+      "confidence": "high",
+      "keyword_id": "kw_abko",
+      "location_id": "castle",
+      "npc_id": "castle_king_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 426, 1115-1130"
+    },
+    {
+      "binding_id": "castle_queen_01_verz",
+      "confidence": "high",
+      "keyword_id": "kw_verz",
+      "location_id": "castle",
+      "npc_id": "castle_queen_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 430, 1142-1143"
+    },
+    {
+      "binding_id": "castle_queen_01_toch",
+      "confidence": "high",
+      "keyword_id": "kw_toch",
+      "location_id": "castle",
+      "npc_id": "castle_queen_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 431, 1144-1145"
+    },
+    {
+      "binding_id": "castle_queen_01_lott",
+      "confidence": "high",
+      "keyword_id": "kw_lott",
+      "location_id": "castle",
+      "npc_id": "castle_queen_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 432, 1146-1151"
+    },
+    {
+      "binding_id": "castle_queen_01_lind",
+      "confidence": "high",
+      "keyword_id": "kw_lind",
+      "location_id": "castle",
+      "npc_id": "castle_queen_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 433, 1152-1153"
+    },
+    {
+      "binding_id": "castle_queen_01_abko",
+      "confidence": "high",
+      "keyword_id": "kw_abko",
+      "location_id": "castle",
+      "npc_id": "castle_queen_01",
+      "source_reference": "source/full/ddd.twnc.prg lines 434, 1154-1156"
+    },
+    {
+      "binding_id": "gaht_elf_girl_02_elbe",
+      "confidence": "medium",
+      "keyword_id": "kw_elbe",
+      "location_id": "gaht",
+      "npc_id": "gaht_elf_girl_02",
+      "source_reference": "source/full/ddd.twnf.prg lines 412, 1130-1132"
+    },
+    {
+      "binding_id": "gaht_weaponsmith_01_elbe",
+      "confidence": "high",
+      "keyword_id": "kw_elbe",
+      "location_id": "gaht",
+      "npc_id": "gaht_weaponsmith_01",
+      "source_reference": "source/full/ddd.twnf.prg lines 416, 1140-1141"
+    },
+    {
+      "binding_id": "gaht_weaponsmith_01_thyr",
+      "confidence": "high",
+      "keyword_id": "kw_thyr",
+      "location_id": "gaht",
+      "npc_id": "gaht_weaponsmith_01",
+      "source_reference": "source/full/ddd.twnf.prg lines 417, 1144-1153"
+    },
+    {
+      "binding_id": "mubrak_fire_devil_01_eich",
+      "confidence": "high",
+      "keyword_id": "kw_eich",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_fire_devil_01",
+      "source_reference": "source/full/ddd.twnj.prg lines 442, 1210-1212"
+    },
+    {
+      "binding_id": "mubrak_croupier_01_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_01",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_02_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_02",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_03_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_03",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_04_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_04",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_05_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_05",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_06_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_06",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    },
+    {
+      "binding_id": "mubrak_croupier_07_crou",
+      "confidence": "high",
+      "keyword_id": "kw_crou",
+      "location_id": "mubrak",
+      "npc_id": "mubrak_croupier_07",
+      "source_reference": "source/full/ddd.twnj.prg lines 419, 4000"
+    }
+  ],
+  "schema_version": 1
+}

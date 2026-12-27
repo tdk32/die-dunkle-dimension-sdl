@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqxr8m2h4n1k7"]
+
+[ext_resource type="Script" path="res://scripts/dragon_lair/dragon_lair_controller.gd" id="1_dlc01"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_isc01"]
+
+[node name="DragonLair" type="Node2D"]
+script = ExtResource("1_dlc01")
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_isc01")]

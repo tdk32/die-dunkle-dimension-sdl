@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://b0ejp3drra5sg"]
+
+[ext_resource type="Script" uid="uid://bdqvfj1ihmw6u" path="res://scripts/core/boot.gd" id="1_boot"]
+[ext_resource type="PackedScene" path="res://scenes/boot/start_menu.tscn" id="2_menu"]
+
+[node name="Boot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_boot")
+
+[node name="StartMenu" parent="." instance=ExtResource("2_menu")]
+layout_mode = 1
+
+[node name="DebugOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.92)
+
+[node name="DebugLabel" type="Label" parent="DebugOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 8

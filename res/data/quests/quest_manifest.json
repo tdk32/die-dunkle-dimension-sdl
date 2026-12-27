@@ -1,0 +1,113 @@
+{
+  "generated_files": [
+    "keywords.json",
+    "npc_keyword_bindings.json",
+    "world_flags.json",
+    "quest_items.json",
+    "quests.json",
+    "dialogue_rules.json",
+    "quest_manifest.json"
+  ],
+  "notes": [
+    "No absolute paths are stored.",
+    "Implemented end-to-end: king_mubrak_location_reward, mubrak_blasrohr_purchase, damraskan_magic_armor_quiz, gaht_elbenbogen_purchase, mubrak_eichendolch_gift, plus lore-only keywords: six castle king/queen keywords (TOCH/ABKO/VERZ/LIND) and gaht_elf_girl_02 ELBE (no formal quest object -- pure information chain).",
+    "gaht_weaponsmith_01 THYR introduces the generic 'confirm_gates' rule field (sequential yes/no gates before a cost/quiz gate, see KeywordInteractionService) for original flows with more than one confirmation prompt (ddd.twnf.prg lines 1147-1153).",
+    "Other extracted keywords remain analysis data until their conditions and state changes are fully sourced.",
+    "See docs/keyword_classification.json and docs/next_keyword_and_quest_selection.md for the full 151-keyword classification and this milestone's selection rationale."
+  ],
+  "schema_version": 1,
+  "source_hashes": {
+    "manuals/manual.md": {
+      "bytes": 163903,
+      "sha256": "cb841d0e2ccb3682991582fbad9c695ac17959a300b0ade4c3ba477d6ba24a1d"
+    },
+    "manuals/solution.md": {
+      "bytes": 50978,
+      "sha256": "cce13051b48373f4b2ab4268afbfadbbd2b60c23a5c62a5f8e7abcc66c215771"
+    },
+    "reverse-engineering-dschwen/FLAGS.md": {
+      "bytes": 9301,
+      "sha256": "eae540320b1c0992175ff0ed553903ddd631f435eb178acd5ca40303af9f19d6"
+    },
+    "source/full/DDD-Quellcode.bas": {
+      "bytes": 37796,
+      "sha256": "db846b0b1614d392b9bc12265c12f82ae0c89466a1f229be085fccf2458992ad"
+    },
+    "source/full/ddd.code.prg": {
+      "bytes": 2706,
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+    },
+    "source/full/ddd.twna.prg": {
+      "bytes": 27105,
+      "sha256": "323c6827e57956a41f1c52838344b4837ed88ce12e7d4868c983c6a726660b79"
+    },
+    "source/full/ddd.twnb.prg": {
+      "bytes": 7977,
+      "sha256": "a35a4829998fdc95a3b5425979825d06c57f6c3e90c40b311df348c5471c27ac"
+    },
+    "source/full/ddd.twnc.prg": {
+      "bytes": 19851,
+      "sha256": "9d4b7872f2609559c72075bf0514abd9f2a6ec17e3ef99f81f6ea9d2b8dd1e8b"
+    },
+    "source/full/ddd.twnd.prg": {
+      "bytes": 14146,
+      "sha256": "4066564a83ab90b81d1643396b9209932b57b146702fec8e08e96b9b11897d2a"
+    },
+    "source/full/ddd.twne.prg": {
+      "bytes": 14120,
+      "sha256": "d1ce02a279fcbd7c8e692117e92e45579dbf8dde636e2a2f93176ab2e9a0c305"
+    },
+    "source/full/ddd.twnf.prg": {
+      "bytes": 16608,
+      "sha256": "341547434640611c76aa61fcf1976075633fa0c833637f260dccdcb75d605196"
+    },
+    "source/full/ddd.twng.prg": {
+      "bytes": 15647,
+      "sha256": "dca94feb8cf247d1bd59ef15a310a4060135113a31038faf0b18b6bc60ab5205"
+    },
+    "source/full/ddd.twnh.prg": {
+      "bytes": 15531,
+      "sha256": "3907c78f40491966cc66c8219be083740aab3b655122f37b4cab370c46b1a989"
+    },
+    "source/full/ddd.twni.prg": {
+      "bytes": 17599,
+      "sha256": "cce081f8342cf6059b26107d860cc0ba6c9463e5070dcc4390166489c2f027a3"
+    },
+    "source/full/ddd.twnj.prg": {
+      "bytes": 24965,
+      "sha256": "f906764f01e0ed35649ac37a3dc381580a3686917fb102b64b5c3edcb493f3ad"
+    },
+    "source/full/ddd.twnk.prg": {
+      "bytes": 14628,
+      "sha256": "99a005eca8d61b1b9b18b2370d1e7840b12a3ce3f514bd56484beecd746f6195"
+    },
+    "source/full/ddd.twnl.prg": {
+      "bytes": 15516,
+      "sha256": "5490543a826b87156846daee9b0cbd66144ec2bc90ea28a78eaf28b4f0a67a1b"
+    },
+    "source/full/ddd.twnm.prg": {
+      "bytes": 22043,
+      "sha256": "0ad9331305b40c029069ee0ea94f603e75c8babc7d629165c7fa2ddcb60de2c7"
+    },
+    "source/full/ddd.twnn.prg": {
+      "bytes": 15712,
+      "sha256": "1e7cf2b43b39cdfd0d08077bd4217650fd159aa556d17a97513c9346b51b4f22"
+    },
+    "source/full/ddd.twno.prg": {
+      "bytes": 13935,
+      "sha256": "2184b6911b5b65616095daa0950cee9471d9fe69d2db0fcd727cbea3c348ed1b"
+    },
+    "source/full/ddd.twnp.prg": {
+      "bytes": 21881,
+      "sha256": "52f9bbcb62bd7adb3ea7a75b3116cafbbb3fcb7750c38caff24b898c40dcd2ee"
+    },
+    "source/full/ddd.twnq.prg": {
+      "bytes": 18678,
+      "sha256": "1fe54684902746fbb57f22d8ffea5ab8e182f938be0c772d04b28210b5a41e90"
+    },
+    "source/full/ddd.twnr.prg": {
+      "bytes": 3023,
+      "sha256": "e1c62624c5d58de97bdd8f3d12b7042ab4e302f0c6e8a6d6d4ceb3dd6113d228"
+    }
+  }
+}

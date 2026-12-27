@@ -1,0 +1,220 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set player_map_position {"x": 51, "y": 19}
+call travel_state.acquire_vehicle [4,{"x": 51, "y": 19}]
+scene res://scenes/map/world_map.tscn
+wait 60
+shot 0001_start
+key B
+wait 60
+shot 0002_B
+key K
+wait 60
+shot 0003_K
+key Down
+wait 60
+shot 0004_Down
+key Down
+wait 90
+key Down
+wait 12
+key Down
+wait 30
+key Down
+wait 90
+shot 0005_zufall
+key Right
+wait 30
+key Down
+wait 12
+key Left
+wait 30
+key Down
+wait 90
+shot 0006_zufall
+key K
+wait 60
+shot 0007_K
+key Right
+wait 60
+shot 0008_Right
+key Right
+wait 90
+key Down
+wait 30
+key Right
+wait 90
+key Down
+wait 12
+shot 0009_zufall
+key Right
+wait 90
+key Down
+wait 90
+key Left
+wait 90
+key Right
+wait 90
+shot 0010_zufall
+key K
+wait 60
+shot 0011_K
+key Left
+wait 60
+shot 0012_Left
+key Down
+wait 30
+key Down
+wait 12
+key Up
+wait 90
+key Up
+wait 90
+shot 0013_zufall
+key Left
+wait 90
+key Right
+wait 12
+key Down
+wait 30
+key Up
+wait 30
+shot 0014_zufall
+key K
+wait 60
+shot 0015_K
+key Up
+wait 60
+shot 0016_Up
+key Down
+wait 12
+key Left
+wait 12
+key Up
+wait 12
+key Left
+wait 90
+shot 0017_zufall
+key Left
+wait 12
+key Up
+wait 90
+key Left
+wait 12
+key Down
+wait 30
+shot 0018_zufall
+key K
+wait 60
+shot 0019_K
+key Down
+wait 60
+shot 0020_Down
+key Right
+wait 30
+key Left
+wait 30
+key Right
+wait 90
+key Down
+wait 30
+shot 0021_zufall
+key Down
+wait 12
+key Left
+wait 90
+key Left
+wait 30
+key Up
+wait 90
+shot 0022_zufall
+key K
+wait 60
+shot 0023_K
+key Right
+wait 60
+shot 0024_Right
+key Down
+wait 30
+key Left
+wait 90
+key Up
+wait 12
+key Left
+wait 12
+shot 0025_zufall
+key Left
+wait 90
+key Down
+wait 90
+key Up
+wait 30
+key Up
+wait 90
+shot 0026_zufall
+key L
+wait 60
+shot 0027_L
+key B
+wait 60
+shot 0028_B
+key W
+wait 60
+shot 0029_W
+key D
+wait 60
+shot 0030_D
+key R
+wait 60
+shot 0031_R
+key B
+wait 60
+shot 0032_B
+key J
+wait 60
+shot 0033_J
+key Z
+wait 60
+shot 0034_Z
+key A
+wait 60
+shot 0035_A
+key I
+wait 60
+shot 0036_I
+key Space
+wait 60
+shot 0037_Space
+key Q
+wait 60
+shot 0038_Q
+key J
+wait 60
+shot 0039_J
+wait 60
+shot ende
+save 1

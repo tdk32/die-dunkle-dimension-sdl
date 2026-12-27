@@ -1,0 +1,706 @@
+{
+  "converter": {
+    "name": "extract_druid_cottage.py",
+    "version": "2.0.0"
+  },
+  "created_at_utc": "2026-08-07T02:24:45+00:00",
+  "area_id": 1,
+  "map_size": {
+    "width": 11,
+    "height": 11
+  },
+  "tile_size": {
+    "width": 16,
+    "height": 16
+  },
+  "player_start": {
+    "x": 5,
+    "y": 9
+  },
+  "exit": {
+    "x": 5,
+    "y": 10,
+    "leave_condition": "local_y > 9"
+  },
+  "graphic_source_method": "rebuilt_from_charset_and_code_tables",
+  "graphic_source_rationale": "Kacheln werden wie bei Weltkarte und Staedten aus der Tile-zu-4-Zeichen-Tabelle ($C900/$CA00/$CB00/$CC00 in ddd.code.prg) plus dem Area-B-Zeichensatz (ddd.chrb.prg) aufgebaut; die Vordergrundfarbe kommt aus $C800 + tile_id, der Hintergrund ist immer Schwarz (ddd.twnb.prg Z. 1: POKE53281,0). Drei Farbeintraege ueberschreibt der Ortstreiber selbst (ddd.twnb.prg Zeile 2: POKE51211,8:POKE51209,15:POKE51208,12). Das frueher als Farbquelle genutzte Rendering ddd.mapb.png beruecksichtigt diese drei POKEs nicht und zeigt Boden/Wand/Tuer deshalb vertauscht; es dient hier nur noch als Formpruefung. Alle 21 Farbzuordnungen wurden am laufenden C64 (VICE-Farbspeicher $D800, 2026-08-06) gegengeprueft.",
+  "color_tables": {
+    "foreground": "$C800 + tile_id",
+    "characters": {
+      "top_left": "0xC900",
+      "top_right": "0xCA00",
+      "bottom_left": "0xCB00",
+      "bottom_right": "0xCC00"
+    },
+    "background_color_index": 0,
+    "overrides": {
+      "8": 12,
+      "9": 15,
+      "11": 8
+    },
+    "override_source": "ddd.twnb.prg Zeile 2: POKE51211,8:POKE51209,15:POKE51208,12"
+  },
+  "palette_source": "reverse-engineering-dschwen/res/palette.json",
+  "palette_note": "Projektweit einheitliche dschwen-Palette (wie Weltkarte und alle Staedte). Die von VICE tatsaechlich dargestellte Palette ist deutlich heller -- live gemessen: Boden 183,99,30 statt 111,79,37; Aussenbereich 98,213,50 statt 88,141,67; Wand 205,205,205 statt 149,149,149. Ein Wechsel darauf waere eine projektweite Entscheidung und wurde hier bewusst NICHT einseitig fuer diesen einen Ort getroffen.",
+  "sources": {
+    "source/full/ddd.mapb.prg": {
+      "sha256": "8798cf45534cff8e7332aa43433ff6068e6941fcedd8e1053c27866931d53343",
+      "role": "Rohkartenwerte 11x11"
+    },
+    "source/full/ddd.chrb.prg": {
+      "sha256": "1dc54e5a7780e373b9bc572b2d56be68ed89facc32b8da7b61fd6166dc7a07a3",
+      "role": "Area-B-Zeichensatz, Quelle der Glyphen"
+    },
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "role": "Farb- und Zeichentabellen"
+    },
+    "reverse-engineering-dschwen/res/ddd.mapb.png": {
+      "sha256": "3e433846f05fbefd024e761a9e422ecd58199d6806c1c090fe64d31a1ff07195",
+      "role": "Referenz-Rendering, nur noch Formpruefung"
+    }
+  },
+  "raw_map_grid": [
+    [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      3,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      4
+    ],
+    [
+      3,
+      9,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      9,
+      4
+    ],
+    [
+      3,
+      9,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      9,
+      4
+    ],
+    [
+      3,
+      9,
+      11,
+      11,
+      11,
+      71,
+      11,
+      11,
+      11,
+      9,
+      3
+    ],
+    [
+      3,
+      9,
+      11,
+      72,
+      11,
+      11,
+      11,
+      73,
+      11,
+      9,
+      3
+    ],
+    [
+      3,
+      9,
+      11,
+      11,
+      11,
+      75,
+      11,
+      11,
+      11,
+      9,
+      3
+    ],
+    [
+      3,
+      9,
+      74,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      9,
+      3
+    ],
+    [
+      3,
+      9,
+      83,
+      84,
+      11,
+      11,
+      11,
+      74,
+      11,
+      9,
+      3
+    ],
+    [
+      3,
+      9,
+      9,
+      9,
+      9,
+      27,
+      9,
+      9,
+      9,
+      9,
+      3
+    ],
+    [
+      3,
+      3,
+      4,
+      4,
+      3,
+      8,
+      3,
+      4,
+      4,
+      3,
+      3
+    ]
+  ],
+  "tiles": [
+    {
+      "raw_value": 3,
+      "atlas_index": 0,
+      "walkable": true,
+      "category": "exterior_border",
+      "foreground_color_index": 5,
+      "foreground_color_name": "green",
+      "foreground_rgb": [
+        88,
+        141,
+        67
+      ],
+      "table_color_index": 5,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 73,
+        "top_right": 73,
+        "bottom_left": 73,
+        "bottom_right": 73
+      }
+    },
+    {
+      "raw_value": 4,
+      "atlas_index": 1,
+      "walkable": true,
+      "category": "exterior_border",
+      "foreground_color_index": 13,
+      "foreground_color_name": "light green",
+      "foreground_rgb": [
+        154,
+        210,
+        132
+      ],
+      "table_color_index": 13,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 74,
+        "top_right": 75,
+        "bottom_left": 76,
+        "bottom_right": 77
+      }
+    },
+    {
+      "raw_value": 5,
+      "atlas_index": 2,
+      "walkable": true,
+      "category": "exterior_border",
+      "foreground_color_index": 5,
+      "foreground_color_name": "green",
+      "foreground_rgb": [
+        88,
+        141,
+        67
+      ],
+      "table_color_index": 5,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 78,
+        "top_right": 79,
+        "bottom_left": 80,
+        "bottom_right": 81
+      }
+    },
+    {
+      "raw_value": 8,
+      "atlas_index": 3,
+      "walkable": true,
+      "category": "door",
+      "foreground_color_index": 12,
+      "foreground_color_name": "grey",
+      "foreground_rgb": [
+        108,
+        108,
+        108
+      ],
+      "table_color_index": 15,
+      "color_overridden_by_area_driver": true,
+      "character_indices": {
+        "top_left": 82,
+        "top_right": 83,
+        "bottom_left": 84,
+        "bottom_right": 85
+      }
+    },
+    {
+      "raw_value": 9,
+      "atlas_index": 4,
+      "walkable": false,
+      "category": "wall",
+      "foreground_color_index": 15,
+      "foreground_color_name": "light grey",
+      "foreground_rgb": [
+        149,
+        149,
+        149
+      ],
+      "table_color_index": 8,
+      "color_overridden_by_area_driver": true,
+      "character_indices": {
+        "top_left": 86,
+        "top_right": 87,
+        "bottom_left": 88,
+        "bottom_right": 89
+      }
+    },
+    {
+      "raw_value": 11,
+      "atlas_index": 5,
+      "walkable": true,
+      "category": "floor",
+      "foreground_color_index": 8,
+      "foreground_color_name": "orange",
+      "foreground_rgb": [
+        111,
+        79,
+        37
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": true,
+      "character_indices": {
+        "top_left": 94,
+        "top_right": 95,
+        "bottom_left": 96,
+        "bottom_right": 97
+      }
+    },
+    {
+      "raw_value": 27,
+      "atlas_index": 6,
+      "walkable": false,
+      "category": "player_start_marker",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 153,
+        "top_right": 154,
+        "bottom_left": 155,
+        "bottom_right": 156
+      }
+    },
+    {
+      "raw_value": 71,
+      "atlas_index": 7,
+      "walkable": false,
+      "category": "npc_cerfax",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 194,
+        "top_right": 195,
+        "bottom_left": 196,
+        "bottom_right": 197
+      }
+    },
+    {
+      "raw_value": 72,
+      "atlas_index": 8,
+      "walkable": false,
+      "category": "furniture_probable",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 186,
+        "top_right": 187,
+        "bottom_left": 188,
+        "bottom_right": 189
+      }
+    },
+    {
+      "raw_value": 73,
+      "atlas_index": 9,
+      "walkable": false,
+      "category": "furniture_probable",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 190,
+        "top_right": 191,
+        "bottom_left": 192,
+        "bottom_right": 193
+      }
+    },
+    {
+      "raw_value": 74,
+      "atlas_index": 10,
+      "walkable": false,
+      "category": "npc_cat",
+      "foreground_color_index": 15,
+      "foreground_color_name": "light grey",
+      "foreground_rgb": [
+        149,
+        149,
+        149
+      ],
+      "table_color_index": 15,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 198,
+        "top_right": 199,
+        "bottom_left": 200,
+        "bottom_right": 201
+      }
+    },
+    {
+      "raw_value": 75,
+      "atlas_index": 11,
+      "walkable": false,
+      "category": "furniture_probable",
+      "foreground_color_index": 12,
+      "foreground_color_name": "grey",
+      "foreground_rgb": [
+        108,
+        108,
+        108
+      ],
+      "table_color_index": 12,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 202,
+        "top_right": 203,
+        "bottom_left": 204,
+        "bottom_right": 205
+      }
+    },
+    {
+      "raw_value": 76,
+      "atlas_index": 12,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 208,
+        "top_right": 212,
+        "bottom_left": 210,
+        "bottom_right": 214
+      }
+    },
+    {
+      "raw_value": 77,
+      "atlas_index": 13,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 213,
+        "top_right": 252,
+        "bottom_left": 215,
+        "bottom_right": 254
+      }
+    },
+    {
+      "raw_value": 78,
+      "atlas_index": 14,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 253,
+        "top_right": 224,
+        "bottom_left": 255,
+        "bottom_right": 226
+      }
+    },
+    {
+      "raw_value": 79,
+      "atlas_index": 15,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 225,
+        "top_right": 216,
+        "bottom_left": 227,
+        "bottom_right": 218
+      }
+    },
+    {
+      "raw_value": 80,
+      "atlas_index": 16,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 217,
+        "top_right": 212,
+        "bottom_left": 219,
+        "bottom_right": 214
+      }
+    },
+    {
+      "raw_value": 81,
+      "atlas_index": 17,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 213,
+        "top_right": 220,
+        "bottom_left": 215,
+        "bottom_right": 222
+      }
+    },
+    {
+      "raw_value": 82,
+      "atlas_index": 18,
+      "walkable": false,
+      "category": "lettering_segment",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 221,
+        "top_right": 209,
+        "bottom_left": 223,
+        "bottom_right": 211
+      }
+    },
+    {
+      "raw_value": 83,
+      "atlas_index": 19,
+      "walkable": false,
+      "category": "furniture_probable",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 208,
+        "top_right": 206,
+        "bottom_left": 210,
+        "bottom_right": 207
+      }
+    },
+    {
+      "raw_value": 84,
+      "atlas_index": 20,
+      "walkable": false,
+      "category": "furniture_probable",
+      "foreground_color_index": 1,
+      "foreground_color_name": "white",
+      "foreground_rgb": [
+        255,
+        255,
+        255
+      ],
+      "table_color_index": 1,
+      "color_overridden_by_area_driver": false,
+      "character_indices": {
+        "top_left": 206,
+        "top_right": 209,
+        "bottom_left": 207,
+        "bottom_right": 211
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "name": "Cerfax",
+      "raw_tile": 71,
+      "x": 5,
+      "y": 4,
+      "movable": false
+    },
+    {
+      "name": "Katze 1",
+      "raw_tile": 74,
+      "x": 2,
+      "y": 7,
+      "movable": true
+    },
+    {
+      "name": "Katze 2",
+      "raw_tile": 74,
+      "x": 7,
+      "y": 8,
+      "movable": true
+    }
+  ],
+  "known_limitations": [
+    "Bedeutung der Moebel-Rohwerte 72,73,75,83,84 nur optisch erkennbar, nicht textlich belegt (siehe docs/location_entry_analysis.md Abschnitt 16)."
+  ],
+  "generated_files": [
+    "druid_cottage_tiles.png",
+    "druid_cottage_manifest.json",
+    "../../../data/locations/druid_cottage_map.json"
+  ],
+  "validation": {
+    "color_indices": {
+      "checked_tiles": 21,
+      "mismatches": [],
+      "tiles_without_live_reference": [],
+      "color_index_ok": true
+    },
+    "shape_compare": {
+      "generated_size": [
+        176,
+        176
+      ],
+      "reference_size": [
+        176,
+        176
+      ],
+      "geometry_ok": true,
+      "total_pixels": 30976,
+      "identical_pixels": 30976,
+      "different_pixels": 0,
+      "shape_ok": true,
+      "comparison_mode": "ink_mask_only"
+    }
+  }
+}

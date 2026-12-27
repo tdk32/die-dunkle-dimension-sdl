@@ -1,0 +1,296 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.attack 18
+set character.strength 18
+set character.equipped_armor_id 6
+place 13 res://scenes/dragon_lair/dragon_lair.tscn 0 0
+wait 200
+shot 0001_start
+key Space
+wait 250
+shot 0002_Space
+key Space
+wait 250
+shot 0003_Space
+key Space
+wait 250
+shot 0004_Space
+key Space
+wait 250
+shot 0005_Space
+key Space
+wait 250
+shot 0006_Space
+key W
+wait 90
+shot 0007_W
+key R
+wait 90
+shot 0008_R
+key W
+wait 90
+shot 0009_W
+key J
+wait 90
+shot 0010_J
+key Z
+wait 90
+shot 0011_Z
+key B
+wait 90
+shot 0012_B
+key Up
+wait 90
+shot 0013_Up
+key Left
+wait 90
+shot 0014_Left
+key A
+wait 90
+shot 0015_A
+key A
+wait 90
+shot 0016_A
+set character.vitality 300
+key Up
+wait 90
+shot 0017_Up
+key Left
+wait 90
+shot 0018_Left
+key A
+wait 90
+shot 0019_A
+key A
+wait 90
+shot 0020_A
+set character.vitality 300
+key Up
+wait 90
+shot 0021_Up
+key Left
+wait 90
+shot 0022_Left
+key A
+wait 90
+shot 0023_A
+key A
+wait 90
+shot 0024_A
+set character.vitality 300
+key Up
+wait 90
+shot 0025_Up
+key Left
+wait 90
+shot 0026_Left
+key A
+wait 90
+shot 0027_A
+key A
+wait 90
+shot 0028_A
+set character.vitality 300
+key Up
+wait 90
+shot 0029_Up
+key Down
+wait 90
+shot 0030_Down
+key A
+wait 90
+shot 0031_A
+key A
+wait 90
+shot 0032_A
+set character.vitality 300
+key Up
+wait 90
+shot 0033_Up
+key Up
+wait 90
+shot 0034_Up
+key A
+wait 90
+shot 0035_A
+key A
+wait 90
+shot 0036_A
+set character.vitality 300
+key Up
+wait 90
+shot 0037_Up
+key Up
+wait 90
+shot 0038_Up
+key A
+wait 90
+shot 0039_A
+key A
+wait 90
+shot 0040_A
+set character.vitality 300
+key Up
+wait 90
+shot 0041_Up
+key Right
+wait 90
+shot 0042_Right
+key A
+wait 90
+shot 0043_A
+key A
+wait 90
+shot 0044_A
+set character.vitality 300
+key Up
+wait 90
+shot 0045_Up
+key Up
+wait 90
+shot 0046_Up
+key A
+wait 90
+shot 0047_A
+key A
+wait 90
+shot 0048_A
+set character.vitality 300
+key Up
+wait 90
+shot 0049_Up
+key Left
+wait 90
+shot 0050_Left
+key A
+wait 90
+shot 0051_A
+key A
+wait 90
+shot 0052_A
+set character.vitality 300
+key Up
+wait 90
+shot 0053_Up
+key Down
+wait 90
+shot 0054_Down
+key A
+wait 90
+shot 0055_A
+key A
+wait 90
+shot 0056_A
+set character.vitality 300
+key Up
+wait 90
+shot 0057_Up
+key Down
+wait 90
+shot 0058_Down
+key A
+wait 90
+shot 0059_A
+key A
+wait 90
+shot 0060_A
+set character.vitality 300
+key Space
+wait 240
+shot 0061_Space
+key Space
+wait 240
+shot 0062_Space
+key Space
+wait 240
+shot 0063_Space
+key Space
+wait 240
+shot 0064_Space
+key Space
+wait 240
+shot 0065_Space
+key Space
+wait 240
+shot 0066_Space
+key Space
+wait 240
+shot 0067_Space
+key Space
+wait 240
+shot 0068_Space
+key Space
+wait 240
+shot 0069_Space
+key Space
+wait 240
+shot 0070_Space
+key Space
+wait 240
+shot 0071_Space
+key Space
+wait 240
+shot 0072_Space
+key Space
+wait 240
+shot 0073_Space
+key Space
+wait 240
+shot 0074_Space
+key Space
+wait 240
+shot 0075_Space
+key Space
+wait 240
+shot 0076_Space
+key Space
+wait 240
+shot 0077_Space
+key Space
+wait 240
+shot 0078_Space
+key Space
+wait 240
+shot 0079_Space
+key Space
+wait 240
+shot 0080_Space
+key Space
+wait 240
+shot 0081_Space
+key Space
+wait 240
+shot 0082_Space
+key Space
+wait 240
+shot 0083_Space
+key Space
+wait 240
+shot 0084_Space
+wait 60
+shot ende
+save 1

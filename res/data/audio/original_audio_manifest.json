@@ -1,0 +1,45 @@
+{
+  "events": [
+    {
+      "audio_id": "title_theme",
+      "type": "music",
+      "stream_path": "res://assets/audio/original/title_theme.ogg",
+      "loop": true,
+      "volume_db": 0.0,
+      "source": "SID-Musikstueck ab Introphase TITLE_SCREEN, siehe docs/original_boot_intro_audio_inventory.md -- Aufgenommen 2026-09-04 aus dem laufenden Original (VICE 3.10, reSIDfp MOS6581, PAL, 44100 Hz Mono, -soundrecdev wav). Golden-Disk-Linie, Die_dunkle_Dimension.d81, Titelbild (Ritter/Drache) nach LOAD\"*\",8,1:RUN. Ausgeschnitten ist genau EINE Loop-Periode von 34,650 s; die Periode ist per Huellkurven-Autokorrelation bestimmt (Vielfache 34,66/69,32/103,98/138,64/173,30 s) und die Naht liegt auf einem Nulldurchgang (Sprung 0 bei Spitze 11322).",
+      "status": "captured",
+      "loop_seconds": 34.65
+    },
+    {
+      "audio_id": "g64_intro_theme_dsnd",
+      "type": "music",
+      "stream_path": "res://assets/audio/original/g64_intro_theme_dsnd.ogg",
+      "loop": true,
+      "volume_db": 0.0,
+      "source": "Stueck 1 der G64-Introengine (ddd.dsnd, $C000-$CFFE, gestartet mit SYS52224=$CC00 in ddd.dbas Z. 10). Laeuft auf dem Sternenfeldbild ddd.dttl -- live belegt 2026-08-20, siehe docs/g64_intro_scroll_speed_measurement.md Abschnitt 5 -- Neu aufgenommen 2026-12-26 ab dem ersten Ton (VICE 3.10, reSIDfp MOS6581, PAL, 44100 Hz Mono, -sounddev wav), ueber zwei Durchlaeufe. Die Datei beginnt mit dem Stueck; die Schleife springt auf loop_offset_seconds zurueck (40-ms-Ueberblendung, Wellenform dort zu 0,96 gleich). Abweichung Nr. 557.",
+      "status": "captured",
+      "loop_seconds": 125.662,
+      "loop_offset_seconds": 5.62
+    },
+    {
+      "audio_id": "g64_intro_theme_dtun",
+      "type": "music",
+      "stream_path": "res://assets/audio/original/g64_intro_theme_dtun.ogg",
+      "loop": true,
+      "volume_db": 0.0,
+      "source": "Stueck 2 der G64-Introengine (ddd.dtun, $C000-$CFFF, gestartet mit SYS52992=$CF00 in ddd.dbas Z. 30). Laeuft auf dem Drachenbild ddd.titl unter der Laufschrift -- live belegt 2026-08-20, siehe docs/g64_intro_scroll_speed_measurement.md Abschnitt 5 -- Neu aufgenommen 2026-12-26 ab dem ersten Ton (VICE 3.10, reSIDfp MOS6581, PAL, 44100 Hz Mono, -sounddev wav), ueber zwei Durchlaeufe. Die Datei beginnt mit dem Stueck; die Schleife springt auf loop_offset_seconds zurueck (40-ms-Ueberblendung, Wellenform dort zu 0,997 gleich). Abweichung Nr. 557.",
+      "status": "captured",
+      "loop_seconds": 107.280,
+      "loop_offset_seconds": 7.1
+    },
+    {
+      "audio_id": "title_screen_jingle",
+      "type": "music",
+      "stream_path": "res://assets/audio/original/title_screen_jingle.ogg",
+      "loop": false,
+      "volume_db": 0.0,
+      "source": "Stueck 1 von ddd.musc (ddd.intr Z. 515 SYS37925:SYS37700,1), laeuft einmal auf dem Schriftbild 'Ein Fantasy-Rollenspiel'. Aufgenommen 2026-12-26 mit VICE 3.10 (reSIDfp MOS6581, PAL, 44100 Hz Mono, -sounddev wav): ddd.musc im Speicher, SYS37700,1 aus BASIC. Vier Akkorde in 1,6 s, danach klingt es aus; SYS37925 haengt nur den Interrupt aus und laesst den Nachhall stehen.",
+      "status": "captured"
+    }
+  ]
+}

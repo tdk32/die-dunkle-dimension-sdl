@@ -1,0 +1,181 @@
+{
+  "converter": "extract_fire_castle_map.py",
+  "converter_version": "1.0.0",
+  "area_id": 14,
+  "location_id": "fire_castle",
+  "display_name": "Burg Fulgar",
+  "atlas": "assets/generated/fire_castle/fire_castle_tiles.png",
+  "palette": "dschwen",
+  "code_table_patches": {
+    "source": "ddd.twno.prg Z. 11000-11003",
+    "patches": [
+      {
+        "address": 51205,
+        "hex_address": "$C805",
+        "tile_id": 5,
+        "table": "foreground_color",
+        "original_value": 5,
+        "patched_value": 15
+      },
+      {
+        "address": 51206,
+        "hex_address": "$C806",
+        "tile_id": 6,
+        "table": "foreground_color",
+        "original_value": 5,
+        "patched_value": 8
+      },
+      {
+        "address": 51208,
+        "hex_address": "$C808",
+        "tile_id": 8,
+        "table": "foreground_color",
+        "original_value": 15,
+        "patched_value": 12
+      },
+      {
+        "address": 51209,
+        "hex_address": "$C809",
+        "tile_id": 9,
+        "table": "foreground_color",
+        "original_value": 8,
+        "patched_value": 15
+      },
+      {
+        "address": 51211,
+        "hex_address": "$C80B",
+        "tile_id": 11,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 2
+      },
+      {
+        "address": 51212,
+        "hex_address": "$C80C",
+        "tile_id": 12,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 7
+      },
+      {
+        "address": 51215,
+        "hex_address": "$C80F",
+        "tile_id": 15,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 8
+      },
+      {
+        "address": 51216,
+        "hex_address": "$C810",
+        "tile_id": 16,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 10
+      },
+      {
+        "address": 51217,
+        "hex_address": "$C811",
+        "tile_id": 17,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 10
+      },
+      {
+        "address": 51221,
+        "hex_address": "$C815",
+        "tile_id": 21,
+        "table": "foreground_color",
+        "original_value": 7,
+        "patched_value": 10
+      },
+      {
+        "address": 51222,
+        "hex_address": "$C816",
+        "tile_id": 22,
+        "table": "foreground_color",
+        "original_value": 14,
+        "patched_value": 10
+      },
+      {
+        "address": 51223,
+        "hex_address": "$C817",
+        "tile_id": 23,
+        "table": "foreground_color",
+        "original_value": 10,
+        "patched_value": 15
+      },
+      {
+        "address": 51226,
+        "hex_address": "$C81A",
+        "tile_id": 26,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 10
+      },
+      {
+        "address": 51228,
+        "hex_address": "$C81C",
+        "tile_id": 28,
+        "table": "foreground_color",
+        "original_value": 15,
+        "patched_value": 2
+      },
+      {
+        "address": 51230,
+        "hex_address": "$C81E",
+        "tile_id": 30,
+        "table": "foreground_color",
+        "original_value": 1,
+        "patched_value": 2
+      },
+      {
+        "address": 51313,
+        "hex_address": "$C871",
+        "tile_id": 113,
+        "table": "foreground_color",
+        "original_value": 8,
+        "patched_value": 10
+      },
+      {
+        "address": 51561,
+        "hex_address": "$C969",
+        "tile_id": 105,
+        "table": "char_top_left",
+        "original_value": 181,
+        "patched_value": 184
+      },
+      {
+        "address": 51817,
+        "hex_address": "$CA69",
+        "tile_id": 105,
+        "table": "char_top_right",
+        "original_value": 181,
+        "patched_value": 184
+      },
+      {
+        "address": 52073,
+        "hex_address": "$CB69",
+        "tile_id": 105,
+        "table": "char_bottom_left",
+        "original_value": 32,
+        "patched_value": 185
+      },
+      {
+        "address": 52329,
+        "hex_address": "$CC69",
+        "tile_id": 105,
+        "table": "char_bottom_right",
+        "original_value": 32,
+        "patched_value": 185
+      }
+    ]
+  },
+  "sources": {
+    "source/full/ddd.mapo.prg": "e13fe2b57573060e1b7e30e814c28e8e030a4c7856f95c7471df685ff6718ac5",
+    "source/full/ddd.chro.prg": "da516653edcbeb54e5265839169e4e52a0ecbe2cb7f0387f81b52fcaa110bc86",
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.twno.prg": "2184b6911b5b65616095daa0950cee9471d9fe69d2db0fcd727cbea3c348ed1b"
+  },
+  "analysis": "docs/fire_castle_analysis.md"
+}

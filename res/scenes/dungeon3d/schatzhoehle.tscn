@@ -1,0 +1,51 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/dungeon3d/dungeon_3d_controller.gd" id="1_ctrl"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_screen"]
+[ext_resource type="Script" path="res://scripts/dungeon3d/dungeon_3d_view.gd" id="3_view"]
+[ext_resource type="Script" path="res://scripts/dungeon3d/dungeon_camera_motion_controller.gd" id="4_camera"]
+
+[sub_resource type="Environment" id="Environment_dungeon"]
+background_mode = 1
+background_color = Color(0.03, 0.03, 0.05, 1)
+ambient_light_source = 1
+tonemap_mode = 0
+glow_enabled = false
+
+[node name="Schatzhoehle" type="Node2D"]
+script = ExtResource("1_ctrl")
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_screen")]
+
+[node name="ViewportContainer" type="SubViewportContainer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 184.0
+offset_bottom = 184.0
+stretch = true
+texture_filter = 1
+
+[node name="SubViewport" type="SubViewport" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer"]
+handle_input_locally = false
+size = Vector2i(176, 176)
+
+[node name="Dungeon3DView" type="Node3D" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport"]
+script = ExtResource("3_view")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport/Dungeon3DView"]
+environment = SubResource("Environment_dungeon")
+
+[node name="GeometryRoot" type="Node3D" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport/Dungeon3DView"]
+
+[node name="DungeonCameraMotionController" type="Node3D" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport/Dungeon3DView"]
+script = ExtResource("4_camera")
+
+[node name="Camera3D" type="Camera3D" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport/Dungeon3DView/DungeonCameraMotionController"]
+current = true
+fov = 80.0
+
+[node name="StampView" type="TextureRect" parent="IngameScreen/ContentRoot/GameViewportContainer/ViewportContainer/SubViewport/Dungeon3DView"]
+offset_right = 176.0
+offset_bottom = 176.0
+texture_filter = 1
+stretch_mode = 1

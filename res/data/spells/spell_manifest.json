@@ -1,0 +1,36 @@
+{
+  "converter": {
+    "name": "extract_spell_data.py",
+    "version": "1.0.0"
+  },
+  "analysis_source": "docs/combat_magic_analysis.md",
+  "sources": {
+    "source/full/DDD-Quellcode.bas": {
+      "sha256": "db846b0b1614d392b9bc12265c12f82ae0c89466a1f229be085fccf2458992ad"
+    }
+  },
+  "basic_line_ranges": "Z. 291-388 (Zaubermenue, alle 16 Spielerzauber), Z. 163/218-224 (Gegner-Betaeubungszauber)",
+  "spell_count": 17,
+  "player_spell_count": 16,
+  "enemy_spell_count": 1,
+  "categories": [
+    "gegnerzauber",
+    "schwarze_magie",
+    "weisse_magie"
+  ],
+  "spell_ids_unique": true,
+  "output_sha256": {
+    "combat_spells.json": "7c93d70f53c0fc144d39fc5fe54669b5d82cbdab0cdd4a99abb8e59fba8aeeec"
+  },
+  "output_sha256_note": "Nachgezogen am 2026-08-22 (Abweichung Nr. 159). Der alte Wert 2eed68fa... stammte vom Bautag. Am 2026-08-21 hat Abweichung Nr. 136 in combat_spells.json die ASCII-Umschrift des Anzeigenamens von Zauber 16 durch die Umlautfassung ersetzt (BETAEUBUNG -> BETÄUBUNG), ohne das Manifest mitzuziehen. Geprueft von tools/verify_manifest_hashes.py und tests/test_manifest_hashes.gd. Erneut nachgezogen am 2026-08-27 (Abweichung Nr. 210.2): der source_reference von Zauber 16 traegt jetzt die Anmerkung, dass sein display_name eine interne Portbezeichnung ohne Originalentsprechung ist. Derselbe Fehlerweg wie 2026-08-22 -- wer combat_spells.json anfasst, zieht diesen Hash mit. Erneut nachgezogen am 2026-09-05 (Abweichung Nr. 259): Zauber 15 (TODESBLITZ) hat maximum_range 1 statt -1 bekommen. Und noch einmal am selben Tag (Abweichung Nr. 260): alle Zauber tragen jetzt projectile_color_index, die sechs fliegenden dazu ihre Markerkachel in projectile_graphic_id. Nr. 528: auch Zauber 8 (TOTENBANN) traegt seine Markerkachel 23 in Gelb (twna Z. 333).",
+  "generated_files": [
+    "combat_spells.json"
+  ],
+  "originality_status": "Keine Binaertabelle im Original vorhanden -- alle Werte sind woertliche BASIC-Literale aus source/full/DDD-Quellcode.bas Z. 291-388, transkribiert mit Quellenverweis je Zauber (siehe docs/combat_magic_analysis.md Abschnitt 12).",
+  "known_uncertainties": [
+    "GEKLAERT (2026-08-15, Nr. 66; stand hier als 'reine Aussenweltzauber und in dieser Aufgabenstufe nicht implementiert'): MAG. LICHT (id 1) und BANNBRECHER (id 5) sind gebaut -- effect_type 'magic_light' bzw. 'bannbrecher', ausgefuehrt von NonCombatSpellController/BannbrecherEffectService. Astralkosten 2 bzw. 30 aus der Lehrer-DATA-Tabelle. context=non_combat_only bleibt richtig (kein Kampfeinsatz).",
+    "GEKLAERT (2026-08-15, Nr. 66; stand hier als 'heilt automatisch den maximal moeglichen Betrag ... ohne eigene Zifferneingabe-UI'): WUNDERHEILUNG (id 4) fragt die Menge inzwischen ab -- CombatState._awaiting_variable_amount / CombatActionResult.awaiting_variable_amount, Eingabe in CombatFieldController und CityController, Wert auf 0-999 geklemmt (spell_casting_service.gd Z. 299-300).",
+    "GEKLAERT (2026-08-15, Nr. 66; stand hier als 'nicht Teil des Datenmodells'): das Ingredienzien-/Zutatensystem ist gebaut -- IngredientCatalog/IngredientService und CharacterData.has_ingredients()/consume_ingredients(), Testsuite ingredient_service.",
+    "GEKLAERT (Nr. 260/528; stand hier als 'bleibt fuer alle Zauber -1'): projectile_graphic_id traegt die Markerkachel der fliegenden und der Flaechenzauber; -1 heisst ohne Zeichen."
+  ]
+}

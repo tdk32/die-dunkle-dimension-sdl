@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "source_reference": "source/full/ddd.twna.prg Z. 540-580 (Weltkarte Z. 26, Taktikkampf Z. 84); source/full/ddd.twnm.prg und ddd.twnp.prg Z. 14000-14182/14900-14956 (Ego-3D-Dungeon, Z. 142/1140/5628). Beide Fassungen byteweise aus dem PRG gelesen, siehe docs/inventory_overview_pages_analysis.md.",
+  "note": "Die Seitenreihenfolge ist die Druckreihenfolge des Originals. Jede Seite endet auf POKE198,0:WAIT198,1 -- genau EIN Tastendruck je Seite. Ueberschrift steht auf Bildschirmzeile 1 (I=2), der erste Eintrag auf Zeile 3 (I=4); dazwischen bleibt Zeile 2 leer.",
+  "screen": {
+    "first_body_row": 1,
+    "last_body_row": 10,
+    "columns": 15,
+    "note": "GOSUB567/14900 loescht I=2..11, also die Bildschirmzeilen 1 bis 10, je 15 Zeichen ab Spalte 24. Die Namenszeile (Zeile 0) bleibt stehen."
+  },
+  "variants": {
+    "world": {
+      "driver": "ddd.twna.prg",
+      "entry_lines": "Z. 26 (Weltkarte, GOSUB540:GOTO4) und Z. 84 (Taktikkampf, GOSUB540:GOTO153)",
+      "return_line": "Z. 566 GOTO475 -- voller Neuaufbau des Statuskastens"
+    },
+    "dungeon": {
+      "driver": "ddd.twnm.prg / ddd.twnp.prg",
+      "entry_lines": "Z. 142 (Erkundung), Z. 1140 (Dungeonkampf), Z. 5628 (nur twnp)",
+      "return_line": "Z. 14182 GOTO11110"
+    }
+  },
+  "pages": [
+    {
+      "page_id": "worn_summary",
+      "kind": "worn_summary",
+      "source_lines": "twna Z. 569-580 / twnm Z. 14920-14956"
+    },
+    {
+      "page_id": "one_handed_weapons",
+      "kind": "equipment_range",
+      "catalog": "weapon",
+      "title": "EINHANDWAFFEN:",
+      "first_index": 0,
+      "last_index": 6,
+      "always_listed_index": 0,
+      "letter_prefix": true,
+      "source_lines": "twna Z. 540 / twnm Z. 14000-14010"
+    },
+    {
+      "page_id": "two_handed_weapons",
+      "kind": "equipment_range",
+      "catalog": "weapon",
+      "title": "ZWEIHANDWAFFEN:",
+      "first_index": 7,
+      "last_index": 10,
+      "always_listed_index": -1,
+      "letter_prefix": true,
+      "source_lines": "twna Z. 541 / twnm Z. 14020-14030"
+    },
+    {
+      "page_id": "ranged_weapons",
+      "kind": "equipment_range",
+      "catalog": "weapon",
+      "title": "FERNWAFFEN:",
+      "first_index": 11,
+      "last_index": 15,
+      "always_listed_index": -1,
+      "letter_prefix": true,
+      "source_lines": "twna Z. 542 / twnm Z. 14040-14050"
+    },
+    {
+      "page_id": "magic_weapons",
+      "kind": "equipment_range",
+      "catalog": "weapon",
+      "title": "MAGISCHE WAFFEN",
+      "first_index": 16,
+      "last_index": 18,
+      "always_listed_index": -1,
+      "letter_prefix": true,
+      "source_lines": "twna Z. 543 / twnm Z. 14060-14070",
+      "note": "EINZIGE Ueberschrift OHNE Doppelpunkt -- byteweise geprueft in twna (@23969) und twnm (@18944)."
+    },
+    {
+      "page_id": "armor",
+      "kind": "equipment_range",
+      "catalog": "armor",
+      "title": "RÜSTUNGEN:",
+      "first_index": 0,
+      "last_index": 6,
+      "always_listed_index": 0,
+      "letter_prefix": true,
+      "source_lines": "twna Z. 544 / twnm Z. 14072-14074",
+      "note": "Original FORJ=19TO25 mit CHR$(J+46); der Katalogindex dieses Ports ist bereits 0-basiert (0 = KLEIDUNG), der Buchstabe damit chr(65+Index) wie bei den Waffen."
+    },
+    {
+      "page_id": "shields",
+      "kind": "equipment_range",
+      "catalog": "shield",
+      "title": "SCHILDE:",
+      "first_index": 0,
+      "last_index": 1,
+      "always_listed_index": -1,
+      "letter_prefix": false,
+      "source_lines": "twna Z. 545 / twnm Z. 14076-14078",
+      "note": "EINZIGE Ausruestungsseite OHNE Buchstabenpraefix: Z. 545 druckt nur PRINTW$(J)."
+    },
+    {
+      "page_id": "white_magic",
+      "kind": "spell_range",
+      "title": "WEISSE MAGIE:",
+      "first_spell_id": 1,
+      "last_spell_id": 8,
+      "source_lines": "twna Z. 546 / twnm Z. 14080-14090",
+      "note": "Original FORJ=0TO7 ueber PEEK(49304+J) und Z$(J); Zauber-ID dieses Ports ist J+1."
+    },
+    {
+      "page_id": "black_magic",
+      "kind": "spell_range",
+      "title": "SCHWARZE MAGIE:",
+      "first_spell_id": 9,
+      "last_spell_id": 16,
+      "source_lines": "twna Z. 547 / twnm Z. 14100-14110"
+    },
+    {
+      "page_id": "ingredients",
+      "kind": "ingredient_list",
+      "title": "INGREDIENZEN:",
+      "title_dungeon": "INGREDENZIEN:",
+      "source_lines": "twna Z. 548 / twnm Z. 14120-14132",
+      "note": "Die Dungeonfassung schreibt den Titel mit vertauschten Buchstaben (INGREDENZIEN statt INGREDIENZEN) -- byteweise geprueft: twna @24482 'INGREDIENZEN:', twnm @19504 und twnp @19326 'INGREDENZIEN:'. NICHT zu verwechseln mit der hellroten Sperrmeldung 'INGREDENZIEN!' des Zaubermenues, die in ALLEN drei Treibern so geschrieben ist."
+    },
+    {
+      "page_id": "misc",
+      "kind": "misc_list",
+      "title": "SONSTIGES:",
+      "source_lines": "twna Z. 548-565 / twnm Z. 14140-14180",
+      "entries": [
+        {
+          "entry_id": "crystal_shard",
+          "label": "SPLITTER",
+          "source_address": 49351,
+          "quest_item_id": "crystal_shard",
+          "skips_next_entry": true,
+          "note": "Z. 549 endet auf GOTO552 statt GOTO550 (twnm Z. 14152 GOTO14155 statt GOTO14153) und ueberspringt damit die Drachenkrallen-Pruefung vollstaendig. Originalverhalten, bewusst nachgebaut -- siehe docs/port_vs_original_deviations.md Nr. 46."
+        },
+        {
+          "entry_id": "dragon_claw",
+          "label": "DRACHENKRALLE",
+          "source_address": 49358,
+          "flag_id": "original_49358_dragon_claw_obtained_from_princess",
+          "quest_item_id": "dragon_claw"
+        },
+        {
+          "entry_id": "glass_flute",
+          "label": "GLASFLÖTE",
+          "source_address": 49350,
+          "flag_id": "original_49350_glass_flute_obtained",
+          "quest_item_id": "glass_flute"
+        },
+        {
+          "entry_id": "fire_ring",
+          "label": "FEUERRING",
+          "source_address": 49348,
+          "flag_id": "original_49348_feuerring_obtained"
+        },
+        {
+          "entry_id": "oak_dagger",
+          "label": "EICHENDOLCH",
+          "source_address": 49349,
+          "flag_id": "original_49349_eichendolch_obtained",
+          "quest_item_id": "eichendolch"
+        },
+        {
+          "entry_id": "compass",
+          "label": "KOMPASS",
+          "source_address": 49354,
+          "flag_id": "original_49354_kompass_obtained"
+        },
+        {
+          "entry_id": "sextant",
+          "label": "SEXTANT",
+          "source_address": 49347,
+          "flag_id": "original_49347_sextant_obtained"
+        },
+        {
+          "entry_id": "lamp",
+          "label": "LAMPE",
+          "source_address": 49355,
+          "flag_id": "original_49355_lampe_obtained"
+        },
+        {
+          "entry_id": "torches",
+          "label": "FACKELN",
+          "source_address": 49356,
+          "flag_id": "original_49356_fackel_count",
+          "counted": true,
+          "note": "Z. 565 druckt MID$(STR$(PEEK(49356)),2)\" FACKELN\" -- die Anzahl OHNE fuehrende Null, anders als die Ingredienzenmengen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "schema_version": 1,
+  "captured": "2026-08-04",
+  "source": "VICE-Live-Emulator (vice-mcp), Disk ddd.d81, geladener Spielstand DDD.SAVE (Charakter KARLOS, Testwerte 99/99/99/99/99/99, Region Druidenhuette/Feuerechse)",
+  "note_on_scope": "Bewusst reduzierter Umfang (Nutzervorgabe: Anzahl der erfassten Kampfzustaende nicht uebertreiben). Zwei Referenzrahmen statt der vollen 16-Zustands-Liste aus der Aufgabenstellung -- ausreichend, um die Pixelvergleichs-Tools (tools/compare_combat_reference_frames.py etc.) end-to-end zu verifizieren. Weitere Zustaende (Fernkampf, Magie, Sieg, Tod) folgen in einer Folgesitzung nach demselben Schema.",
+  "screen_size_px": [
+    320,
+    200
+  ],
+  "combat_field": {
+    "origin_px": [
+      8,
+      8
+    ],
+    "size_px": [
+      176,
+      176
+    ],
+    "grid": [
+      11,
+      11
+    ],
+    "tile_size_px": [
+      16,
+      16
+    ],
+    "buffer_base_address": "$0340",
+    "buffer_base_decimal": 832,
+    "buffer_row_stride": 11,
+    "source_doc": "docs/combat_screen_analysis.md Abschnitt 3 (Q1-Q6, CONFIRMED)"
+  },
+  "frames": [
+    {
+      "id": "combat_start_enemy_near",
+      "description": "Kampfbeginn/laufender Kampf: Spieler (Feuerechse-Reittier, Zeichen $1B) neben einem Gegner (Zeichen $33) auf Waldterrain. Statuspanel zeigt Testcharakter, Meldungsfenster zeigt 'WARTET'-Zyklen und 'DU PARIERST.' (Spieler pariert Gegnerangriff).",
+      "screenshot": "combat_start_enemy_near.png",
+      "screenshot_sha256": "d09a049910b82c0606bbf9ad58d7a41e69e1a26ae163412faf716a80e4f93743",
+      "tile_buffer_hex": "0303030303030303030303030303030303030303030303031803030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303040303030303030303030303030303030418030303031B330303030303030303030303030303030303030303030303180303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 18 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 04 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 04",
+        "18 03 03 03 03 1B 33 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 18 03 03"
+      ],
+      "character_stats": {
+        "vitality_current": 734,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "gold": 9999,
+        "transport_mode": 5,
+        "transport_mode_label": "Feuerechse"
+      },
+      "message_log_excerpt": [
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET...",
+        "..."
+      ],
+      "notes": "Zeichen $1B (27) liegt im dokumentierten Spieler-/Transport-Bereich 26-31 (docs/combat_screen_analysis.md Z. 33) -- passt zur Feuerechse als Reittier. Zeichen $33 (51) ist der einzige vom Waldhintergrund ($03) abweichende Wert neben dem Spieler -- vermutlich der Gegner, aber NICHT abschliessend pixelgenau verifiziert (Screenshot zeigt bei dieser Aufloesung keine eindeutig unterscheidbare zweite Figur neben dem Spieler-Icon). Als offene Frage dokumentiert, nicht als gesichert behauptet."
+    },
+    {
+      "id": "combat_after_attack_sequence",
+      "description": "Nach Eingabe der Original-Angriffssequenz 'A' + Richtungstaste (docs/combat_turn_system_analysis.md Z. 199-201): Spieler-Icon weiterhin sichtbar, Gegner-Icon im Screenshot nicht mehr klar erkennbar. Tile-Puffer zeigt am selben Feld weiterhin den Wert $33 (unveraendert) -- nur das Spieler-eigene Zeichen wechselte von $1B auf $15.",
+      "screenshot": "combat_after_attack_sequence.png",
+      "screenshot_sha256": "c6932405b25b048571c670bcf9105a60e83f11af7946875bba54606483e10476",
+      "tile_buffer_hex": "03030303030303030303030303030303030303030303030318030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030403030303030303030303030303030304180303030315330303030303030303030303030303030303030303030303180303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 18 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 04 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 04",
+        "18 03 03 03 03 15 33 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 18 03 03"
+      ],
+      "character_stats": {
+        "vitality_current": 734,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "gold": 9999,
+        "transport_mode": 5,
+        "transport_mode_label": "Feuerechse"
+      },
+      "notes": "KORRIGIERT per Pixelvergleich (tools/generate_combat_visual_diff.py, siehe docs/combat_visual_reference_capture_2026-08-04.md): Der Diff gegen combat_start_enemy_near zeigt 1072/64000 abweichende Pixel, ALLE ausschliesslich im Meldungsfenster (Textzeilen scrollen, 'DU PARIERST.' wird sichtbar) und einem einzelnen Statussymbol oben rechts (vermutlich Blink-/Cursor-Animation) -- der komplette Kampf-Viewport-Bereich (Spieler-/Gegner-Kacheln) ist PIXELIDENTISCH zwischen beiden Aufnahmen. Die anfaengliche Vermutung ('Gegner evtl. besiegt, da $1B auf $15 wechselte') ist damit WIDERLEGT: kein sichtbarer Kill in diesem Fenster, $1B/$15 haben keine unterscheidbare visuelle Auswirkung im gerenderten Bild (evtl. reine interne Buchhaltung ohne eigenes Zeichen, oder ausserhalb des sichtbaren 320x200-Bereichs). Lehrbeispiel dafuer, warum Speicher-Interpretation IMMER gegen den tatsaechlichen Pixelvergleich gegengeprueft werden muss, bevor sie als Tatsachenbehauptung in eine Analyse uebernommen wird."
+    },
+    {
+      "id": "combat_sandviper_ranged_state",
+      "description": "Neuer, unabhaengiger Live-Kampf (Folgesitzung, eigener vom Nutzer vorbereiteter Spielstand): Charakter KARLOS kaempft gegen eine SANDVIPER auf Grasland/Wuestenterrain, Gegner noch auf Distanz (nicht im Nahkampf-Nachbarfeld). Meldungsfenster zeigt 'WARTET...'/'DU PARIERST.'-Zyklen und 'SANDVIPER HAT DICH SEHR SCHWACH GETROFFEN!'. LOEST die in den beiden vorherigen Rahmen offene Tile-Identitaetsfrage: Spieler- und Gegnerzeichen sind hier eindeutig UNTERSCHIEDLICH und raeumlich getrennt (nicht wie zuvor benachbart), was die Zuordnung eindeutig macht.",
+      "screenshot": "combat_sandviper_ranged_state.png",
+      "screenshot_sha256": "46414784ccd991a70ed2c0688edd99a6976697255bffcdd9a98f1bab493885c6",
+      "tile_buffer_hex": "03030303030303030303030303030303030303030303030318030303030303040303030303030303030303030318030303030303030303030303030303030303040303030303030303030303030303030303032D030303030303031B0303030303030303030303030303030303030303030303030303030303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 18 03 03 03 03 03 03 04 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 18 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 04 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 2D 03 03 03 03",
+        "03 03 03 1B 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 732,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 9999,
+        "food_supply": 87
+      },
+      "message_log_excerpt": [
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET...",
+        "SANDVIPER HAT DICH SEHR SCHWACH GETROFFEN!"
+      ],
+      "notes": "AUFGELOEST (siehe docs/combat_tile_identity_analysis.md): Zeichen $1B (27, Position Reihe8/Spalte3) = SPIELER, CONFIRMED durch DDD-Quellcode.bas Z. 69 (POKEP,27) -- Spieler wird im Kampf IMMER als Tile 27 dargestellt, unabhaengig vom Transportmodus (hier ohne Reittier, anders als in combat_start_enemy_near mit Feuerechse, trotzdem identisches Tile 27 -- bestaetigt zusaetzlich, dass Transportmodus im Kampf keine Rolle spielt). Zeichen $2D (45, Position Reihe7/Spalte6) = GEGNER SANDVIPER, CONFIRMED durch docs/combat_screen_analysis.md Abschnitt 8.2 Zeile 'M(I)=13 -> Tile 45 -> SANDVIPER' UND durch woertliche Uebereinstimmung mit der live sichtbaren Kampfmeldung 'SANDVIPER HAT DICH...GETROFFEN'. Zeichen $18 (24) und $04 an mehreren fixen Positionen = Terrain-Deko (Buesche/Objekte), unveraendert gegenueber den beiden vorherigen Rahmen -- keine Akteure. Spieler und Gegner liegen hier NICHT auf Nachbarfeldern (anders als in den beiden ersten Rahmen), was die Trennung von Terrain-Deko und Akteuren zusaetzlich absichert."
+    },
+    {
+      "id": "combat_raeuber_melee_state",
+      "description": "Dritter, ebenfalls unabhaengiger Live-Kampf (direkt im Anschluss an combat_sandviper_ranged_state, selbe fortlaufende Spielsitzung, neuer Zufallskampf nach Weiterlaufen OSTEN/NORDEN): Charakter KARLOS kaempft gegen einen RAEUBER, diesmal auf direkt benachbartem Feld (Nahkampfreichweite). Meldungsfenster zeigt 'RAEUBER HAT DICH SEHR SCHWACH GETROFFEN!' sowie 'WARTET...'/'DU PARIERST.'-Zyklen.",
+      "screenshot": "combat_raeuber_melee_state.png",
+      "screenshot_sha256": "ab7395665ba40cc001c79737173d6cc4e17318eb28108ebbd2fe6ad0fc3ec9fc",
+      "tile_buffer_hex": "03030303030303030303030303030303180303030303030304030303030303030303030303030303030303030303180303030303030303030303030303034203030303030403030303150303030303030303030303030303030303030303030303030303030303030303030303030303030303180303030303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 18 03 03 03 03 03",
+        "03 03 04 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 18 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 42 03 03 03",
+        "03 03 04 03 03 03 03 15 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 18 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 714,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 9999,
+        "food_supply": 87
+      },
+      "message_log_excerpt": [
+        "RAEUBER HAT DICH SEHR SCHWACH GETROFFEN!",
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET...",
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET..."
+      ],
+      "notes": "WICHTIGER ZUSATZBEFUND: Gegner-Tile $42 (66, Reihe5/Spalte7) = CONFIRMED RAEUBER durch docs/combat_screen_analysis.md Abschnitt 8.2 Zeile 'M(I)=34 -> Tile 66 -> RAEUBER' UND woertliche Uebereinstimmung mit der Live-Kampfmeldung -- zweite unabhaengige Bestaetigung der Formel Gegner-Tile=M(I)+32 nach der SANDVIPER in combat_sandviper_ranged_state. Spieler-Tile hier $15 (21, Reihe6/Spalte7, direkt unter dem Gegner) statt $1B -- $1B kommt in diesem gesamten Puffer NICHT vor. Das LOEST die aus den Vorsitzungen offene $15-Frage: $15 ist eine ALTERNATIVE SPIELERDARSTELLUNG (nicht Terrain, nicht Gegner), die auftritt, wenn der Kampf bereits mehrere Runden/Aktionen durchlaufen hat (deckt sich mit der Vorsitzungs-Beobachtung, dass $1B nach einer Angriffseingabe zu $15 wechselte, ohne dass sich das sichtbare Bild im Kampf-Viewport unterschied -- beide Zeichen sind demnach visuell/funktional gleichwertige Spielerdarstellungen, vermutlich zwei Zeichensatz-Slots mit identischer oder sehr aehnlicher Bitmap). Kein Blocker mehr fuer den Pixelvergleich. KORREKTUR (spaeter in derselben Sitzung, siehe docs/combat_tile_identity_analysis.md Abschnitt 4.4): $15 ist keine eigene Spielerdarstellung, sondern derselbe Angriffs-Marker (Tile 21, Z.169 DDD-Quellcode.bas) wie beim Fernkampf-Projektil -- hier bereits am Spielerfeld angekommen, echtes Spieler-Tile temporaer ueberschrieben."
+    },
+    {
+      "id": "combat_waldschrat_forest_encounter",
+      "description": "Vierter unabhaengiger Live-Kampf, diesmal eine terraingebundene Sonderbegegnung (nicht Zufallskampf): Charakter KARLOS auf Waldterrain, Gegner WALDSCHRAT. Nutzerbestaetigt: 'wir standen auf einem Wald-Tile'.",
+      "screenshot": "combat_waldschrat_forest_encounter.png",
+      "screenshot_sha256": "fe9ac8e964a7442f3862c47d4b699b6cba747ff3bbef2902eb9d2ba1f5df66dc",
+      "tile_buffer_hex": "04040404460404044604030404044604040404460418040446040419031804044604460404030404040446043A04030446030404040404040304040404460446040304040404194604040404041B04040446040404040346040404040404460404040404040404040304040404040404044604040404041804",
+      "tile_buffer_grid_hex": [
+        "04 04 04 04 46 04 04 04 46 04 03",
+        "04 04 04 46 04 04 04 04 46 04 18",
+        "04 04 46 04 04 19 03 18 04 04 46",
+        "04 46 04 04 03 04 04 04 04 46 04",
+        "3A 04 03 04 46 03 04 04 04 04 04",
+        "04 03 04 04 04 04 46 04 46 04 03",
+        "04 04 04 04 19 46 04 04 04 04 04",
+        "1B 04 04 04 46 04 04 04 04 03 46",
+        "04 04 04 04 04 04 46 04 04 04 04",
+        "04 04 04 04 04 03 04 04 04 04 04",
+        "04 04 04 46 04 04 04 04 04 18 04"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 741,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10015,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG.",
+        "WESTEN",
+        "WESTEN",
+        "NORDEN",
+        "NORDEN",
+        "WESTEN"
+      ],
+      "notes": "DRITTE unabhaengige Bestaetigung der Formel Gegner-Tile=M(I)+32, diesmal fuer eine terraingebundene Sonderbegegnung statt eines reinen Zufallskampfs: Zeichen $3A (58, Reihe4/Spalte0) = CONFIRMED WALDSCHRAT durch docs/combat_screen_analysis.md Abschnitt 8.2 Zeile 'M(I)=26 -> Tile 58 -> WALDSCHRAT' UND Nutzerbestaetigung des Wald-Terrains. Spieler-Tile $1B (27, Reihe7/Spalte0) -- frischer Kampfbeginn, wie erwartet. Terrain-Hintergrund hier $04 (Hauptflaeche) mit $46 (70)/$03/$18/$19 als Deko-Streuung -- $46 als neuer, bisher nicht dokumentierter Deko-Wert (Waldterrain-Vorlage unterscheidet sich vom Wald-Terrain der SANDVIPER/RAEUBER-Kaempfe, dort dominierte $03)."
+    },
+    {
+      "id": "combat_hit_marker_tile23",
+      "description": "Direkte Fortsetzung von combat_waldschrat_forest_encounter: Spieler greift den WALDSCHRAT an (Taste A + Richtung NORD) und trifft. Meldungsfenster zeigt 'ATTACKE -RICHTUNG? NORD' und 'WALDSCHRAT IST...' (Treffertext). Live-Bestaetigung des zuvor aus dem Quellcode rekonstruierten Treffer-Markers (Tile 23, siehe docs/combat_tile_identity_analysis.md Abschnitt 4).",
+      "screenshot": "combat_hit_marker_tile23.png",
+      "screenshot_sha256": "6129f12c65ffcad68dc650f40ae09d051f2a72749fa6886830a5d8653bb63eed",
+      "tile_buffer_hex": "04040404460404044604030404044604040404460418040446040419031804044604460404030404040446040404030446030404040404040304040404460446040317040404194604040404041B04040446040404040346040404040404460404040404040404040304040404040404044604040404041804",
+      "tile_buffer_grid_hex": [
+        "04 04 04 04 46 04 04 04 46 04 03",
+        "04 04 04 46 04 04 04 04 46 04 18",
+        "04 04 46 04 04 19 03 18 04 04 46",
+        "04 46 04 04 03 04 04 04 04 46 04",
+        "04 04 03 04 46 03 04 04 04 04 04",
+        "04 03 04 04 04 04 46 04 46 04 03",
+        "17 04 04 04 19 46 04 04 04 04 04",
+        "1B 04 04 04 46 04 04 04 04 03 46",
+        "04 04 04 04 04 04 46 04 04 04 04",
+        "04 04 04 04 04 03 04 04 04 04 04",
+        "04 04 04 46 04 04 04 04 04 18 04"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 741,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "gold": 10015,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "ATTACKE",
+        "-RICHTUNG? NORD",
+        "WALDSCHRAT IST..."
+      ],
+      "notes": "VOLLSTAENDIG BESTAETIGT (Speicher UND Farbe, nicht nur Quellcode-Herleitung): WALDSCHRAT-Tile $3A (Reihe4/Spalte0 im Vorgaengerrahmen) ist verschwunden, an seiner statt jetzt $17 (23 dezimal = Tile 23, der Treffer-Marker) bei Reihe6/Spalte0 -- direkt oberhalb des unveraenderten Spieler-Tiles $1B bei Reihe7/Spalte0 (Gegner ist waehrend der Runden Richtung Spieler vorgerueckt, von Reihe4 auf Reihe6). Color-RAM an genau dieser Bildschirmposition ($DA09) liefert $8A -- unteres Nibble = A = 10 = hellrot, EXAKT wie aus DDD-Quellcode.bas Z. 133/187 (POKE51223,10) vorhergesagt und in der Stufe-5-Rekonstruktion (docs/combat_tile_identity_analysis.md) gezeigt. Damit ist die Treffer-Marker-Grafik (Tile 23, hellrot, 'Doppelring') jetzt durch VIER unabhaengige Quellen belegt: Quellcode-POKE, statische Zeichensatz-Rekonstruktion, Charakter-Codes an der Live-Bildschirmposition, UND Live-Farb-RAM-Wert."
+    },
+    {
+      "id": "combat_goblin_defeated_raeuber_remains",
+      "description": "Fuenfter unabhaengiger Live-Kampf, Mehrgegner-Begegnung (Prioritaet-A-Zustand 'Gegner besiegt', Stufe 2): Nutzerbestaetigt 'hier ein neuer Kampfschirm mit 2 Gegnern. einer wurde gerade von mir getoetet.' Meldungsfenster zeigt 'ATTACKE -RICHTUNG? NORD', 'GOBLIN IST GETOETET!', 'DU ERHAELTST 3 PUNKTE.', 'WESTEN', 'WESTEN', 'DU PARIERST.'.",
+      "screenshot": "combat_goblin_defeated_raeuber_remains.png",
+      "screenshot_sha256": "b1d5e6ac87af1c89ef0e0200e8ac4073d9b8f1fb268c5c7b200ae5b0d11ea075",
+      "tile_buffer_hex": "030303030303030303030303030303030303030303180303030303030304030303030303030303030303030303030303030303030303180303030303031803030303030303030303030303030304030303030303030303030303030303030342030303030303030303031B0303030303030303030303030303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 18",
+        "03 03 03 03 03 03 03 04 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 18",
+        "03 03 03 03 03 03 18 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "04 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 42 03 03 03",
+        "03 03 03 03 03 03 03 1B 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 741,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10031,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "ATTACKE",
+        "-RICHTUNG? NORD",
+        "GOBLIN IST GETOETET!",
+        "DU ERHAELTST 3 PUNKTE.",
+        "WESTEN",
+        "WESTEN",
+        "DU PARIERST."
+      ],
+      "notes": "Nur EIN Gegner-Tile im Puffer vorhanden: $42 (66, Reihe8/Spalte7) = RAEUBER (vierte unabhaengige Bestaetigung der M(I)+32-Formel/RAEUBER-Zuordnung, direkt neben dem unveraenderten Spieler-Tile $1B auf Reihe9/Spalte7). Der besiegte GOBLIN hinterlaesst KEINEN Rest-Tile-Wert -- konsistent mit DDD-Quellcode.bas Z. 137 ('IFL(I)<.THENL(I)=.:POKEH,Q(I):GOTO147', Originalterrain wird an der Gegnerposition wiederhergestellt, kein Leichen-/Todes-Tile im Kampf-Tile-Puffer). Erster erfasster Referenzzustand mit ZWEI Gegnern im selben Kampf (einer davon inzwischen besiegt) -- bestaetigt live, dass CombatState._build_enemy_actors() mehrere gleichzeitige Gegner UND deren Entfernung nach Tod korrekt nachbilden muss."
+    },
+    {
+      "id": "combat_flee_state",
+      "description": "Sechster unabhaengiger Live-Kampf-Folgezustand, direkte Fortsetzung von combat_goblin_defeated_raeuber_remains: Nutzer loeste Flucht aus (Bewegung ueber den Feldrand, hier zweimal SUEDEN). Meldungsfenster zeigt 'WIE BITTE..?' (ungueltige Zwischeneingabe), 'SUEDEN', 'SUEDEN', '-- DU FLIEHST --', 'FUER DEINE FEIGHEIT WERDEN DIR 4 PUNKTE ABGEZOGEN!'.",
+      "screenshot": "combat_flee_state.png",
+      "screenshot_sha256": "0b50b90ffd048807552b0f20396630c2acac0f330f9ef5818c022dac419eb675",
+      "tile_buffer_hex": "03030303030303030303030303030303030303030318030303030303030403030303030303030303030303030303030303030303030318030303030303180303030303030303030303030303030403030303030303030303030303030303030303030303030303030303420303030303030303030303030303",
+      "tile_buffer_grid_hex": [
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 18",
+        "03 03 03 03 03 03 03 04 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 18",
+        "03 03 03 03 03 03 18 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "04 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "03 03 03 03 03 03 03 42 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 709,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10031,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "WIE BITTE..?",
+        "SUEDEN",
+        "SUEDEN",
+        "-- DU FLIEHST --",
+        "FUER DEINE FEIGHEIT WERDEN DIR 4 PUNKTE ABGEZOGEN!"
+      ],
+      "notes": "Manual-Beleg (manuals/manual.md Z. 2996-3001): 'Saemtliche Punkte der noch vorhandenen Gegner werden von Deiner Erfahrung abgezogen. Gold gibt es in diesem Fall natuerlich auch nicht.' -- hier genau 4 Punkte fuer den einen verbliebenen RAEUBER, konsistent mit der Regel. WICHTIG: Das Spieler-Tile $1B fehlt in diesem Puffer VOLLSTAENDIG (nur noch das RAEUBER-Tile $42 uebrig, unveraendert an Reihe9/Spalte7) -- der Kampf-Tile-Puffer wird bei Fluchtbeginn nicht mehr aktualisiert/geleert, sondern der Screen zeigt bereits den Uebergang zur Weltkarte (der sichtbare Spieler im Screenshot duerfte die WELTKARTEN-Spielerdarstellung sein, nicht mehr das Kampf-Tile -- passend zum bereits als CONFIRMED bekannten Rueckkehrpfad-Mechanismus, siehe docs/normal_combat_variant_inventory.md Abschnitt 3). Vitalitaet 709 (von 741) -- Schaden aus den Kampfrunden vor der Flucht."
+    },
+    {
+      "id": "combat_moorleiche_goblin_swamp",
+      "description": "Siebter unabhaengiger Live-Kampf, terraingebundene Sonderbegegnung auf Sumpfterrain: Meldungsfenster zeigt 'WARTET...', 'MOORLEICHEN UEBERFAELLT DICH!', '--- KONFLIKT ---', 'DU BENUTZT', 'HAENDE', 'MAG. RUESTUNG.'. Nutzerbestaetigt: 'Angriff auf Sumpf'.",
+      "screenshot": "combat_moorleiche_goblin_swamp.png",
+      "screenshot_sha256": "9ed5ba7919da86e0d77279d75519307b08cc8e147d84d7916af71fa4f8cf5b2c",
+      "tile_buffer_hex": "030203030603020633020603060603060603030203060602030206060304063C0306030606020218030206030606030306060203060603020306030306060206060303060603060306020603030303180603060306060602030603030306060602060603060304031B06060302030306064606030203060606",
+      "tile_buffer_grid_hex": [
+        "03 02 03 03 06 03 02 06 33 02 06",
+        "03 06 06 03 06 06 03 03 02 03 06",
+        "06 02 03 02 06 06 03 04 06 3C 03",
+        "06 03 06 06 02 02 18 03 02 06 03",
+        "06 06 03 03 06 06 02 03 06 06 03",
+        "02 03 06 03 03 06 06 02 06 06 03",
+        "03 06 06 03 06 03 06 02 06 03 03",
+        "03 03 18 06 03 06 03 06 06 06 02",
+        "03 06 03 03 03 06 06 06 02 06 06",
+        "03 06 03 04 03 1B 06 06 03 02 03",
+        "03 06 06 46 06 03 02 03 06 06 06"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 709,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10034,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "WARTET...",
+        "MOORLEICHEN UEBERFAELLT DICH!",
+        "--- KONFLIKT ---",
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG."
+      ],
+      "notes": "ZWEI Sondergegner-Tiles gefunden, LOEST damit die letzte aus den Vorsitzungen offene Frage: (1) $3C (60, Reihe2/Spalte9) = MOORLEICHE, CONFIRMED durch docs/combat_screen_analysis.md Abschnitt 'K=28 fuer Moorleichen, nutzt ZOMBIE-Grafik Tile 60' (M(I)=28 -> Tile 60) -- fuenfte unabhaengige Bestaetigung der M(I)+32-Formel, zweite terraingebundene Sonderbegegnung nach WALDSCHRAT. (2) $33 (51, Reihe0/Spalte8) = GOBLIN, CONFIRMED durch docs/combat_screen_analysis.md Zeile 'M(I)=19 -> Tile 51 -> GOBLIN' -- das ist GENAU der aus combat_start_enemy_near/combat_after_attack_sequence (Vorsitzungen) unaufgeloest gebliebene Wert $33! Damit sind jetzt ALLE drei urspruenglich offenen Werte aus den Vorsitzungen ($1B, $15, $33) vollstaendig aufgeloest: $1B=Spieler, $15=alternative Spielerdarstellung, $33=GOBLIN. Zusaetzlich zeigt dieser Kampf, dass eine terraingebundene Sonderbegegnung (Moorleiche) mit einem GLEICHZEITIGEN regulaeren Zufallsgegner (Goblin) kombiniert auftreten kann -- beide Gegner weit auseinander und von der Spielerposition entfernt (kein Nahkampf-Nachbarfeld), passend zum Sumpf-Terrain-Hintergrund ($02/$03/$06-Mischmuster statt einheitlichem $03 wie im Wald)."
+    },
+    {
+      "id": "combat_bridge_trolls",
+      "description": "Achter unabhaengiger Live-Kampf, terraingebundene Sonderbegegnung auf Bruecken-Terrain: Meldungsfenster zeigt 'WESTEN', 'WARTET...', 'BRUECKENTROELLE UEBERFAELLT DICH!', '--- KONFLIKT ---', 'DU BENUTZT', 'HAENDE', 'MAG. RUESTUNG.'. Nutzerbestaetigt: 'Ueberfall auf einer Bruecke'.",
+      "screenshot": "combat_bridge_trolls.png",
+      "screenshot_sha256": "14946b813fd7402b3392f9ff74a00266e4fcf1ca29be59b160b925b53cf9683b",
+      "tile_buffer_hex": "04030302020202020303030303030202020202030303030303020202020203030303030B0B0B0B0B0B0B030303030B0B0B0B0B0B360303031B0B0B0B0B0B0B0B030303030B0B0B0B0B0B0B030303030B0B0B0B0B0B0B0303040303020202020203030303030302020202020336030303030202020202030303",
+      "tile_buffer_grid_hex": [
+        "04 03 03 02 02 02 02 02 03 03 03",
+        "03 03 03 02 02 02 02 02 03 03 03",
+        "03 03 03 02 02 02 02 02 03 03 03",
+        "03 03 0B 0B 0B 0B 0B 0B 0B 03 03",
+        "03 03 0B 0B 0B 0B 0B 0B 36 03 03",
+        "03 1B 0B 0B 0B 0B 0B 0B 0B 03 03",
+        "03 03 0B 0B 0B 0B 0B 0B 0B 03 03",
+        "03 03 0B 0B 0B 0B 0B 0B 0B 03 03",
+        "04 03 03 02 02 02 02 02 03 03 03",
+        "03 03 03 02 02 02 02 02 03 36 03",
+        "03 03 03 02 02 02 02 02 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 707,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10036,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "WESTEN",
+        "WARTET...",
+        "BRUECKENTROELLE UEBERFAELLT DICH!",
+        "--- KONFLIKT ---",
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG."
+      ],
+      "notes": "Terrain sauber getrennt in $02 (Wasser, CONFIRMED identisch zur Weltkarten-Terrain-ID), $0B (11, Bruecken-Decke -- deckt sich mit WorldTileTypes.TERRAIN_BRIDGE=11), $03/$04 (Ufer). Gegner-Tile $36 (54, 54-32=22) = BRUECKENTROLL, CONFIRMED durch docs/combat_screen_analysis.md ('K=22 fuer Brueckentrolle') -- sechste unabhaengige Bestaetigung der M(I)+32-Formel, dritte terraingebundene Sonderbegegnung nach WALDSCHRAT/MOORLEICHE. Erscheint ZWEIMAL im selben Puffer (Reihe4/Spalte8 und Reihe9/Spalte9) -- passt zur Pluralform der Meldung 'BRUECKENTROELLE UEBERFAELLT DICH' (zwei gleichzeitige Trolle desselben Typs)."
+    },
+    {
+      "id": "combat_goblin_desert",
+      "description": "Neunter unabhaengiger Live-Kampf, regulaerer Zufallskampf (kein Sondergegner) auf Wuestenterrain: Meldungsfenster zeigt 'GOBLIN GREIFT AN!', '--- KONFLIKT ---', 'DU BENUTZT', 'HAENDE', 'MAG. RUESTUNG.'. Nutzerbestaetigt: 'Kampfscreen auf Wuesten-Tile'.",
+      "screenshot": "combat_goblin_desert.png",
+      "screenshot_sha256": "a480767c948ddf4b8bc70ff8954074c7ffe89d5ca443f2599afb9f85cba92f32",
+      "tile_buffer_hex": "07073307070707070707070707071807070707070707070707070707030707070703070707070707180707070707070707070707070707070707070707070707070707070707180707070707070707071907070707070707070707070707070707070707070707071B07070707070707070707070707070719",
+      "tile_buffer_grid_hex": [
+        "07 07 33 07 07 07 07 07 07 07 07",
+        "07 07 07 18 07 07 07 07 07 07 07",
+        "07 07 07 07 07 07 03 07 07 07 07",
+        "03 07 07 07 07 07 07 18 07 07 07",
+        "07 07 07 07 07 07 07 07 07 07 07",
+        "07 07 07 07 07 07 07 07 07 07 07",
+        "07 07 07 07 18 07 07 07 07 07 07",
+        "07 07 07 19 07 07 07 07 07 07 07",
+        "07 07 07 07 07 07 07 07 07 07 07",
+        "07 07 07 07 07 1B 07 07 07 07 07",
+        "07 07 07 07 07 07 07 07 07 07 19"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 700,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10039,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "GOBLIN GREIFT AN!",
+        "--- KONFLIKT ---",
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG."
+      ],
+      "notes": "Terrain-Hintergrund $07 (Wueste), CONFIRMED identisch zu WorldTileTypes.TERRAIN_DESERT=7 -- bestaetigt erneut, dass die Kampfkarten-Terrain-ID direkt der Weltkarten-Terrain-ID entspricht. Gegner-Tile $33 (GOBLIN, siebte Bestaetigung dieses konkreten Wertes seit der Aufloesung in combat_moorleiche_goblin_swamp) an Reihe0/Spalte2, weit vom Spieler entfernt (Reihe9/Spalte5) -- passt zur 'GOBLIN GREIFT AN!'-Meldung (Fernangriff/Anmarsch, kein sofortiger Nahkampf). Wiederkehrender Deko-Wert $19 (25) an ZWEI weit auseinanderliegenden, nicht-benachbarten Positionen (wie bereits in combat_waldschrat_forest_encounter beobachtet) -- bestaetigt zusaetzlich die Einordnung als reine Terrain-Dekoration, kein Akteur."
+    },
+    {
+      "id": "combat_wassermann_water_terrain",
+      "description": "Zehnter unabhaengiger Live-Kampf: Nutzerbestaetigt 'Wasserkampf. Selbst wenn ich auf einem Wiesen-Feld stehe und von einem benachbarten Gegner aus dem Wasser angegriffen werde, lande ich im Wasser-Kampfbildschirm.' Meldungsfenster zeigt 'OSTEN', 'WASSERMANN GREIFT AN!', '--- KONFLIKT ---', 'DU BENUTZT', 'HAENDE', 'MAG. RUESTUNG.'.",
+      "screenshot": "combat_wassermann_water_terrain.png",
+      "screenshot_sha256": "a76ddd2c628bba0d3c2a28516cd0ca0196538aa1697d1b8ea5b9ac676809cb8f",
+      "tile_buffer_hex": "01010101010101010101010101010101010101010101012101010101010101010101010101010101010101010101010202020102020202020302020303020318030303030303030303030303030703030303190403180303030303040303030303030303190319031B03030303030303031803030303030303",
+      "tile_buffer_grid_hex": [
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 21 01 01 01 01 01 01 01 01 01",
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 02 02 02 01 02 02 02 02",
+        "02 03 02 02 03 03 02 03 18 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03",
+        "07 03 03 03 03 19 04 03 18 03 03",
+        "03 03 03 04 03 03 03 03 03 03 03",
+        "03 19 03 19 03 1B 03 03 03 03 03",
+        "03 03 03 18 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 700,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10039,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "OSTEN",
+        "WASSERMANN GREIFT AN!",
+        "--- KONFLIKT ---",
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG."
+      ],
+      "notes": "Gegner-Tile $21 (33, 33-32=1) = WASSERMANN, CONFIRMED durch docs/combat_screen_analysis.md Tabellenzeile 'M(I)=1 -> Tile 33 -> WASSERMANN' -- siebte unabhaengige Bestaetigung der M(I)+32-Formel UND achter eindeutig zugeordneter Gegnername insgesamt (SANDVIPER/RAEUBER/WALDSCHRAT/MOORLEICHE/GOBLIN/BRUECKENTROLL/WASSERMANN). Terrain-Vorlage ist WASSER ($01) trotz sichtbarem Gras-/Uferbereich ($02/$03) unten im Feld -- bestaetigt die Nutzerbeobachtung, dass die Kampfkarten-Terrainwahl NICHT zwingend vom aktuellen Spieler-Tile abhaengt, sondern (vermutlich) vom Terrain des angreifenden Gegners. WICHTIGER STRUKTURELLER BEFUND (nicht in dieser Sitzung behoben, siehe docs/normal_combat_followup_status_matrix.md): scripts/map/world_map_view.gd Z. 819 ('var terrain_id := _player.get_current_tile_id()') verwendet in Godot AUSSCHLIESSLICH das Spieler-eigene Tile fuer die Terrain-/Kampfkartenwahl -- kein Mechanismus, der stattdessen (oder zusaetzlich) das Terrain des angreifenden Gegners beruecksichtigt. Moeglicher Abweichungspunkt gegenueber dem Original, aber Regel-/Datenlogik, ausserhalb des Scopes dieses rein visuellen Kampfbildschirm-Auftrags -- nur dokumentiert."
+    },
+    {
+      "id": "combat_ranged_projectile_flight",
+      "description": "Elfter unabhaengiger Live-Kampf-Folgezustand, direkte Fortsetzung von combat_wassermann_water_terrain: Nutzerbestaetigt live beobachtete Projektil-Flugbahn-Mechanik ('sein Schuss wird durch den Punkt markiert, dieser faengt direkt ein Feld vor dem Gegner an und bewegt sich dann in Schussrichtung jeweils ein Feld vorwaerts, bis der Spieler erreicht wird'). Meldungsfenster zeigt 'HAENDE', 'BEREIT.', 'WARTET...'/'DU PARIERST.'-Zyklen.",
+      "screenshot": "combat_ranged_projectile_flight.png",
+      "screenshot_sha256": "e30371378faad6d65cc3e6592cbe2451edb6b5ed2d7a779efe2228e15cdfc41b",
+      "tile_buffer_hex": "010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010102020201020202020203022103030203180303030303150303030303030307030303031904031803030303031B0303030303030303190319030303030303030303031803030303030303",
+      "tile_buffer_grid_hex": [
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 01 01 01 01 01 01 01 01",
+        "01 01 01 02 02 02 01 02 02 02 02",
+        "02 03 02 21 03 03 02 03 18 03 03",
+        "03 03 03 15 03 03 03 03 03 03 03",
+        "07 03 03 03 03 19 04 03 18 03 03",
+        "03 03 03 1B 03 03 03 03 03 03 03",
+        "03 19 03 19 03 03 03 03 03 03 03",
+        "03 03 03 18 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 700,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10039,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "HAENDE",
+        "BEREIT.",
+        "WARTET...",
+        "DU PARIERST.",
+        "WARTET..."
+      ],
+      "notes": "VOLLSTAENDIGE Bestaetigung der Projektil-Flugbahn-Mechanik aus DDD-Quellcode.bas Z. 178-182 (siehe docs/combat_tile_identity_analysis.md Abschnitt 8): WASSERMANN ($21, Reihe5/Spalte3) bleibt an seiner Position, Marker-Tile $15 (21 dezimal = Tile 21, Reihe6/Spalte3) liegt GENAU EIN FELD in Richtung Spieler vor dem Gegner, Spieler ($1B, Reihe8/Spalte3) zwei Felder weiter -- alle drei exakt in derselben Spalte (reine Vertikalbewegung). Mitten im schrittweisen Vorruecken erfasst (Marker hat sein Ziel noch nicht erreicht), bestaetigt live den in Zeile 179-181 codierten Schritt-fuer-Schritt-Animationsmechanismus (POKEH,Z:SYS4361 pro Feld, Wiederholung bis Spieler oder Hindernis erreicht ist)."
+    },
+    {
+      "id": "combat_zombie_hills",
+      "description": "Zwoelfter und letzter Live-Kampf dieser VICE-Sitzung (Nutzerbestaetigt: 'Kampf auf huegeligem Gelaende, letzter Kampfschirm den wir mit VICE als Referenz untersuchen'), regulaerer Zufallskampf auf Huegel-Terrain. Meldungsfenster zeigt 'WARTET...', 'ZOMBIE GREIFT AN!', '--- KONFLIKT ---', 'DU BENUTZT', 'HAENDE', 'MAG. RUESTUNG.'.",
+      "screenshot": "combat_zombie_hills.png",
+      "screenshot_sha256": "8d8ef37afe1f3b7f023511cc8887d170d2ab21436bdbb428f27200f8bab4c3ea",
+      "tile_buffer_hex": "030718030303463C0307190303040303030303180303030303040319030303030718040703031803030303030403030318031803030403031903030303030319031803030304031803030318180303030303030303031903030303030303030318030303030303031B03030303030303030303030303030303",
+      "tile_buffer_grid_hex": [
+        "03 07 18 03 03 03 46 3C 03 07 19",
+        "03 03 04 03 03 03 03 03 18 03 03",
+        "03 03 03 04 03 19 03 03 03 03 07",
+        "18 04 07 03 03 18 03 03 03 03 03",
+        "04 03 03 03 18 03 18 03 03 04 03",
+        "03 19 03 03 03 03 03 03 19 03 18",
+        "03 03 03 04 03 18 03 03 03 18 18",
+        "03 03 03 03 03 03 03 03 03 19 03",
+        "03 03 03 03 03 03 03 03 18 03 03",
+        "03 03 03 03 03 1B 03 03 03 03 03",
+        "03 03 03 03 03 03 03 03 03 03 03"
+      ],
+      "character_stats": {
+        "name": "KARLOS",
+        "vitality_current": 700,
+        "vitality_max": 999,
+        "astral_current": 999,
+        "astral_max": 999,
+        "att": 99,
+        "ges": 99,
+        "klg": 99,
+        "cha": 99,
+        "gold": 10039,
+        "food_supply": 86
+      },
+      "message_log_excerpt": [
+        "WARTET...",
+        "ZOMBIE GREIFT AN!",
+        "--- KONFLIKT ---",
+        "DU BENUTZT",
+        "HAENDE",
+        "MAG. RUESTUNG."
+      ],
+      "notes": "Gegner-Tile $3C (60, Reihe0/Spalte7) = ZOMBIE, CONFIRMED durch docs/combat_screen_analysis.md (M(I)=28 -> Tile 60) UND woertliche Uebereinstimmung mit der Live-Meldung 'ZOMBIE GREIFT AN!' -- diesmal der REGULAERE Zufallsgegner ZOMBIE selbst (nicht die Moorleiche-Sonderbegegnung, die denselben Tile-Wert wiederverwendet, siehe combat_moorleiche_goblin_swamp) -- bestaetigt zusaetzlich, dass Tile 60 fuer beide Faelle identisch ist (kein separates Moorleiche-Tile). Terrain-Deko-Werte $18/$04/$19/$07 alle bereits aus fruaheren Rahmen bekannt, hier in neuer Huegel-Mischung. Letzter Referenzrahmen dieser Live-VICE-Sitzung (12 Rahmen insgesamt, siehe Uebersicht in docs/combat_tile_identity_analysis.md)."
+    }
+  ]
+}

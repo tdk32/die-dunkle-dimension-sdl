@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "solution_word": "TROFNIH",
+  "solution_word_source_reference": "source/full/ddd.twnl.prg lines 2833-2837 (sieben Teile, je ein Buchstabe); abgefragt in der Schaedelfeste, siehe docs/skull_keep_analysis.md Z. 2400",
+  "notes": "Diese Datei fuehrt nur die SECHS Tafeln, die per SUCHEN gefunden werden. Mubrak (Position 2, Buchstabe R) steht bewusst nicht hier: dort findet SUCHEN nie etwas (ddd.twnj.prg Z. 3201 ohne 3202/3204), die Tafel haengt als KARTENKACHEL hinter der rechten Peep-Show-Luke (Tile 32 -> Z. 1110, Buchstabe als Tile 43). Gebaut ueber PeepShowConversation/PeepShowService und die Kachelueberschreibung in tools/extract_city_maps.py; Suite peep_show. Bis 2026-08-20 stand hier 'fehlt' -- ein veralteter Negativbefund. Siehe docs/tablet_quest_analysis.md Abschnitt 5.",
+  "tablets": [
+    {
+      "city_id": "trisdic",
+      "glyph": "F",
+      "position_in_word": 4,
+      "find_position": {
+        "x": 17,
+        "y": 14
+      },
+      "texture_path": "res://assets/cities/tablets/trisdic_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        255,
+        223,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        160,
+        161,
+        61
+      ],
+      "source_reference": "source/full/ddd.twnd.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chrd.prg",
+      "source_hash": "7517a588b8b291d657c96f1511063ab1dd21d644fa32e14e21a93e18389d70bd",
+      "confidence": "high"
+    },
+    {
+      "city_id": "worthal",
+      "glyph": "O",
+      "position_in_word": 3,
+      "find_position": {
+        "x": 26,
+        "y": 35
+      },
+      "texture_path": "res://assets/cities/tablets/worthal_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        195,
+        196,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        197,
+        198,
+        61
+      ],
+      "source_reference": "source/full/ddd.twne.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chre.prg",
+      "source_hash": "a8bbd7ab69314a7128dfebcb03f25f102d2795c22082631922d591f3f6ff1278",
+      "confidence": "high"
+    },
+    {
+      "city_id": "gaht",
+      "glyph": "T",
+      "position_in_word": 1,
+      "find_position": {
+        "x": 32,
+        "y": 2
+      },
+      "texture_path": "res://assets/cities/tablets/gaht_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        62,
+        63,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        174,
+        175,
+        61
+      ],
+      "source_reference": "source/full/ddd.twnf.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chrf.prg",
+      "source_hash": "52af23d9b423f8383302c640fa9d1bbcf9ff6688922c7114c27cab7a3bd757ec",
+      "confidence": "high"
+    },
+    {
+      "city_id": "ackbah",
+      "glyph": "N",
+      "position_in_word": 5,
+      "find_position": {
+        "x": 29,
+        "y": 20
+      },
+      "texture_path": "res://assets/cities/tablets/ackbah_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        184,
+        199,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        200,
+        201,
+        61
+      ],
+      "source_reference": "source/full/ddd.twng.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chrg.prg",
+      "source_hash": "13508a2e2c9d05ddfab5dc4a2cf830309d22dd6ce903a6057a86cea77440d7af",
+      "confidence": "high"
+    },
+    {
+      "city_id": "damraskan",
+      "glyph": "I",
+      "position_in_word": 6,
+      "find_position": {
+        "x": 28,
+        "y": 26
+      },
+      "texture_path": "res://assets/cities/tablets/damraskan_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        172,
+        173,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        174,
+        175,
+        61
+      ],
+      "source_reference": "source/full/ddd.twnh.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chrh.prg",
+      "source_hash": "a95d6517bab76ab26cc86249a00f88f39a270e34ffeb3f3702d8a31cdf6178e7",
+      "confidence": "high"
+    },
+    {
+      "city_id": "muspel",
+      "glyph": "H",
+      "position_in_word": 7,
+      "find_position": {
+        "x": 31,
+        "y": 30
+      },
+      "texture_path": "res://assets/cities/tablets/muspel_tablet.png",
+      "text_indent": 6,
+      "petscii_top": [
+        58,
+        218,
+        54,
+        59
+      ],
+      "petscii_bottom": [
+        60,
+        220,
+        55,
+        61
+      ],
+      "source_reference": "source/full/ddd.twni.prg lines 3202, 3204, 3206; glyphs from source/full/ddd.chri.prg",
+      "source_hash": "23bb98ddff8069bbfac1b99c38f818c261f9f57e5c04feae7c8a7264adc0ee0c",
+      "confidence": "high"
+    }
+  ]
+}

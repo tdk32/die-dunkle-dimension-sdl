@@ -1,0 +1,25 @@
+{
+  "note": "Live-VICE-Zustand des Eigenschaften-/Schwierigkeitsgrad-/Kampfausrichtungs-Bildschirms (ddd.prep.prg Zeilen 1200-1410), aufgenommen 2026-08-03. Zwei Momentaufnahmen: attribute_screen_ram.json/attribute_color_ram.json (direkt nach Zeile 1250, vor der Haupteigenschaftswahl) und attribute_screen_final.json/attribute_color_final.json (nach abgeschlossener Kampfausrichtungswahl, kurz vor der Abschlussbestaetigung).",
+  "source_code": "source/full/ddd.prep.prg Zeilen 1200-1410 (Ablauf/Werte bereits vollstaendig in docs/character_creation_analysis.md Abschnitt 2.4-2.8 hergeleitet) sowie 9000/9010 (GOSUB9000-Werteanzeige-Subroutine).",
+  "screen_layout_confirmed_live": {
+    "row0_5_col0_cyan": "Intro-Absatz 'SO, NUN WOLLEN WIR DEINE EIGENSCHAFTEN FESTLEGEN, <NAME>. AUF JEDE DER VIER EIGENSCHAFTEN VERTEILE ICH ZUNAECHST JEWEILS FUENF PUNKTE. DA DU ABER <MAENNLICH/WEIBLICH> BIST, BEKOMMST DU NOCH EINEN ZUSAETZLICHEN <STAERKE/CHARISMA>PUNKT.' -- durchgehend cyan, keine eingebetteten Farbcodes (die {91}-Bytes im Quelltext sind Cursor-Hoch-Steuercodes, keine Farben).",
+    "row8_col7_white": "DEINE EIGENSCHAFTSWERTE:",
+    "row10_col8_light_red": "STAERKE:<wert>",
+    "row10_col19_yellow": "GESCHICKL.:<wert>",
+    "row12_col6_light_green": "KLUGHEIT:<wert>",
+    "row12_col21_cyan": "CHARISMA:<wert>",
+    "row14_col7_purple": "ATTACKE:<wert> (nur nach Kampfausrichtungswahl sichtbar)",
+    "row14_col23_orange": "PARADE:<wert> (nur nach Kampfausrichtungswahl sichtbar)",
+    "primary_stat_prompt_yellow_with_white_hotkeys": "GIB BITTE DEN ERSTEN BUCHSTABEN DER EIGENSCHAFT EIN, DIE BEI DIR PERSOENLICH BESONDERS AUSGEPRAEGT IST. (S/G/K/C) <Cursor> -- die Buchstaben S,G,K,C selbst sind weiss, der Rest des Satzes (inkl. Klammern/Schraegstriche) gelb (Original Zeile 1254: ({05}S{9E}/{05}G{9E}/{05}K{9E}/{05}C{9E}))",
+    "chosen_stat_result_text": "'DU WUERDEST BESTIMMT EINE[N] GUTE[N] <KRIEGER/DIEB/MAGIER/ABENTEURER> ABGEBEN, <NAME>.' -- wird nach der Schwierigkeitsgradwahl wieder ueberschrieben (Original Zeile 1270: 10x Cursor-hoch + Leerzeichen-Ueberschreibschleife, kein {93}-Vollclear)",
+    "difficulty_prompt": "SO, NUN WERDE ICH NOCH ZUFAELLIG EINIGE EIGENSCHAFTSPUNKTE VERTEILEN. IHRE ANZAHL HAENGT VON DEM VON DIR GEWAEHLTEN SCHWIERIGKEITSGRAD AB. WILLST DU ES IN UNSERER WELT LEICHT, MITTEL ODER SCHWER HABEN? <Cursor> -- L/M/S vermutlich analog weiss auf sonst einheitlicher Farbe hervorgehoben (Original Zeile 1338/1350: {05}L{9E}EICHT, {05}M{9E}ITTEL ... {05}S{9E}CHWER), nicht separat farblich vermessen",
+    "combat_focus_prompt": "KANNST DU BESSER ANGREIFEN ODER DICH BESSER VERTEIDIGEN? <Cursor> -- A/V weiss hervorgehoben analog (Original Zeile 1380/1382: {05}A{99}NGREIFEN, {05}V{99}ERTEIDIGEN)",
+    "row16_19_col1_green": "DIESE EIGENSCHAFTEN KANNST DU IM LAUFE DER ZEIT STEIGERN, JEDOCH NICHT UEBER 18 HINAUS, DA DIES NEUNZIG PROZENT VON PERFEKT IST...",
+    "row22_col1_yellow_cursor_white": "BIST DU MIT DEINE[M/R] HELD[EN/IN] ZUFRIEDEN? <Cursor>"
+  },
+  "screen_erase_technique": "Das Original loescht NIE den ganzen Bildschirm zwischen den Schritten 3-6 ({93} kommt erst nach der Abschlussbestaetigung in Zeile 1410) -- stattdessen wird nach jedem abgeschlossenen Prompt gezielt per Cursor-hoch-Steuercodes plus einer Leerzeichen-Ueberschreibschleife (z.B. Zeile 1270: 'FORI=0TO50:PRINT\"    \";:NEXT') genau der Bereich der alten Eingabeaufforderung geloescht, bevor der naechste Textblock darueber gedruckt wird. Fuer den Godot-Port wird dieses Detail NICHT bitgenau nachgebaut (siehe original_character_creation_flow.md) -- stattdessen zeigt jeder Schritt seinen eigenen, an denselben Zeilen positionierten Prompt an (funktional aequivalent: alter Text verschwindet, neuer erscheint), was fuer den Spieler optisch ununterscheidbar ist.",
+  "random_bonus_animation": {
+    "mechanism": "Original Zeilen 1370-1376: pro Bonuspunkt (Anzahl je nach Schwierigkeitsgrad: Leicht=9, Mittel=6, Schwer=3) wird zufaellig eine der vier Grundeigenschaften erhoeht (mit Wiederholung bei bereits erreichtem Wert 12), DANACH eine Verzoegerungsschleife 'FORJ=0TO250:NEXT' durchlaufen, DANACH per GOSUB9000 die Werteanzeige aktualisiert. Der Spieler sieht dadurch die vier Werte nacheinander in Einzelschritten hochzaehlen, nicht alle auf einmal.",
+    "measured_timing": "Live per Echtzeit-Sampling gemessen (Screen-RAM-Polling auf die Wertezeilen, kein Watchpoint verwendet, um das aus frueheren Messungen bekannte blockierende native VICE-Monitor-Fenster sicher zu vermeiden): 9 aufeinanderfolgende Punkt-Updates (Schwierigkeitsgrad LEICHT) im Abstand von 0.399s/0.411s/0.411s/0.390s/0.439s/0.421s/0.420s/0.450s -- Mittelwert ca. 0.42s pro Punkt. Bestaetigt den Nutzerhinweis ('ca. 0.5 Sekunden Pause pro Punkt'). Keine feste Hardware-Taktkonstante, reine BASIC-Interpreterschleifengeschwindigkeit (251 Iterationen einer leeren FOR-NEXT-Schleife plus GOSUB9000-Druckaufwand)."
+  }
+}

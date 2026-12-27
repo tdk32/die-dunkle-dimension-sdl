@@ -1,0 +1,727 @@
+{
+  "source_file": "ddd.dcod.prg",
+  "encoding_note": "Zeichensatz ddd.dcod $3000: 0=(c), 1-26=A-Z, 27-29=Ä/Ö/Ü, ab 32 ASCII. Halbe Glyphen: #$ = gestreiftes G, U+E01E U+E01F = gestreiftes D.",
+  "glyph_size": {
+    "width": 8,
+    "height": 8
+  },
+  "columns": 16,
+  "rows": 8,
+  "first_codepoint": 32,
+  "glyphs": [
+    {
+      "codepoint": 32,
+      "atlas_position": {
+        "x": 0,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 33,
+      "atlas_position": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 34,
+      "atlas_position": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 35,
+      "atlas_position": {
+        "x": 24,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 36,
+      "atlas_position": {
+        "x": 32,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 37,
+      "atlas_position": {
+        "x": 40,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 38,
+      "atlas_position": {
+        "x": 48,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 39,
+      "atlas_position": {
+        "x": 56,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 40,
+      "atlas_position": {
+        "x": 64,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 41,
+      "atlas_position": {
+        "x": 72,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 42,
+      "atlas_position": {
+        "x": 80,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 43,
+      "atlas_position": {
+        "x": 88,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 44,
+      "atlas_position": {
+        "x": 96,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 45,
+      "atlas_position": {
+        "x": 104,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 46,
+      "atlas_position": {
+        "x": 112,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 47,
+      "atlas_position": {
+        "x": 120,
+        "y": 16
+      }
+    },
+    {
+      "codepoint": 48,
+      "atlas_position": {
+        "x": 0,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 49,
+      "atlas_position": {
+        "x": 8,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 50,
+      "atlas_position": {
+        "x": 16,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 51,
+      "atlas_position": {
+        "x": 24,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 52,
+      "atlas_position": {
+        "x": 32,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 53,
+      "atlas_position": {
+        "x": 40,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 54,
+      "atlas_position": {
+        "x": 48,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 55,
+      "atlas_position": {
+        "x": 56,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 56,
+      "atlas_position": {
+        "x": 64,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 57,
+      "atlas_position": {
+        "x": 72,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 58,
+      "atlas_position": {
+        "x": 80,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 59,
+      "atlas_position": {
+        "x": 88,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 60,
+      "atlas_position": {
+        "x": 96,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 61,
+      "atlas_position": {
+        "x": 104,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 62,
+      "atlas_position": {
+        "x": 112,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 63,
+      "atlas_position": {
+        "x": 120,
+        "y": 24
+      }
+    },
+    {
+      "codepoint": 64,
+      "atlas_position": {
+        "x": 0,
+        "y": 32
+      }
+    },
+    {
+      "codepoint": 65,
+      "atlas_position": {
+        "x": 8,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 66,
+      "atlas_position": {
+        "x": 16,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 67,
+      "atlas_position": {
+        "x": 24,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 68,
+      "atlas_position": {
+        "x": 32,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 69,
+      "atlas_position": {
+        "x": 40,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 70,
+      "atlas_position": {
+        "x": 48,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 71,
+      "atlas_position": {
+        "x": 56,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 72,
+      "atlas_position": {
+        "x": 64,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 73,
+      "atlas_position": {
+        "x": 72,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 74,
+      "atlas_position": {
+        "x": 80,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 75,
+      "atlas_position": {
+        "x": 88,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 76,
+      "atlas_position": {
+        "x": 96,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 77,
+      "atlas_position": {
+        "x": 104,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 78,
+      "atlas_position": {
+        "x": 112,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 79,
+      "atlas_position": {
+        "x": 120,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 80,
+      "atlas_position": {
+        "x": 0,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 81,
+      "atlas_position": {
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 82,
+      "atlas_position": {
+        "x": 16,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 83,
+      "atlas_position": {
+        "x": 24,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 84,
+      "atlas_position": {
+        "x": 32,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 85,
+      "atlas_position": {
+        "x": 40,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 86,
+      "atlas_position": {
+        "x": 48,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 87,
+      "atlas_position": {
+        "x": 56,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 88,
+      "atlas_position": {
+        "x": 64,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 89,
+      "atlas_position": {
+        "x": 72,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 90,
+      "atlas_position": {
+        "x": 80,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 91,
+      "atlas_position": {
+        "x": 88,
+        "y": 40
+      }
+    },
+    {
+      "codepoint": 92,
+      "atlas_position": {
+        "x": 96,
+        "y": 40
+      }
+    },
+    {
+      "codepoint": 93,
+      "atlas_position": {
+        "x": 104,
+        "y": 40
+      }
+    },
+    {
+      "codepoint": 94,
+      "atlas_position": {
+        "x": 112,
+        "y": 40
+      }
+    },
+    {
+      "codepoint": 95,
+      "atlas_position": {
+        "x": 120,
+        "y": 40
+      }
+    },
+    {
+      "codepoint": 96,
+      "atlas_position": {
+        "x": 0,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 97,
+      "atlas_position": {
+        "x": 8,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 98,
+      "atlas_position": {
+        "x": 16,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 99,
+      "atlas_position": {
+        "x": 24,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 100,
+      "atlas_position": {
+        "x": 32,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 101,
+      "atlas_position": {
+        "x": 40,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 102,
+      "atlas_position": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 103,
+      "atlas_position": {
+        "x": 56,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 104,
+      "atlas_position": {
+        "x": 64,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 105,
+      "atlas_position": {
+        "x": 72,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 106,
+      "atlas_position": {
+        "x": 80,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 107,
+      "atlas_position": {
+        "x": 88,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 108,
+      "atlas_position": {
+        "x": 96,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 109,
+      "atlas_position": {
+        "x": 104,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 110,
+      "atlas_position": {
+        "x": 112,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 111,
+      "atlas_position": {
+        "x": 120,
+        "y": 48
+      }
+    },
+    {
+      "codepoint": 112,
+      "atlas_position": {
+        "x": 0,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 113,
+      "atlas_position": {
+        "x": 8,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 114,
+      "atlas_position": {
+        "x": 16,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 115,
+      "atlas_position": {
+        "x": 24,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 116,
+      "atlas_position": {
+        "x": 32,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 117,
+      "atlas_position": {
+        "x": 40,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 118,
+      "atlas_position": {
+        "x": 48,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 119,
+      "atlas_position": {
+        "x": 56,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 120,
+      "atlas_position": {
+        "x": 64,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 121,
+      "atlas_position": {
+        "x": 72,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 122,
+      "atlas_position": {
+        "x": 80,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 123,
+      "atlas_position": {
+        "x": 88,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 124,
+      "atlas_position": {
+        "x": 96,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 125,
+      "atlas_position": {
+        "x": 104,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 126,
+      "atlas_position": {
+        "x": 112,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 127,
+      "atlas_position": {
+        "x": 120,
+        "y": 56
+      }
+    },
+    {
+      "codepoint": 169,
+      "atlas_position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "codepoint": 196,
+      "atlas_position": {
+        "x": 88,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 214,
+      "atlas_position": {
+        "x": 96,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 220,
+      "atlas_position": {
+        "x": 104,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 57374,
+      "atlas_position": {
+        "x": 112,
+        "y": 8
+      }
+    },
+    {
+      "codepoint": 57375,
+      "atlas_position": {
+        "x": 120,
+        "y": 8
+      }
+    }
+  ]
+}

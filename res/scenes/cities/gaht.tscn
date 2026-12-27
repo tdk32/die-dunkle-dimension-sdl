@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://citygaht000001"]
+
+[ext_resource type="Script" path="res://scripts/cities/city_controller.gd" id="1_city"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_ingame"]
+
+[node name="Gaht" type="Node2D"]
+script = ExtResource("1_city")
+city_id = "gaht"
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_ingame")]
+
+[node name="TileLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+
+[node name="ActorLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+z_index = 10

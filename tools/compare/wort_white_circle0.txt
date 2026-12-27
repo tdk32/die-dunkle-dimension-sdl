@@ -1,0 +1,2326 @@
+wait 10
+newgame
+set current_area_id 10
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00038_BOES
+key Space
+wait 120
+key J
+wait 60
+key Space
+wait 60
+key Enter
+wait 20
+shot 00049_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key Z
+wait 2
+key I
+wait 2
+key R
+wait 2
+key K
+wait 2
+key Enter
+wait 100
+shot 00085_ZIRK
+key 2
+wait 60
+key Enter
+wait 20
+key Space
+wait 60
+key Space
+wait 120
+shot 00096_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00132_MAGI
+key A
+wait 20
+key Space
+wait 20
+key Space
+wait 120
+key A
+wait 60
+shot 00143_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key S
+wait 2
+key C
+wait 2
+key H
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 00179_SCHU
+key Enter
+wait 60
+key A
+wait 120
+key B
+wait 60
+key 2
+wait 60
+shot 00190_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key W
+wait 2
+key E
+wait 2
+key I
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00226_WEIS
+key J
+wait 20
+key Space
+wait 120
+key J
+wait 120
+key N
+wait 120
+shot 00237_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00273_HILF
+key 1
+wait 20
+key J
+wait 120
+key Space
+wait 120
+key A
+wait 20
+shot 00284_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key N
+wait 2
+key A
+wait 2
+key M
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00320_NAME
+key 1
+wait 120
+key A
+wait 20
+key J
+wait 20
+key J
+wait 120
+shot 00331_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 17 4
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key G
+wait 2
+key E
+wait 2
+key S
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 00367_GESU
+key J
+wait 120
+key 2
+wait 120
+key B
+wait 120
+key J
+wait 20
+shot 00378_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 00387_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00425_BOES
+key J
+wait 20
+key A
+wait 120
+key B
+wait 60
+key 2
+wait 60
+shot 00436_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key L
+wait 2
+key I
+wait 2
+key C
+wait 2
+key H
+wait 2
+key Enter
+wait 100
+shot 00472_LICH
+key J
+wait 20
+key Enter
+wait 60
+key Space
+wait 120
+key 2
+wait 20
+shot 00483_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key Z
+wait 2
+key I
+wait 2
+key R
+wait 2
+key K
+wait 2
+key Enter
+wait 100
+shot 00519_ZIRK
+key Space
+wait 60
+key J
+wait 120
+key B
+wait 60
+key J
+wait 120
+shot 00530_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00566_MAGI
+key B
+wait 120
+key A
+wait 60
+key Enter
+wait 20
+key 2
+wait 120
+shot 00577_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key W
+wait 2
+key E
+wait 2
+key I
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00613_WEIS
+key A
+wait 20
+key J
+wait 60
+key 2
+wait 120
+key 1
+wait 60
+shot 00624_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key G
+wait 2
+key E
+wait 2
+key S
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 00660_GESU
+key B
+wait 20
+key Enter
+wait 60
+key J
+wait 20
+key 2
+wait 20
+shot 00671_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00707_WAFF
+key J
+wait 120
+key 1
+wait 60
+key N
+wait 60
+key Enter
+wait 60
+shot 00718_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 9 7
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key T
+wait 2
+key R
+wait 2
+key I
+wait 2
+key N
+wait 2
+key Enter
+wait 100
+shot 00754_TRIN
+key Enter
+wait 20
+key 2
+wait 120
+key A
+wait 60
+key B
+wait 60
+shot 00765_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 00774_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 00812_ZAUB
+key J
+wait 120
+key Space
+wait 120
+key J
+wait 120
+key 1
+wait 120
+shot 00823_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key Z
+wait 2
+key I
+wait 2
+key R
+wait 2
+key K
+wait 2
+key Enter
+wait 100
+shot 00859_ZIRK
+key N
+wait 20
+key N
+wait 20
+key N
+wait 60
+key J
+wait 60
+shot 00870_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00906_MAGI
+key Space
+wait 60
+key J
+wait 20
+key A
+wait 60
+key Space
+wait 120
+shot 00917_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00953_BOES
+key A
+wait 60
+key B
+wait 120
+key Space
+wait 120
+key B
+wait 120
+shot 00964_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key B
+wait 2
+key A
+wait 2
+key N
+wait 2
+key N
+wait 2
+key Enter
+wait 100
+shot 01000_BANN
+key Enter
+wait 120
+key J
+wait 60
+key 2
+wait 60
+key Space
+wait 60
+shot 01011_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 01047_WAFF
+key J
+wait 20
+key 2
+wait 120
+key Space
+wait 20
+key Enter
+wait 120
+shot 01058_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key B
+wait 2
+key E
+wait 2
+key R
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 01094_BERU
+key J
+wait 120
+key 2
+wait 20
+key N
+wait 60
+key Space
+wait 120
+shot 01105_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 26 7
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 01141_ZAUB
+key B
+wait 120
+key J
+wait 60
+key J
+wait 120
+key Space
+wait 60
+shot 01152_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01161_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key W
+wait 2
+key E
+wait 2
+key I
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 01199_WEIS
+key J
+wait 20
+key B
+wait 20
+key 2
+wait 120
+key Space
+wait 20
+shot 01210_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 01246_ZAUB
+key A
+wait 20
+key J
+wait 60
+key N
+wait 60
+key A
+wait 60
+shot 01257_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 01293_BOES
+key Space
+wait 60
+key A
+wait 20
+key J
+wait 120
+key Space
+wait 120
+shot 01304_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 01340_MAGI
+key A
+wait 120
+key Space
+wait 20
+key B
+wait 120
+key 1
+wait 120
+shot 01351_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key T
+wait 2
+key O
+wait 2
+key T
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 01387_TOTE
+key Space
+wait 20
+key Space
+wait 60
+key J
+wait 60
+key Space
+wait 20
+shot 01398_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 01434_HILF
+key Space
+wait 20
+key B
+wait 20
+key N
+wait 120
+key A
+wait 120
+shot 01445_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key A
+wait 2
+key R
+wait 2
+key S
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 01481_ARSC
+key 2
+wait 20
+key B
+wait 60
+key J
+wait 120
+key Space
+wait 60
+shot 01492_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 13 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key G
+wait 2
+key E
+wait 2
+key S
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 01528_GESU
+key J
+wait 20
+key J
+wait 120
+key 2
+wait 60
+key N
+wait 20
+shot 01539_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01548_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key Z
+wait 2
+key I
+wait 2
+key R
+wait 2
+key K
+wait 2
+key Enter
+wait 100
+shot 01586_ZIRK
+key B
+wait 120
+key B
+wait 20
+key J
+wait 20
+key A
+wait 120
+shot 01597_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 01633_ZAUB
+key B
+wait 20
+key J
+wait 60
+key Space
+wait 20
+key 1
+wait 60
+shot 01644_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 01680_MAGI
+key B
+wait 60
+key 1
+wait 20
+key J
+wait 120
+key J
+wait 120
+shot 01691_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key W
+wait 2
+key E
+wait 2
+key I
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 01727_WEIS
+key A
+wait 20
+key J
+wait 60
+key 2
+wait 120
+key Enter
+wait 120
+shot 01738_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key G
+wait 2
+key E
+wait 2
+key W
+wait 2
+key A
+wait 2
+key Enter
+wait 100
+shot 01774_GEWA
+key J
+wait 120
+key J
+wait 20
+key B
+wait 60
+key Space
+wait 20
+shot 01785_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key R
+wait 2
+key U
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 01821_RUES
+key J
+wait 60
+key Space
+wait 20
+key N
+wait 120
+key J
+wait 60
+shot 01832_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key A
+wait 2
+key R
+wait 2
+key S
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 01868_ARSC
+key N
+wait 20
+key Enter
+wait 120
+key N
+wait 20
+key N
+wait 20
+shot 01879_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 21 15
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 01915_WAFF
+key J
+wait 60
+key B
+wait 20
+key Space
+wait 60
+key Space
+wait 60
+shot 01926_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01935_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key M
+wait 2
+key A
+wait 2
+key G
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 01973_MAGI
+key J
+wait 120
+key J
+wait 120
+key Enter
+wait 20
+key 2
+wait 120
+shot 01984_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key W
+wait 2
+key E
+wait 2
+key I
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 02020_WEIS
+key 2
+wait 20
+key J
+wait 120
+key N
+wait 120
+key Space
+wait 20
+shot 02031_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 02067_ZAUB
+key J
+wait 120
+key Enter
+wait 60
+key 2
+wait 60
+key 1
+wait 120
+shot 02078_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key S
+wait 2
+key C
+wait 2
+key H
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 02114_SCHU
+key J
+wait 120
+key 1
+wait 60
+key J
+wait 60
+key Space
+wait 120
+shot 02125_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 02161_BOES
+key J
+wait 120
+key A
+wait 20
+key Space
+wait 60
+key N
+wait 120
+shot 02172_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 02208_HILF
+key Enter
+wait 120
+key N
+wait 20
+key 2
+wait 120
+key 1
+wait 120
+shot 02219_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 02255_WAFF
+key 2
+wait 60
+key A
+wait 120
+key J
+wait 20
+key N
+wait 60
+shot 02266_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 10 res://scenes/magic_orders/white_circle_temple.tscn 28 22
+wait 20
+key K
+wait 12
+key Up
+wait 90
+key R
+wait 2
+key U
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 02302_RUES
+key Space
+wait 20
+key J
+wait 60
+key J
+wait 60
+key J
+wait 120
+shot 02313_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 02322_wied
+save 1

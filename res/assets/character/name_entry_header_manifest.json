@@ -1,0 +1,37 @@
+{
+  "converter": {
+    "name": "extract_character_creation_header.py",
+    "version": "1.1.0"
+  },
+  "created_at_utc": "2026-08-25T16:41:05+00:00",
+  "palette_profile": "dschwen",
+  "sources": {
+    "source/full/ddd.chrb.prg": {
+      "sha256": "1dc54e5a7780e373b9bc572b2d56be68ed89facc32b8da7b61fd6166dc7a07a3",
+      "role": "rendered charset (animated range $41-$48 from the live capture)"
+    },
+    "reverse-engineering-dschwen/res/palette.json": {
+      "sha256": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+    },
+    "docs/assets/character_creation/screen_ram.json": {
+      "sha256": "7abd3b385ec3980a159cd38be39483d6ea99e3084b210ed1b75615f97b8fdc11"
+    },
+    "docs/assets/character_creation/color_ram.json": {
+      "sha256": "60d63b0e37cd9e3269541af2f6aacae473239f6afa7fb663a159d325243bd9da"
+    },
+    "docs/assets/character_creation/charset_0800.json": {
+      "sha256": "e97b266aecc03a8f175c1a974f5b101babadb3438e9ca662cebe781adf59b6c3"
+    }
+  },
+  "dimensions": {
+    "columns": 40,
+    "rows": 6,
+    "width_px": 320,
+    "height_px": 48
+  },
+  "content": "Rows 0-1: title 'DIE DUNKLE DIMENSION' (shared with the N/L start menu). Rows 4-5: 'EIN NEUES SPIEL!' flanked by house icons (screencodes $C2-$C5, same glyphs as the N/L menu's house icon).",
+  "generated_files": [
+    "name_entry_header.png",
+    "name_entry_header_manifest.json"
+  ]
+}

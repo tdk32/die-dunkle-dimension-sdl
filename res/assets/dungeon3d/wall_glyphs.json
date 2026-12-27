@@ -1,0 +1,805 @@
+{
+  "source_reference": "ddd.chrm.prg; Glyphenauswahl per vollstaendiger VICE-Disassemblierung von SYS49650 ($C1F2-$C4F1 + $1800-$18B2), siehe docs/kroloc_castle_stamp_renderer_analysis.md",
+  "glyph_size": {
+    "width": 8,
+    "height": 8
+  },
+  "wall_color_vic_index": 12,
+  "wall_color_rgb": [
+    108,
+    108,
+    108
+  ],
+  "glyphs": [
+    {
+      "char_code": 78,
+      "role": "ring5_brick",
+      "atlas_column": 0,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 79,
+      "role": "ring4_brick",
+      "atlas_column": 1,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 80,
+      "role": "ring3_brick",
+      "atlas_column": 2,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 81,
+      "role": "ring2_composite_top_left",
+      "atlas_column": 3,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 82,
+      "role": "ring2_composite_top_right",
+      "atlas_column": 4,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 83,
+      "role": "ring2_composite_bottom_left",
+      "atlas_column": 5,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 84,
+      "role": "ring2_composite_bottom_right",
+      "atlas_column": 6,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 85,
+      "role": "ring1_composite_top_left",
+      "atlas_column": 7,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 86,
+      "role": "ring1_composite_top_right",
+      "atlas_column": 8,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 87,
+      "role": "ring1_composite_bottom_left",
+      "atlas_column": 9,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 88,
+      "role": "ring1_composite_bottom_right",
+      "atlas_column": 10,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 73,
+      "role": "wedge_fill",
+      "atlas_column": 11,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 74,
+      "role": "wedge_top_left_edge",
+      "atlas_column": 12,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 75,
+      "role": "wedge_top_right_edge",
+      "atlas_column": 13,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 76,
+      "role": "wedge_bottom_left_edge",
+      "atlas_column": 14,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 77,
+      "role": "wedge_bottom_right_edge",
+      "atlas_column": 15,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 132,
+      "role": "ladder_hood_diagonal_thin",
+      "atlas_column": 16,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 134,
+      "role": "ladder_hood_bar",
+      "atlas_column": 17,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 135,
+      "role": "ladder_hood_corner",
+      "atlas_column": 18,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 137,
+      "role": "ladder_hood_diagonal_left",
+      "atlas_column": 19,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 138,
+      "role": "ladder_hood_diagonal_right",
+      "atlas_column": 20,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 147,
+      "role": "ladder_rung_bar",
+      "atlas_column": 21,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 148,
+      "role": "ladder_rail_left",
+      "atlas_column": 22,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 149,
+      "role": "ladder_rail_right",
+      "atlas_column": 23,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 157,
+      "role": "ladder_rung_left_corner",
+      "atlas_column": 24,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 158,
+      "role": "ladder_rung_right_corner",
+      "atlas_column": 25,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 133,
+      "role": "ladder_far_rung_top_left",
+      "atlas_column": 26,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 136,
+      "role": "ladder_far_rung_top_right",
+      "atlas_column": 27,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 139,
+      "role": "ladder_far_rail_left",
+      "atlas_column": 28,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 141,
+      "role": "ladder_far_rail_right",
+      "atlas_column": 29,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 161,
+      "role": "ladder_far_hood_diagonal_left",
+      "atlas_column": 30,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 162,
+      "role": "ladder_far_hood_diagonal_right",
+      "atlas_column": 31,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 128,
+      "role": "ladder_ring2_hood_left",
+      "atlas_column": 32,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 129,
+      "role": "ladder_ring2_rail_left",
+      "atlas_column": 33,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 130,
+      "role": "ladder_ring2_rail_right",
+      "atlas_column": 34,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 131,
+      "role": "ladder_ring2_hood_right",
+      "atlas_column": 35,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 123,
+      "role": "ladder_ring2_rail_left_mid",
+      "atlas_column": 36,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 124,
+      "role": "ladder_ring2_rail_right_mid",
+      "atlas_column": 37,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 126,
+      "role": "ladder_ring2_rail_left_top",
+      "atlas_column": 38,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 127,
+      "role": "ladder_ring2_rail_right_top",
+      "atlas_column": 39,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 105,
+      "role": "ladder_ring3_peak_left",
+      "atlas_column": 40,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 106,
+      "role": "ladder_ring3_peak_right",
+      "atlas_column": 41,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 111,
+      "role": "ladder_ring3_rung_left",
+      "atlas_column": 42,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 108,
+      "role": "ladder_ring3_rung_right",
+      "atlas_column": 43,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 97,
+      "role": "ladder_ring4_peak_left",
+      "atlas_column": 44,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 98,
+      "role": "ladder_ring4_peak_right",
+      "atlas_column": 45,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 93,
+      "role": "ladder_ring5_cross_left",
+      "atlas_column": 46,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 94,
+      "role": "ladder_ring5_cross_right",
+      "atlas_column": 47,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 89,
+      "role": "door_arch_top_left",
+      "atlas_column": 48,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 90,
+      "role": "door_arch_top_left_inner",
+      "atlas_column": 49,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 91,
+      "role": "door_arch_top_right_inner",
+      "atlas_column": 50,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 92,
+      "role": "door_arch_top_right",
+      "atlas_column": 51,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 115,
+      "role": "ladder_ring2down_rail_left_top",
+      "atlas_column": 52,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 116,
+      "role": "ladder_ring2down_rail_right_top",
+      "atlas_column": 53,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 117,
+      "role": "ladder_ring2down_rail_left_mid",
+      "atlas_column": 54,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 118,
+      "role": "ladder_ring2down_rail_right_mid",
+      "atlas_column": 55,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 119,
+      "role": "ladder_ring2down_diag_left",
+      "atlas_column": 56,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 120,
+      "role": "ladder_ring2down_rail_left_bottom",
+      "atlas_column": 57,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 121,
+      "role": "ladder_ring2down_rail_right_bottom",
+      "atlas_column": 58,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 122,
+      "role": "ladder_ring2down_diag_right",
+      "atlas_column": 59,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 164,
+      "role": "locked_arch_keyhole",
+      "atlas_column": 60,
+      "color_rgb": [
+        184,
+        199,
+        111
+      ]
+    },
+    {
+      "char_code": 165,
+      "role": "locked_arch_keyhole_accent",
+      "atlas_column": 61,
+      "color_rgb": [
+        184,
+        199,
+        111
+      ]
+    },
+    {
+      "char_code": 95,
+      "role": "ladder_ring5down_cross_left",
+      "atlas_column": 62,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 96,
+      "role": "ladder_ring5down_cross_right",
+      "atlas_column": 63,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 99,
+      "role": "ladder_ring4down_peak_left",
+      "atlas_column": 64,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 100,
+      "role": "ladder_ring4down_peak_right",
+      "atlas_column": 65,
+      "color_rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "char_code": 101,
+      "role": "ladder_ring3down_rung_left",
+      "atlas_column": 66,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 102,
+      "role": "ladder_ring3down_rung_right",
+      "atlas_column": 67,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 103,
+      "role": "ladder_ring3down_peak_left",
+      "atlas_column": 68,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 104,
+      "role": "ladder_ring3down_peak_right",
+      "atlas_column": 69,
+      "color_rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "char_code": 140,
+      "role": "ladder_ring1_corner_right",
+      "atlas_column": 70,
+      "color_rgb": [
+        149,
+        149,
+        149
+      ]
+    },
+    {
+      "char_code": 166,
+      "role": "crystal_shard_falling_top_left",
+      "atlas_column": 71,
+      "color_rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "char_code": 167,
+      "role": "crystal_shard_falling_top_right",
+      "atlas_column": 72,
+      "color_rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "char_code": 168,
+      "role": "crystal_shard_falling_bottom_left",
+      "atlas_column": 73,
+      "color_rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "char_code": 169,
+      "role": "crystal_shard_falling_bottom_right",
+      "atlas_column": 74,
+      "color_rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "char_code": 170,
+      "role": "crystal_shard_reveal_top_left",
+      "atlas_column": 75,
+      "color_rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "char_code": 171,
+      "role": "crystal_shard_reveal_top_right",
+      "atlas_column": 76,
+      "color_rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "char_code": 172,
+      "role": "crystal_shard_reveal_bottom_left",
+      "atlas_column": 77,
+      "color_rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "char_code": 173,
+      "role": "crystal_shard_reveal_bottom_right",
+      "atlas_column": 78,
+      "color_rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ]
+}

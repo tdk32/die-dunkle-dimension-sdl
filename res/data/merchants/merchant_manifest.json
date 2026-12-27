@@ -1,0 +1,108 @@
+{
+  "converter": {
+    "name": "extract_merchant_data.py",
+    "version": "2.1.0"
+  },
+  "analysis_source": "docs/merchant_system_analysis.md",
+  "sources": {
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "expected_size": 2706
+    },
+    "source/full/ddd.twnd.prg": {
+      "sha256": "4066564a83ab90b81d1643396b9209932b57b146702fec8e08e96b9b11897d2a",
+      "expected_size": 14146
+    },
+    "source/full/ddd.twne.prg": {
+      "sha256": "d1ce02a279fcbd7c8e692117e92e45579dbf8dde636e2a2f93176ab2e9a0c305",
+      "expected_size": 14120
+    },
+    "source/full/ddd.twnf.prg": {
+      "sha256": "341547434640611c76aa61fcf1976075633fa0c833637f260dccdcb75d605196",
+      "expected_size": 16608
+    },
+    "source/full/ddd.twng.prg": {
+      "sha256": "dca94feb8cf247d1bd59ef15a310a4060135113a31038faf0b18b6bc60ab5205",
+      "expected_size": 15647
+    },
+    "source/full/ddd.twnh.prg": {
+      "sha256": "3907c78f40491966cc66c8219be083740aab3b655122f37b4cab370c46b1a989",
+      "expected_size": 15531
+    },
+    "source/full/ddd.twni.prg": {
+      "sha256": "cce081f8342cf6059b26107d860cc0ba6c9463e5070dcc4390166489c2f027a3",
+      "expected_size": 17599
+    },
+    "source/full/ddd.twnj.prg": {
+      "sha256": "f906764f01e0ed35649ac37a3dc381580a3686917fb102b64b5c3edcb493f3ad",
+      "expected_size": 24965
+    }
+  },
+  "code_load_address": "0xC540",
+  "code_header_bytes": 2,
+  "tables": {
+    "merchant_base_price": 50569
+  },
+  "price_formula": {
+    "buy_multiplier": 8,
+    "sell_multiplier": 4,
+    "charisma_reference": 12,
+    "formula": "buy=INT(base*buy_multiplier*(1-(CH-charisma_reference)/charisma_divisor)); sell=INT(base*sell_multiplier*(1+(CH-charisma_reference)/charisma_divisor))"
+  },
+  "merchant_count": 14,
+  "merchant_ids": [
+    "trisdic_armorer",
+    "trisdic_weaponsmith",
+    "worthal_armorer_01",
+    "worthal_weaponsmith_01",
+    "gaht_armorer_01",
+    "gaht_weaponsmith_01",
+    "ackbah_armorer_01",
+    "ackbah_weaponsmith_01",
+    "damraskan_armorer_01",
+    "damraskan_weaponsmith_01",
+    "muspel_armorer_01",
+    "muspel_weaponsmith_01",
+    "mubrak_armorer_01",
+    "mubrak_weaponsmith_01"
+  ],
+  "charisma_divisor_by_location": {
+    "trisdic": 15,
+    "worthal": 15,
+    "gaht": 25,
+    "ackbah": 25,
+    "damraskan": 25,
+    "muspel": 25,
+    "mubrak": 25
+  },
+  "inventory_item_counts": {
+    "trisdic_armorer": 7,
+    "trisdic_weaponsmith": 14,
+    "worthal_armorer_01": 7,
+    "worthal_weaponsmith_01": 14,
+    "gaht_armorer_01": 7,
+    "gaht_weaponsmith_01": 14,
+    "ackbah_armorer_01": 7,
+    "ackbah_weaponsmith_01": 14,
+    "damraskan_armorer_01": 7,
+    "damraskan_weaponsmith_01": 14,
+    "muspel_armorer_01": 7,
+    "muspel_weaponsmith_01": 14,
+    "mubrak_armorer_01": 7,
+    "mubrak_weaponsmith_01": 14
+  },
+  "output_sha256": {
+    "merchants.json": "870311d8469ba5632dddf48b3547822307834e4c22979bf4a242a1bb1ec3535a",
+    "merchant_inventories.json": "2046eeec1f66f7315d95948922f7fecfff0a6c9022992e7fe803f97198a2855e",
+    "price_tables.json": "fd8b187dd5d3df70211a07567ab82cb22c4efaeb30e6a0a8d723efe35c3ac099"
+  },
+  "generated_files": [
+    "merchants.json",
+    "merchant_inventories.json",
+    "price_tables.json"
+  ],
+  "originality_status": "Basispreise direkt aus ddd.code.prg gelesen (Adresse 50569+lokaler Index). Haendlernamen (Z. 821/822) und Charisma-Divisor (Z. 2010/2029) je Stadttreiber maschinell aus dem detokenisierten PRG gelesen. Sortiment/Buchstaben sind Konstanten aus ddd.twnd.prg Z. 2000-2057, deren Buchstabenspanne gegen JEDEN der sieben Treiber geprueft wird (Z. 2003/2024/2043/2055).",
+  "known_uncertainties": [
+    "Der Charisma-Divisor ist 15 fuer Trisdic/Worthal und 25 fuer die uebrigen fuenf; die Werte sind byteweise belegt (Z. 2010/2029 aller sieben Treiber, siehe docs/merchant_system_analysis.md Abschnitt 16), der GRUND fuer den Unterschied ist im Code nicht erkennbar."
+  ]
+}

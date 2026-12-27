@@ -1,0 +1,3074 @@
+{
+  "schema_version": 1,
+  "generated_by": "tools/extract_sound_event_mapping.py",
+  "catalog": "data/audio/original_sound_effects.json",
+  "note": "Zuordnung Klangstelle -> Spielereignis. Der Ereignisname ist das einzige menschliche Urteil; alles andere ist aus den Treibern abgeleitet und mit raw_line nachpruefbar.",
+  "covered_drivers": [
+    "twna",
+    "twnm",
+    "twnp",
+    "twnb",
+    "twnc",
+    "twnd",
+    "twne",
+    "twnf",
+    "twng",
+    "twnh",
+    "twni",
+    "twnj",
+    "twnk",
+    "twnl",
+    "twnn",
+    "twno",
+    "twnq",
+    "twnr"
+  ],
+  "counts": {
+    "events": 152,
+    "trigger_sites": 291,
+    "uncovered_sites": 0,
+    "uncovered_in_covered_drivers": 0,
+    "non_event_sites": 71,
+    "copied_sites": 68,
+    "mirrored_sites": 69,
+    "distinct_effects_used": 97
+  },
+  "events": [
+    {
+      "event_id": "world_takeoff",
+      "driver": "twna",
+      "line": 44,
+      "effect_ids": [
+        "twna_l589"
+      ],
+      "evidence": "PRINT\"IN DIE LUEFTE!\" -- Abheben, nur erreichbar wenn PEEK(49157)>=5 (Z. 43).",
+      "print_texts": [
+        "%IN DIE LÜFTE!%",
+        "@"
+      ],
+      "raw_line": "J=.:PRINT\"%IN DIE LÜFTE!%[13]\":SYS5681:GOSUB589:PRINT\"@[C7][9D]\";"
+    },
+    {
+      "event_id": "world_combat_encounter_starts",
+      "driver": "twna",
+      "line": 58,
+      "effect_ids": [
+        "twna_l58"
+      ],
+      "evidence": "Z. 57 druckt \"<NAME>\" / \"GREIFT AN!\"; Z. 58 baut danach mit SYS4229 den Kampfbildschirm auf.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+6,250:POKES+13,250:POKES+4,33:POKES+11,33:FORI=5TO80:POKES+1,I:POKES+8,90-I:NEXT:POKES+4,32:POKES+11,32:Q=3:SYS4229:L=PEEK(892):POKE198,0:IFL=4GOTO476"
+    },
+    {
+      "event_id": "world_combat_player_steps",
+      "driver": "twna",
+      "line": 90,
+      "effect_ids": [
+        "twna_l584"
+      ],
+      "evidence": "Sammelpunkt der vier Richtungen des KAMPFFELDS (Z. 87-100): sie rechnen mit P-11/P+11 und pruefen IFY>9, also ein 11x11-Raster, und Z. 150 daneben ist die Flucht aus dem Kampf. Gegenstueck zum Gegnerschritt in Z. 215, gleicher Klang.",
+      "print_texts": [],
+      "raw_line": "Q=J:POKEP,27:SYS4361:GOSUB584:GOTO153"
+    },
+    {
+      "event_id": "world_combat_shot_blocked",
+      "driver": "twna",
+      "line": 121,
+      "effect_ids": [
+        "twna_l590"
+      ],
+      "evidence": "PRINT\"DANEBEN!\" -- die Geschossbahn endet an einem Hindernis (HQ-Pruefung Z. 118-120).",
+      "print_texts": [
+        "DANEBEN!"
+      ],
+      "raw_line": "GOSUB590:SYS5681:PRINT\"[96]DANEBEN![13]\":SYS4361:GOTO281"
+    },
+    {
+      "event_id": "world_combat_player_miss",
+      "driver": "twna",
+      "line": 126,
+      "effect_ids": [
+        "twna_l590"
+      ],
+      "evidence": "PRINT\"VERFEHLT!\" -- Trefferwurf misslungen.",
+      "print_texts": [
+        "VERFEHLT!"
+      ],
+      "raw_line": "SYS5681:PRINT\"VERFEHLT![13]\";:GOSUB590:POKEH,HQ:SYS4361:GOTO281"
+    },
+    {
+      "event_id": "world_combat_enemy_parries",
+      "driver": "twna",
+      "line": 131,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"HAT PARIERT.\"",
+      "print_texts": [
+        "HAT PARIERT."
+      ],
+      "raw_line": "GOSUB591:SYS5681:PRINT\"HAT PARIERT.[13]\":POKEH,HQ:SYS4361:GOTO281"
+    },
+    {
+      "event_id": "world_combat_player_hits",
+      "driver": "twna",
+      "line": 133,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "Schadensberechnung K=PEEK(50512+WA)... unmittelbar nach dem Klang.",
+      "print_texts": [],
+      "raw_line": "POKE51223,10:POKEH,23:SYS4361:GOSUB592:K=PEEK(50512+WA):L=INT(K/3+.8):K=L+FNR(K-L):IFSR>11THENK=K+INT((SR-10)/2)"
+    },
+    {
+      "event_id": "world_combat_player_flees",
+      "driver": "twna",
+      "line": 150,
+      "effect_ids": [
+        "twna_l150"
+      ],
+      "evidence": "PRINT\"-- DU FLIEHST --\" auf derselben Zeile wie die Frequenzrampe.",
+      "print_texts": [
+        "-- DU FLIEHST --"
+      ],
+      "raw_line": "POKEP,Q:SYS4361:SYS6041:POKES+5,10:POKES+4,33:FORI=5TO50:POKES+1,I:NEXT:SYS5681:SYS5681:PRINT\"-- DU FLIEHST --[13]\":SYS5681:SYS5681:M$(34)=\"RÄUBER\":L=0:FORI=0TOMZ:IFM(I)<99THENL=L-PEEK(50634+M(I)):M(I)=99"
+    },
+    {
+      "event_id": "world_combat_enemy_poison_damage",
+      "driver": "twna",
+      "line": 160,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "L(I)=L(I)-FNR(G(I)); Z. 161 druckt \"<NAME> WURDE DURCH GIFT\".",
+      "print_texts": [],
+      "raw_line": "L(I)=L(I)-FNR(G(I)):H=832+X(I)+11*Y(I):HQ=PEEK(H):POKE51222,13:POKEH,22:SYS4361:GOSUB592:POKEH,HQ:SYS4361:IFL(I)>.GOTO162"
+    },
+    {
+      "event_id": "world_combat_enemy_shot_blocked",
+      "driver": "twna",
+      "line": 182,
+      "effect_ids": [
+        "twna_l590"
+      ],
+      "evidence": "Gegnerbahn endet an einem Hindernis (HQ-Pruefung Z. 180-181), Gegenstueck zu Z. 121.",
+      "print_texts": [],
+      "raw_line": "POKEH,HQ:GOSUB590:SYS4361:GOTO217"
+    },
+    {
+      "event_id": "world_combat_enemy_misses",
+      "driver": "twna",
+      "line": 184,
+      "effect_ids": [
+        "twna_l590"
+      ],
+      "evidence": "Trefferwurf des Gegners misslungen (Z. 183 IFFNR(20)<=PEEK(50786+M(I))).",
+      "print_texts": [],
+      "raw_line": "GOSUB590:POKEH,HQ:SYS4361:GOTO217"
+    },
+    {
+      "event_id": "world_combat_player_parries",
+      "driver": "twna",
+      "line": 186,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"DU PARIERST.\"",
+      "print_texts": [
+        "DU PARIERST."
+      ],
+      "raw_line": "GOSUB591:POKEH,HQ:SYS4361:SYS5681:PRINT\"[9C]DU PARIERST.[13]\":GOTO217"
+    },
+    {
+      "event_id": "world_combat_enemy_hits",
+      "driver": "twna",
+      "line": 187,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "Schadensberechnung K=PEEK(50710+M(I))/2+2 unmittelbar nach dem Klang.",
+      "print_texts": [],
+      "raw_line": "POKE51223,10:POKEH,23:SYS4361:GOSUB592:POKEH,HQ:K=PEEK(50710+M(I))/2+2:ZZ=RS:IFPEEK(49284)THENZZ=ZZ+ZZ"
+    },
+    {
+      "event_id": "world_combat_enemy_steps",
+      "driver": "twna",
+      "line": 215,
+      "effect_ids": [
+        "twna_l584"
+      ],
+      "evidence": "X(I)/Y(I) werden in Z. 214 versetzt -- Gegnerbewegung, benutzt denselben Schrittklang wie der Spieler.",
+      "print_texts": [],
+      "raw_line": "Q(I)=PEEK(Z):POKEZ,M(I)+32:SYS4361:GOSUB584:GOTO217"
+    },
+    {
+      "event_id": "world_combat_enemy_flees",
+      "driver": "twna",
+      "line": 216,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"<NAME> IST\" / \"GEFLOHEN.\", M(I)=99.",
+      "print_texts": [],
+      "raw_line": "SYS4361:GOSUB591:SYS5681:PRINT\"[99]\"M$(M(I))\" IST[13]\":M(I)=99:SYS5681:PRINT\"GEFLOHEN.[13]"
+    },
+    {
+      "event_id": "world_combat_enemy_casts_spell",
+      "driver": "twna",
+      "line": 219,
+      "effect_ids": [
+        "twna_l219"
+      ],
+      "evidence": "Zauberversuch des Gegners; IFFNR(20)<=KG bricht danach ab (Klugheitsprobe).",
+      "print_texts": [],
+      "raw_line": "POKE53281,1:SYS5681:GOSUB591:IFFNR(20)<=KGTHENPOKE53281,0:GOTO217"
+    },
+    {
+      "event_id": "world_combat_spell_warded",
+      "driver": "twna",
+      "line": 220,
+      "effect_ids": [
+        "twna_l220"
+      ],
+      "evidence": "PEEK(49285) = LICHTSCHILD; Z. 221 druckt \"ZAUBERBANN ABGEWEHRT!\".",
+      "print_texts": [],
+      "raw_line": "IFPEEK(49285)THENPOKE53281,10:POKE53280,10:GOSUB591:POKE53281,0:POKE53280,0"
+    },
+    {
+      "event_id": "world_combat_enemy_spell_hits",
+      "driver": "twna",
+      "line": 222,
+      "effect_ids": [
+        "twna_l222"
+      ],
+      "evidence": "PRINT\"DIE MAGIE DES <NAME>S HAT DICH\".",
+      "print_texts": [
+        "DIE MAGIE DES",
+        "S",
+        "HAT DICH"
+      ],
+      "raw_line": "PRINT\"[9C]DIE MAGIE DES[13]\":SYS5681:PRINTM$(M(I))\"S[13]\":SYS5681:PRINT\"HAT DICH[13]\":SYS5681:POKE53281,0:GOSUB592:GOTO198"
+    },
+    {
+      "event_id": "world_poison_damage",
+      "driver": "twna",
+      "line": 259,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "PRINT\"DAS GIFT WIRKT!\", HP=HP-FNR(PEEK(49245)).",
+      "print_texts": [
+        "DAS GIFT WIRKT!"
+      ],
+      "raw_line": "H=PEEK(892):POKE51223,13:POKE892,23:SYS4361:GOSUB592:SYS5681:PRINT\"[99]DAS GIFT WIRKT!\":HP=HP-FNR(PEEK(49245)):POKE892,H:SYS4361:K=1"
+    },
+    {
+      "event_id": "world_starvation_damage",
+      "driver": "twna",
+      "line": 263,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "PRINT\"DU HUNGERST!\", HP=HP-1.",
+      "print_texts": [
+        "DU HUNGERST!"
+      ],
+      "raw_line": "H=PEEK(892):POKE51223,3:POKE892,23:SYS4361:GOSUB592:SYS5681:PRINT\"[9F]DU HUNGERST!\":HP=HP-1:POKE892,H:SYS4361:K=2:GOTO260"
+    },
+    {
+      "event_id": "world_poisoned",
+      "driver": "twna",
+      "line": 266,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"VERGIFTET!\" ausserhalb des Kampfes (Giftstufe PEEK(49245)+1).",
+      "print_texts": [
+        "VERGIFTET!"
+      ],
+      "raw_line": "H=PEEK(892):POKE51223,13:POKE892,23:SYS4361:GOSUB591:SYS5681:PRINT\"[99]VERGIFTET![13]\":POKE892,H:SYS4361:J=PEEK(49245)+1:IFJ>9THENJ=9"
+    },
+    {
+      "event_id": "world_combat_player_poisoned",
+      "driver": "twna",
+      "line": 273,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"VERGIFTET!\" im Kampf.",
+      "print_texts": [
+        "VERGIFTET!"
+      ],
+      "raw_line": "H=PEEK(P):POKEP,23:POKE51223,13:SYS4361:GOSUB591:PRINT\"[99]VERGIFTET![13]\":SYS5681:POKEP,H:SYS4361:J=PEEK(49245)+1:IFJ>9THENJ=9"
+    },
+    {
+      "event_id": "world_lava_burns",
+      "driver": "twna",
+      "line": 285,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "PRINT\"LAVA VERBRENNT DICH!\", HP=HP-30.",
+      "print_texts": [
+        "LAVA VERBRENNT",
+        "DICH!"
+      ],
+      "raw_line": "POKE51223,10:POKE892,23:SYS4361:GOSUB592:SYS5681:PRINT\"[96]LAVA VERBRENNT[13]\":SYS5681:PRINT\"DICH![13]\":HP=HP-30:POKE49231,HP/256:POKE49230,HP-256*PEEK(49231):IFHP<1THENK=4:GOTO530"
+    },
+    {
+      "event_id": "world_spell_fails",
+      "driver": "twna",
+      "line": 304,
+      "effect_ids": [
+        "twna_l304"
+      ],
+      "evidence": "PRINT\"GELINGT NICHT!\" -- Zauberprobe misslungen (Z. 308 IFFNR(20)>CH).",
+      "print_texts": [
+        "GELINGT NICHT!"
+      ],
+      "raw_line": "SYS5681:SYS6041:PRINT\"[96]GELINGT NICHT![13]\":POKES+5,10:POKES+4,33:FORI=0TO45:POKES+1,46-I:NEXT:GOTO270"
+    },
+    {
+      "event_id": "world_spell_gift_neutral",
+      "driver": "twna",
+      "line": 309,
+      "effect_ids": [
+        "twna_l309"
+      ],
+      "evidence": "J=2 -> Z. 307 (Z=5)",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKE53281,13:POKE53281,13:POKES+4,17:FORI=1TO66:POKES+1,I:NEXT:POKE53281,0:POKE53280,0"
+    },
+    {
+      "event_id": "world_spell_wunderheilung",
+      "driver": "twna",
+      "line": 319,
+      "effect_ids": [
+        "twna_l319"
+      ],
+      "evidence": "J=4 -> Z. 312 (IFAS<10)",
+      "print_texts": [],
+      "raw_line": "GOSUB270:SYS6041:POKES+5,10:POKE53281,5:POKE53281,5:POKES+4,17:FORI=1TO55:POKES+1,I:NEXT:FORI=1TO55:POKES+1,56-I:NEXT:POKE53281,0:POKE53280,0:IFJ>HM-HPTHENJ=HM-HP"
+    },
+    {
+      "event_id": "world_spell_schutzschild",
+      "driver": "twna",
+      "line": 325,
+      "effect_ids": [
+        "twna_l325"
+      ],
+      "evidence": "J=3 -> Z. 321 (Z=10)",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKE53281,2:POKE53281,2:POKES+4,33:FORI=0TO150STEP3:POKES+1,153-I:NEXT:POKE53281,0:POKE53280,0:POKE49284,13:POKE55726,7:POKE1454,19:RETURN"
+    },
+    {
+      "event_id": "world_spell_totenbann",
+      "driver": "twna",
+      "line": 329,
+      "effect_ids": [
+        "twna_l329"
+      ],
+      "evidence": "J=8 -> Z. 326 (Z=20)",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,143:POKE53281,7:POKE53280,7:POKES+4,129:FORI=1TO240STEP3:POKES+1,I:NEXT:POKE53281,1:POKE53280,1:FORI=0TO333:NEXT:POKE53281,7:POKE53280,7:FORI=1TO240STEP3:POKES+1,240-I:NEXT:SYS6041:POKE53281,0:POKE53280,0:FORI=0TOMZ:J=M(I):IFJ<99GOTO331"
+    },
+    {
+      "event_id": "world_combat_enemy_destroyed_by_spell",
+      "driver": "twna",
+      "line": 333,
+      "strike_jiffies": 19.25,
+      "effect_ids": [
+        "twna_l333"
+      ],
+      "evidence": "M(I)=99 auf derselben Zeile -- der Gegner verschwindet.",
+      "print_texts": [],
+      "raw_line": "POKE51223,7:M(I)=99:POKEH,23:SYS6041:POKES+5,9:POKES+1,FNR(6):POKES+4,129:SYS4361:POKEH,Q(I):IFJ=22THENPOKEH,24"
+    },
+    {
+      "event_id": "world_spell_lichtschild",
+      "driver": "twna",
+      "line": 341,
+      "effect_ids": [
+        "twna_l341"
+      ],
+      "evidence": "J=6 -> Z. 337 (Z=15)",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKE53281,10:POKE53281,10:POKES+4,33:FORI=3TO193STEP2:POKES+1,I:NEXT:POKE53281,0:POKE53280,0:POKE49285,13:POKE55726,7:POKE1454,12:RETURN"
+    },
+    {
+      "event_id": "world_spell_gewandtheit",
+      "driver": "twna",
+      "line": 345,
+      "effect_ids": [
+        "twna_l345"
+      ],
+      "evidence": "J=7 -> Z. 342 (Z=20)",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,11:POKES+4,17:FORI=3TO150STEP3:POKES+1,I:POKE53281,3:POKE53280,3:POKES+1,153-I:POKE53281,0:POKE53280,0:NEXT:POKE49282,23:POKE55728,3:POKE1456,7:RETURN"
+    },
+    {
+      "event_id": "world_spell_donnerkeil",
+      "driver": "twna",
+      "line": 349,
+      "effect_ids": [
+        "twna_l349"
+      ],
+      "evidence": "J=9 -> Z. 346",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKES+4,33:POKE53281,14:POKE53280,14:FORI=153TO3STEP-3:POKES+1,I:NEXT:POKE53281,0:POKE53280,0:ZZ=1"
+    },
+    {
+      "event_id": "world_spell_gift_und_galle",
+      "driver": "twna",
+      "line": 356,
+      "effect_ids": [
+        "twna_l356"
+      ],
+      "evidence": "J=10 -> Z. 353",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKES+4,129:POKE53281,13:POKE53280,13:FORI=123TO3STEP-3:POKES+1,I:NEXT:POKE53281,0:POKE53280,0:ZZ=2:GOTO350"
+    },
+    {
+      "event_id": "world_spell_feuerball",
+      "driver": "twna",
+      "line": 360,
+      "effect_ids": [
+        "twna_l360"
+      ],
+      "evidence": "J=11 -> Z. 357",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKES+4,129:POKE53281,10:POKE53280,10:FORI=3TO123STEP3:POKES+1,I:NEXT:POKE53281,0:POKE53280,0:ZZ=3:GOTO350"
+    },
+    {
+      "event_id": "world_spell_furchtfluch",
+      "driver": "twna",
+      "line": 364,
+      "effect_ids": [
+        "twna_l364"
+      ],
+      "evidence": "J=13 -> Z. 361",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,11:POKES+4,33:POKE53281,4:POKE53280,4:FORI=3TO123STEP3:POKES+1,I:POKES+1,126-I:NEXT:POKE53281,0:POKE53280,0:FORI=0TOMZ:IFM(I)=0ORM(I)=10ORM(I)=11ORM(I)=12ORM(I)=18THENL(I)=1"
+    },
+    {
+      "event_id": "world_spell_flammenspur",
+      "driver": "twna",
+      "line": 369,
+      "effect_ids": [
+        "twna_l369"
+      ],
+      "evidence": "J=12 -> Z. 366",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,10:POKES+4,129:POKE53281,7:POKE53280,7:FORI=1TO5:FORJ=3TO99STEP3:POKES+1,J:NEXTJ,I:POKE53281,0:POKE53280,0:ZZ=4:GOTO350"
+    },
+    {
+      "event_id": "world_spell_zeit_gefrier",
+      "driver": "twna",
+      "line": 373,
+      "effect_ids": [
+        "twna_l373"
+      ],
+      "evidence": "J=14 -> Z. 370",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,11:POKES+4,17:POKE53281,15:POKE53280,15:FORI=1TO7:FORJ=3TO99STEP3:POKES+1,J:NEXTJ,I:POKE53281,0:POKE53280,0:POKE49283,13:POKE55730,15:POKE1458,26:RETURN"
+    },
+    {
+      "event_id": "world_spell_todesblitz",
+      "driver": "twna",
+      "line": 377,
+      "effect_ids": [
+        "twna_l377"
+      ],
+      "evidence": "J=15 -> Z. 374",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:SYS6041:POKES+5,11:POKES+4,129:POKE53281,6:POKE53280,6:FORI=10TO80STEP10:FORJ=ITOI+30:POKES+1,J:NEXTJ,I:POKE53281,0:POKE53280,0:ZZ=5:GOTO350"
+    },
+    {
+      "event_id": "world_spell_mag_bombe",
+      "driver": "twna",
+      "line": 381,
+      "effect_ids": [
+        "twna_l381"
+      ],
+      "evidence": "J=16 -> Z. 378 (Z=25). Der Klang laeuft dreimal drei Schlaege (FORI=1TO3 mit GOSUB387 in den Blitzfarben 1/7/10).",
+      "print_texts": [],
+      "raw_line": "GOSUB306:GOSUB270:FORI=1TO3:Z=1:GOSUB387:Z=7:GOSUB387:Z=10:GOSUB387:Z=.:GOSUB388:GOSUB388:NEXT:FORI=0TOMZ:IFM(I)=99GOTO386"
+    },
+    {
+      "event_id": "world_combat_enemy_hit_by_spell",
+      "driver": "twna",
+      "line": 382,
+      "strike_jiffies": 8.74,
+      "effect_ids": [
+        "twna_l382"
+      ],
+      "evidence": "L(I)=L(I)-20 auf derselben Zeile.",
+      "print_texts": [],
+      "raw_line": "H=832+X(I)+11*Y(I):HQ=PEEK(H):POKE51223,7:POKEH,23:SYS4361:SYS6041:POKES+5,9:POKES+1,FNR(6):POKES+4,129:L(I)=L(I)-20:IFL(I)>.THENPOKEH,HQ:SYS4361:GOTO386"
+    },
+    {
+      "event_id": "world_combat_player_hit_by_own_spell",
+      "driver": "twna",
+      "line": 386,
+      "strike_jiffies": 73.1,
+      "effect_ids": [
+        "twna_l386"
+      ],
+      "evidence": "HP=HP-20 auf derselben Zeile (MAG. BOMBE trifft auch den Zauberer).",
+      "print_texts": [],
+      "raw_line": "NEXT:POKE51223,7:POKEP,23:SYS4361:SYS6041:POKES+5,11:POKES+1,3:POKES+4,129:HP=HP-20:POKE49231,HP/256:POKE49230,HP-256*PEEK(49231):GOSUB466:POKEP,27:SYS4361:RETURN"
+    },
+    {
+      "event_id": "world_catapult_fires",
+      "driver": "twna",
+      "line": 449,
+      "effect_ids": [
+        "twna_l590"
+      ],
+      "evidence": "Richtungswahl in Z. 442-448 (NORD/SUED/WEST/OST), dann Schussklang.",
+      "print_texts": [],
+      "raw_line": "H=892:X=0:Y=0:HQ=30:POKE51221,15:GOSUB590"
+    },
+    {
+      "event_id": "world_catapult_impact",
+      "driver": "twna",
+      "line": 453,
+      "effect_ids": [
+        "twna_l592"
+      ],
+      "evidence": "Einschlag; Z. 456 druckt \"<NAME> VERTRIEBEN!\".",
+      "print_texts": [],
+      "raw_line": "POKE51223,10:POKEH,23:SYS4361:GOSUB592:FORI=0TO9:IFPEEK(49188+I)=((256+X)AND255)ANDPEEK(49198+I)=((256+Y)AND255)GOTO455"
+    },
+    {
+      "event_id": "world_pause",
+      "driver": "twna",
+      "line": 457,
+      "effect_ids": [
+        "twna_l591"
+      ],
+      "evidence": "PRINT\"    P A U S E\" auf derselben Zeile.",
+      "print_texts": [
+        "P A U S E"
+      ],
+      "raw_line": "PRINT\"[9D]  [13]\":GOSUB591:FORI=1TO6:SYS5681:NEXT:PRINT\"[90]    P A U S E[13]\":FORI=1TO5:SYS5681:NEXT"
+    },
+    {
+      "event_id": "world_step",
+      "driver": "twna",
+      "line": 582,
+      "effect_ids": [
+        "twna_l584",
+        "twna_l585",
+        "twna_l585",
+        "twna_l586",
+        "twna_l584"
+      ],
+      "evidence": "ONPEEK(49157)GOSUB584,585,585,586,584 -- Schrittklang je Reisemodus ($C005). Der Klang haengt am Transportmittel, nicht am Gelaende.",
+      "print_texts": [],
+      "raw_line": "ONPEEK(49157)GOSUB584,585,585,586,584:WH=WH-1:IFWH=.ORWH>2ORPEEK(2)=5ORPEEK(49346)=.GOTO4"
+    },
+    {
+      "event_id": "druid_magic_receptivity_raised",
+      "driver": "twnb",
+      "line": 1004,
+      "effect_ids": [
+        "twnb_l1004"
+      ],
+      "evidence": "Z. 1000-1003: \"OH, ICH SEHE, DU BIST JETZT AUF STUFE <n>. DARUM ERHOEHE ICH NUN DEINE EMPFAENGLICHKEIT FUER MAGIE.\" Z. 1004 uebernimmt mit POKE49235,PEEK(49237) das neue Astralmaximum.",
+      "print_texts": [],
+      "raw_line": "S=54272:SYS6041:POKES+5,10+160:POKES+4,33:K=7:POKE49235,PEEK(49237)"
+    },
+    {
+      "event_id": "training_attack_or_parry",
+      "driver": "twnc",
+      "line": 1080,
+      "effect_ids": [
+        "twnc_l1080"
+      ],
+      "evidence": "Z. 1075/1076 fragen \"MOECHTEST DU DEINE ATTACKE ODER DEINE PARADE VERBESSERN?\"; Z. 1077 erhoeht POKE49228 (Attacke), Z. 1083 POKE49229 (Parade). Zehn Durchlaeufe mit Rahmenblitz 10; die Haltedauer je Ton wird mit K=60+200*RND(TI) neu gewuerfelt.",
+      "print_texts": [],
+      "raw_line": "FORI=0TO9:POKE53280,10:SYS6041:POKES+5,8:POKES+1,50+30*RND(TI)"
+    },
+    {
+      "event_id": "healer_treatment",
+      "driver": "twnd",
+      "line": 1034,
+      "effect_ids": [
+        "twnd_l1034"
+      ],
+      "evidence": "Sammelpunkt beider Behandlungen: Z. 1033 (ENTGIFTEN, Z=5) und Z. 1039 (REGENERIEREN, Z=18) springen beide hierher, erst danach folgt in Z. 1037 PRINT\"NUN BIST DU\" / \"GEHEILT.\". Zwei Stimmen (Dreieck + Rauschen), die Z. 1035 gemeinsam hochfahren; der Wechselblitz derselben Zeile (K=Z-K) haengt an Z, ist also je Behandlung ein anderes Farbpaar.",
+      "print_texts": [],
+      "raw_line": "POKES+5,201:POKES+12,201:POKES+11,129:POKES+4,17:K=5",
+      "also_at": [
+        "twnb Z.510",
+        "twnc Z.1034",
+        "twne Z.1034",
+        "twnf Z.1034",
+        "twng Z.1034",
+        "twnh Z.1034",
+        "twni Z.1034",
+        "twnj Z.1034"
+      ]
+    },
+    {
+      "event_id": "location_step",
+      "driver": "twnd",
+      "line": 6100,
+      "effect_ids": [
+        "twnd_l6100"
+      ],
+      "evidence": "Sammelpunkt der vier Bewegungszeilen 212/222/232/236 -- die springen erst hierher, nachdem der Schritt tatsaechlich ausgefuehrt ist (POKEP,Q:Q=J:P=P+/-...). Gegenstueck zu twna Z. 582 und twnm Z. 220.",
+      "print_texts": [],
+      "raw_line": "POKES+4,0:POKES+5,16:POKES+1,12:POKES+4,129:GOTO100",
+      "also_at": [
+        "twnb Z.202",
+        "twnc Z.6100",
+        "twne Z.6100",
+        "twnf Z.6100",
+        "twng Z.6100",
+        "twnh Z.6100",
+        "twni Z.6100",
+        "twnj Z.6100",
+        "twnk Z.6100",
+        "twnl Z.6100",
+        "twno Z.6100",
+        "twnq Z.6100"
+      ]
+    },
+    {
+      "event_id": "training_strength",
+      "driver": "twne",
+      "line": 1162,
+      "effect_ids": [
+        "twne_l1162"
+      ],
+      "evidence": "Z. 1161 \"GUT, LASS UNS TRAINIEREN.\"; Z. 1166 setzt POKE49224,SR+1 (Kraft). Acht Durchlaeufe mit Rahmenblitz 4. Die laengsten Toene aller vier Trainingsschleifen: K=400*RND(TI)+200 zieht aus [200,600) statt aus [51,250], im Mittel 949 ms je Ton.",
+      "print_texts": [],
+      "raw_line": "FORI=0TO7:POKE53280,4:SYS6041:POKES+5,73:POKES+1,22:POKES+4,129"
+    },
+    {
+      "event_id": "training_dexterity",
+      "driver": "twnf",
+      "line": 1114,
+      "effect_ids": [
+        "twnf_l1114"
+      ],
+      "evidence": "Z. 1114 \"ALSO GUT, LASS UNS UEBEN...\"; Z. 1116 erhoeht POKE49225 (Geschick). Sieben Durchlaeufe mit Rahmenblitz 13; die Haltedauer je Ton wird mit K=FNR(200)+50 neu gewuerfelt.",
+      "print_texts": [
+        "ALSO GUT, LASS",
+        "UNS ÜBEN..."
+      ],
+      "raw_line": "PRINT\"ALSO GUT, LASS[13]\":SYS5681:PRINT\"UNS ÜBEN...[13]\":SYS5681:FORI=0TO6:SYS6041"
+    },
+    {
+      "event_id": "training_charisma",
+      "driver": "twng",
+      "line": 1114,
+      "effect_ids": [
+        "twng_l1114"
+      ],
+      "evidence": "Z. 1114 \"GUT, ICH ZEIGE ES DIR...\"; Z. 1116 erhoeht POKE49227 (Charisma). Sieben Durchlaeufe mit Rahmenblitz 4. Nicht bytegleich zu twnf Z. 1115: anderer Rahmenfarbwert und Steuerbyte 21 (Ringmodulation) statt 33 -- und deshalb eine eigene Rumpfform mit eigenem Messwert, kein geerbter.",
+      "print_texts": [
+        "GUT, ICH ZEIGE",
+        "ES DIR..."
+      ],
+      "raw_line": "PRINT\"GUT, ICH ZEIGE[13]\":SYS5681:PRINT\"ES DIR...[13]\":SYS5681:FORI=0TO6:SYS6041"
+    },
+    {
+      "event_id": "city_gate_toll_paid",
+      "driver": "twnj",
+      "line": 1011,
+      "effect_ids": [
+        "twnj_l1011"
+      ],
+      "evidence": "Z. 1005-1009: \"WER HIER HEREIN WILL, MUSS ABER STEUERN ZAHLEN\" -- Z=50, GOSUB9000 kassiert; Z. 1010 oeffnet mit vier POKEs das Tor.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,16:POKES+1,12:POKES+4,129:GOTO897"
+    },
+    {
+      "event_id": "gambling_cards_shuffled",
+      "driver": "twnj",
+      "line": 4140,
+      "effect_ids": [
+        "twnj_l4140"
+      ],
+      "evidence": "Z. 4130 druckt \"ICH MISCHE...\"; die Rampe 77->99 laeuft dazu.",
+      "print_texts": [],
+      "raw_line": "FORI=77TO99:SYS6041:POKES+5,5:POKES+1,I:POKES+4,129:FORJ=0TO9:NEXTJ,I"
+    },
+    {
+      "event_id": "gambling_card_dealt",
+      "driver": "twnj",
+      "line": 5020,
+      "effect_ids": [
+        "twnj_l5020"
+      ],
+      "evidence": "Z. 5010/5020 zeichnen die Kartenrueckseite, danach 250 Warteschleifen -- der Kartenwert wird erst in Z. 5030 gewuerfelt.",
+      "print_texts": [],
+      "raw_line": "PRINT\"[C0][C0][C0][BD][91][91][91][91][9D][9D][9D][9D]\";:SYS6041:POKES+5,7:POKES+1,99:POKES+4,129:FORJ=0TO250:NEXT"
+    },
+    {
+      "event_id": "gambling_card_revealed",
+      "driver": "twnj",
+      "line": 5060,
+      "effect_ids": [
+        "twnj_l5060"
+      ],
+      "evidence": "Z. 5030-5050 wuerfeln L=1..7 und drucken den Wert; Z. 5050 zaehlt P=P+L und K=K+1 (Punktestand und Kartenzahl).",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,5:POKES+1,66:POKES+4,129"
+    },
+    {
+      "event_id": "magic_order_bannbrecher",
+      "driver": "twnk",
+      "line": 3022,
+      "effect_ids": [
+        "twnk_l3022"
+      ],
+      "evidence": "Z. 3000-3002: \"DER EINZIGE ZAUBER, DER HIER AUSGELOEST WERDEN KANN, IST DER BANNBRECHER.\" AS-30 und drei Zutaten; Z. 3020 fuellt die leeren Kartenzellen mit Kachel 11.",
+      "print_texts": [],
+      "raw_line": "NEXT:POKE53281,14:SYS6041:POKES+5,10:POKES+4,33",
+      "also_at": [
+        "twnl Z.3022"
+      ]
+    },
+    {
+      "event_id": "dungeon_bump_into_wall",
+      "driver": "twnm",
+      "line": 212,
+      "effect_ids": [
+        "twnm_l30053"
+      ],
+      "evidence": "PRINT\"RUMMS!\" -- die Zielzelle ist Mauer (1) oder eine noch verschlossene Tuer (2 bei T=.).",
+      "print_texts": [
+        "RUMMS!"
+      ],
+      "raw_line": "IFPEEK(J)=1OR(PEEK(J)=2ANDT=.)THENSYS5681:PRINT\"[96]RUMMS![13]\":GOSUB30053:GOTO100",
+      "also_at": [
+        "twnp Z.212"
+      ]
+    },
+    {
+      "event_id": "dungeon_step",
+      "driver": "twnm",
+      "line": 220,
+      "effect_ids": [
+        "twnm_l30000"
+      ],
+      "evidence": "`P=J:GOSUB30000` -- der ausgefuehrte Vorwaertsschritt. Dieselbe Zeile prueft mit IFF=1, ob genau dieser Schritt das Licht aufgebraucht hat; Z. 222 zaehlt danach herunter.",
+      "print_texts": [
+        "DAS LICHT IST"
+      ],
+      "raw_line": "P=J:GOSUB30000:T=.:IFF=1THENSYS5681:PRINT\"[9A]DAS LICHT IST[13]\":SYS5681:PRINT\"VERBRAUCHT![13]",
+      "also_at": [
+        "twnp Z.220"
+      ]
+    },
+    {
+      "event_id": "dungeon_light_lit",
+      "driver": "twnm",
+      "line": 810,
+      "effect_ids": [
+        "twnm_l810"
+      ],
+      "evidence": "PRINT\"BRENNT!\" nach ENTZUENDE FACKEL/LAMPE (Z. 800-804). Die Rampe steht in Z. 812 (Fortsetzungszeile).",
+      "print_texts": [
+        "BRENNT!"
+      ],
+      "raw_line": "SYS5681:PRINT\"[9E]BRENNT![13]\":SYS6041:POKES+5,10:POKES+4,129",
+      "also_at": [
+        "twnp Z.810"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_encounter_starts",
+      "driver": "twnm",
+      "line": 1012,
+      "effect_ids": [
+        "twnm_l1012"
+      ],
+      "evidence": "Z. 1010 druckt \"<NAME>\" / \"GREIFT AN!\". Zwei Stimmen werden hier gegatet, die gegenlaeufige Rampe folgt in Z. 1016.",
+      "print_texts": [],
+      "raw_line": "POKES+6,250:POKES+13,250:POKES+4,33:POKES+11,33",
+      "also_at": [
+        "twnp Z.1012"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_player_miss",
+      "driver": "twnm",
+      "line": 1512,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "PRINT\"VERFEHLT!\"",
+      "print_texts": [
+        "VERFEHLT!"
+      ],
+      "raw_line": "PRINT\"VERFEHLT![13]\";:GOSUB30050:GOTO2000",
+      "also_at": [
+        "twnp Z.1512"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_player_critical_hit",
+      "driver": "twnm",
+      "line": 1520,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "IFJ<3 -- PRINT\"IST DURCH EINEN\", also der kritische Treffer.",
+      "print_texts": [
+        "IST DURCH EINEN"
+      ],
+      "raw_line": "IFJ<3THENPRINT\"IST DURCH EINEN[13]\":SYS5681:POKE53281,6:GOSUB30054",
+      "also_at": [
+        "twnp Z.1520"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_parries",
+      "driver": "twnm",
+      "line": 1540,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "PRINT\"HAT PARIERT.\"",
+      "print_texts": [
+        "HAT PARIERT."
+      ],
+      "raw_line": "GOSUB30052:PRINT\"HAT PARIERT.[13]\":GOTO2000",
+      "also_at": [
+        "twnp Z.1540"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_player_hits",
+      "driver": "twnm",
+      "line": 1600,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "PRINT\"IST \" -- Namenszeile des Treffers.",
+      "print_texts": [
+        "IST"
+      ],
+      "raw_line": "PRINT\"IST \";:POKE53281,5:GOSUB30054",
+      "also_at": [
+        "twnp Z.1600"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_player_flees",
+      "driver": "twnm",
+      "line": 1800,
+      "effect_ids": [
+        "twnm_l1800"
+      ],
+      "evidence": "PRINT\"RUECKZUG\"; Z. 1802 druckt \"-- DU FLIEHST --\".",
+      "print_texts": [
+        "RÜCKZUG"
+      ],
+      "raw_line": "PRINT\"RÜCKZUG[13]\":SYS6041:POKES+5,10:POKES+4,33:FORI=5TO50:POKES+1,I:NEXT",
+      "also_at": [
+        "twnp Z.1800"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_misses",
+      "driver": "twnm",
+      "line": 2050,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "IFFNR(20)>PEEK(50724+M) -- Trefferwurf des Gegners misslungen.",
+      "print_texts": [],
+      "raw_line": "IFFNR(20)>PEEK(50724+M)THENGOSUB30050:GOTO1100",
+      "also_at": [
+        "twnp Z.2050"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_player_parries",
+      "driver": "twnm",
+      "line": 2330,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "PRINT\"DU PARIERST.\"",
+      "print_texts": [
+        "DU PARIERST."
+      ],
+      "raw_line": "GOSUB30052:SYS5681:PRINT\"[9C]DU PARIERST.[13]\":GOTO1100",
+      "also_at": [
+        "twnp Z.2330"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_hits",
+      "driver": "twnm",
+      "line": 2340,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "Schadensberechnung K=PEEK(50660+M)/2+2 unmittelbar nach dem Klang.",
+      "print_texts": [],
+      "raw_line": "POKE53281,2:GOSUB30054:K=PEEK(50660+M)/2+2",
+      "also_at": [
+        "twnp Z.2340"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_flees",
+      "driver": "twnm",
+      "line": 2800,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "Z. 2020 `IFML/PEEK(50628+M)<.21AND1=FNR(3)` -- ab 20 % Vitalitaet mit 1-zu-3-Chance; Z. 2810 druckt \"IST GEFLOHEN.\".",
+      "print_texts": [],
+      "raw_line": "GOSUB30052:SYS5681:PRINT\"[99]\"M$(M);",
+      "also_at": [
+        "twnp Z.2800"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_casts_spell",
+      "driver": "twnm",
+      "line": 2920,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "Zauberversuch; IFFNR(20)<=KG bricht danach ab (Klugheitsprobe).",
+      "print_texts": [],
+      "raw_line": "POKE53281,1:SYS5681:GOSUB30052:IFFNR(20)<=KGTHENPOKE53281,0:GOTO1100",
+      "also_at": [
+        "twnp Z.2920"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_spell_warded",
+      "driver": "twnm",
+      "line": 2922,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "PEEK(49285) = LICHTSCHILD, Gegenstueck zu twna Z. 220.",
+      "print_texts": [],
+      "raw_line": "IFPEEK(49285)THENPOKE53281,10:POKE53280,10:GOSUB30052:POKE53281,0:POKE53280,0",
+      "also_at": [
+        "twnp Z.2922"
+      ]
+    },
+    {
+      "event_id": "dungeon_combat_enemy_spell_hits",
+      "driver": "twnm",
+      "line": 2930,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "Z. 2925 druckt \"DIE MAGIE DES\" / \"<NAME>S\" / \"HAT DICH\"; der Klang steht am Ende der Wirkungszeile.",
+      "print_texts": [],
+      "raw_line": "SYS5681:POKE53281,0:GOSUB30054:GOTO2410",
+      "also_at": [
+        "twnp Z.2930"
+      ]
+    },
+    {
+      "event_id": "dungeon_goblin_steals_food",
+      "driver": "twnm",
+      "line": 2940,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "Z. 2942 druckt \"KOBOLD STIEHLT DIR NAHRUNG!\", Z. 2944 zieht den Vorrat ab (NA=NA-FNR(NA/4)-4).",
+      "print_texts": [],
+      "raw_line": "POKE53281,8:SYS5681:GOSUB30052",
+      "also_at": [
+        "twnp Z.2940"
+      ]
+    },
+    {
+      "event_id": "dungeon_poison_damage",
+      "driver": "twnm",
+      "line": 3250,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "Z. 3252 PRINT\"DAS GIFT WIRKT!\", HP=HP-FNR(PEEK(49245)), K=1.",
+      "print_texts": [],
+      "raw_line": "GOSUB30054:SYS5681",
+      "also_at": [
+        "twnp Z.3250"
+      ]
+    },
+    {
+      "event_id": "dungeon_starvation_damage",
+      "driver": "twnm",
+      "line": 3280,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "Z. 3282 PRINT\"DU HUNGERST!\", K=2.",
+      "print_texts": [],
+      "raw_line": "GOSUB30054:SYS5681",
+      "also_at": [
+        "twnp Z.3280"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_fails",
+      "driver": "twnm",
+      "line": 4091,
+      "effect_ids": [
+        "twnm_l4091"
+      ],
+      "evidence": "Z. 4090 PRINT\"GELINGT NICHT!\" -- EIN Fehlschlagklang fuer alle Zauber, weil jeder Zweig mit IFFNR(20)>CHGOTO4090 dorthin springt.",
+      "print_texts": [],
+      "raw_line": "SYS5681:POKES+5,10:POKES+4,33:FORI=0TO45:POKES+1,46-I:NEXT:GOTO3304",
+      "also_at": [
+        "twnp Z.4091"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_mag_licht",
+      "driver": "twnm",
+      "line": 4126,
+      "strike_jiffies": 2.59,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "J=1 -> Z. 4120 (Z=2). F=100 am Zeilenende; der Klang laeuft neunmal in einer Schleife. Auf der WELTKARTE ist derselbe Zauber stumm (twna Z. 295 faengt J=1 ab) -- die beiden Sprungtabellen sind nicht deckungsgleich.",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:POKE53281,7:FORI=1TO9:GOSUB30050:NEXT:POKE53281,0:F=100",
+      "also_at": [
+        "twnp Z.4126"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_gift_neutral",
+      "driver": "twnm",
+      "line": 4160,
+      "effect_ids": [
+        "twnm_l4160"
+      ],
+      "evidence": "J=2 -> Z. 4150 (Z=5)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKE53281,13:POKE53281,13:POKES+4,17",
+      "also_at": [
+        "twnp Z.4160"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_wunderheilung",
+      "driver": "twnm",
+      "line": 4214,
+      "effect_ids": [
+        "twnm_l4214"
+      ],
+      "evidence": "J=4 -> Z. 4200 (Z=10)",
+      "print_texts": [],
+      "raw_line": "GOSUB3304:SYS6041:POKES+5,10:POKE53281,5:POKE53281,5:POKES+4,17",
+      "also_at": [
+        "twnp Z.4214"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_schutzschild",
+      "driver": "twnm",
+      "line": 4254,
+      "effect_ids": [
+        "twnm_l4254"
+      ],
+      "evidence": "J=3 -> Z. 4250 (Z=10)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKE53281,2:POKE53281,2:POKES+4,33",
+      "also_at": [
+        "twnp Z.4254"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_lichtschild",
+      "driver": "twnm",
+      "line": 4354,
+      "effect_ids": [
+        "twnm_l4354"
+      ],
+      "evidence": "J=6 -> Z. 4350 (Z=15)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKE53281,10:POKE53281,10:POKES+4,33",
+      "also_at": [
+        "twnp Z.4354"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_gewandtheit",
+      "driver": "twnm",
+      "line": 4404,
+      "effect_ids": [
+        "twnm_l4404"
+      ],
+      "evidence": "J=7 -> Z. 4400 (Z=20)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,11:POKES+4,17:FORI=3TO150STEP3",
+      "also_at": [
+        "twnp Z.4404"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_donnerkeil",
+      "driver": "twnm",
+      "line": 4504,
+      "effect_ids": [
+        "twnm_l4504"
+      ],
+      "evidence": "J=9 -> Z. 4500 (Z=5)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKES+4,33:POKE53281,14:POKE53280,14",
+      "also_at": [
+        "twnp Z.4504"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_gift_und_galle",
+      "driver": "twnm",
+      "line": 4554,
+      "effect_ids": [
+        "twnm_l4554"
+      ],
+      "evidence": "J=10 -> Z. 4550 (Z=7)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKES+4,129:POKE53281,13:POKE53280,13",
+      "also_at": [
+        "twnp Z.4554"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_feuerball",
+      "driver": "twnm",
+      "line": 4604,
+      "effect_ids": [
+        "twnm_l4604"
+      ],
+      "evidence": "J=11 -> Z. 4600 (Z=10)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,10:POKES+4,129:POKE53281,10:POKE53280,10",
+      "also_at": [
+        "twnp Z.4604"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_zeit_gefrier",
+      "driver": "twnm",
+      "line": 4754,
+      "effect_ids": [
+        "twnm_l4754"
+      ],
+      "evidence": "J=14 -> Z. 4750 (Z=25)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,11:POKES+4,17:POKE53281,15:POKE53280,15",
+      "also_at": [
+        "twnp Z.4754"
+      ]
+    },
+    {
+      "event_id": "dungeon_spell_todesblitz",
+      "driver": "twnm",
+      "line": 4804,
+      "effect_ids": [
+        "twnm_l4804"
+      ],
+      "evidence": "J=15 -> Z. 4800 (Z=20)",
+      "print_texts": [],
+      "raw_line": "GOSUB4110:GOSUB3304:SYS6041:POKES+5,11:POKES+4,129:POKE53281,6:POKE53280,6",
+      "also_at": [
+        "twnp Z.4804"
+      ]
+    },
+    {
+      "event_id": "dungeon_treasure_gold_found",
+      "driver": "twnm",
+      "line": 5206,
+      "strike_jiffies": 3.19,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "H=0-Zweig der Fallentabelle: PRINT\"<n> GOLDSTUECKEN!\"; der Klang laeuft G*1,5-mal in einer Schleife (G = gefundene Goldmenge).",
+      "print_texts": [
+        "GOLDSTÜCKEN!"
+      ],
+      "raw_line": "IFH=.THENSYS5681:PRINTMID$(STR$(G),2)\" GOLDSTÜCKEN![13]\":FORI=1TOG*1.5:GOSUB30052:NEXT",
+      "also_at": [
+        "twnp Z.5206"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_evaded",
+      "driver": "twnm",
+      "line": 5212,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "PRINT\"GERADE NOCH AUSGEWICHEN.\"",
+      "print_texts": [
+        "GERADE NOCH",
+        "AUSGEWICHEN."
+      ],
+      "raw_line": "IFGE>FNR(22)THENGOSUB30052:PRINT\"[9B]GERADE NOCH[13]\":SYS5681:PRINT\"AUSGEWICHEN.[13]\":GOTO100",
+      "also_at": [
+        "twnp Z.5212"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_rockfall",
+      "driver": "twnm",
+      "line": 5221,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "PRINT\"STEINSCHLAG!\"",
+      "print_texts": [
+        "STEINSCHLAG!"
+      ],
+      "raw_line": "POKE53281,4:GOSUB30054:PRINT\"[9B]STEINSCHLAG![13]\":J=FNR(6)+1",
+      "also_at": [
+        "twnp Z.5221"
+      ]
+    },
+    {
+      "event_id": "dungeon_magic_wind_blows_out_light",
+      "driver": "twnm",
+      "line": 5233,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "F=. auf derselben Zeile -- der Lichtzaehler wird geloescht.",
+      "print_texts": [],
+      "raw_line": "F=.:GOSUB30050:GOSUB300:GOTO100",
+      "also_at": [
+        "twnp Z.5233"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_acid",
+      "driver": "twnm",
+      "line": 5241,
+      "strike_jiffies": 2.26,
+      "effect_ids": [
+        "twnm_l30000"
+      ],
+      "evidence": "PRINT\"SAEURE TROPFT HERAB!\"",
+      "print_texts": [
+        "SÄURE TROPFT",
+        "HERAB!"
+      ],
+      "raw_line": "POKE53281,3:PRINT\"[9B]SÄURE TROPFT[13]\":SYS5681:PRINT\"HERAB![13]\":FORI=0TO9:GOSUB30000:NEXT",
+      "also_at": [
+        "twnp Z.5241"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_gas",
+      "driver": "twnm",
+      "line": 5251,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "PRINT\"GAS STROEMT AUS; DU BIST\"",
+      "print_texts": [
+        "GAS STRÖMT AUS;"
+      ],
+      "raw_line": "POKE53281,13:GOSUB30050:PRINT\"[99]GAS STRÖMT AUS;[13]\":SYS5681:PRINT\"DU BIST[13]",
+      "also_at": [
+        "twnp Z.5251"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_astral_drain",
+      "driver": "twnm",
+      "line": 5262,
+      "strike_jiffies": 3.21,
+      "effect_ids": [
+        "twnm_l30050",
+        "twnm_l30054"
+      ],
+      "evidence": "PRINT\"ASTRALPUNKTE!\"",
+      "print_texts": [
+        "ASTRALPUNKTE!"
+      ],
+      "raw_line": "PRINT\"ASTRALPUNKTE![13]\":FORI=0TO9:POKE53281,3:GOSUB30050:POKE53281,4:GOSUB30054:NEXT",
+      "also_at": [
+        "twnp Z.5262"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_arrow",
+      "driver": "twnm",
+      "line": 5271,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "PRINT\"EIN PFEIL AUS DEM DUNKEL!\"",
+      "print_texts": [
+        "EIN PFEIL AUS",
+        "DEM DUNKEL!"
+      ],
+      "raw_line": "POKE53281,14:PRINT\"[9B]EIN PFEIL AUS[13]\":SYS5681:PRINT\"DEM DUNKEL![13]\":GOSUB30050",
+      "also_at": [
+        "twnp Z.5271"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_needle",
+      "driver": "twnm",
+      "line": 5281,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "PRINT\"DURCH EINE NADELFALLE\"",
+      "print_texts": [
+        "DURCH EINE"
+      ],
+      "raw_line": "POKE53281,5:GOSUB30054:PRINT\"[99]DURCH EINE[13]\":SYS5681:PRINT\"NADELFALLE[13]",
+      "also_at": [
+        "twnp Z.5281"
+      ]
+    },
+    {
+      "event_id": "dungeon_trap_explosion",
+      "driver": "twnm",
+      "line": 5290,
+      "effect_ids": [
+        "twnm_l5290"
+      ],
+      "evidence": "PRINT\"EXPLOSION!\" -- achte und letzte Falle (H=7 faellt in Z. 5280 durch). Einzige Falle, deren Klang nicht per GOSUB kommt, sondern inline in der Zeile steht (POKES+5,12:POKES+1,3:POKES+4,129); deshalb gehoert auch POKE53281,7 derselben Zeile zum Effekt.",
+      "print_texts": [
+        "EXPLOSION!"
+      ],
+      "raw_line": "POKE53281,7:PRINT\"[81]EXPLOSION![13]\":SYS6041:POKES+5,12:POKES+1,3:POKES+4,129",
+      "also_at": [
+        "twnp Z.5290"
+      ]
+    },
+    {
+      "event_id": "treasure_cave_door_opens_with_dragon_claw",
+      "driver": "twnm",
+      "line": 5410,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "BENUTZE DRAC/KRAL (Z. 5340) auf ein Tuertile (Z. 5405 PEEK(P+A(A))=5); Z. 5420 druckt \"DIE TUER OEFFNET SICH!\".",
+      "print_texts": [],
+      "raw_line": "GOSUB30050:FORI=1TO9:PRINTLEFT$(D$,9+I)SPC(8)\"        \":NEXT:T=1"
+    },
+    {
+      "event_id": "treasure_cave_crystal_shard_tone_played",
+      "driver": "twnm",
+      "line": 5520,
+      "effect_ids": [
+        "twnm_l5520"
+      ],
+      "evidence": "Z. 5510 PRINT\"DU SPIELST EINEN\"/\"TON AN.\" nach BENUTZE FLOE/GLAS (Z. 5350). Der Ton wird in Z. 5522 wieder losgelassen.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,128:POKES+6,250:POKES+1,30:POKES+4,17"
+    },
+    {
+      "event_id": "treasure_cave_crystal_shard_answers",
+      "driver": "twnm",
+      "line": 5530,
+      "effect_ids": [
+        "twnm_l5530"
+      ],
+      "evidence": "Z. 5524 PRINT\"DER SPLITTER\"/\"REAGIERT!\". ACHTUNG: das Steuerbyte 13 setzt Gate, Ring und TEST, aber KEIN Wellenformbit -- die Antwort des Splitters bleibt auf dem Chip stumm.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,128:POKES+6,250:POKES+1,30:POKES+4,13"
+    },
+    {
+      "event_id": "treasure_cave_crystal_shard_taken",
+      "driver": "twnm",
+      "line": 5552,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "POKE49351,1 auf derselben Zeile; Z. 5550 druckt \"DU NIMMST DEN\"/\"SPLITTER!\".",
+      "print_texts": [],
+      "raw_line": "PRINTLEFT$(D$,14)SPC(11)\"[98][D1][D2][11][9D][9D][D3][D4]\":POKE49351,1:GOSUB30052:GOTO100"
+    },
+    {
+      "event_id": "treasure_cave_hoard_gold",
+      "driver": "twnm",
+      "line": 5615,
+      "strike_jiffies": 2.95,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "PRINT\"DU FINDEST 500\"/\"GOLDSTUECKE!\"; Z. 5616 bucht GP=GP+500 und setzt das Einmalflag POKE49357,1.",
+      "print_texts": [
+        "DU FINDEST 500",
+        "GOLDSTÜCKE!"
+      ],
+      "raw_line": "PRINT\"[9E]DU FINDEST 500[13]\":SYS5681:PRINT\"GOLDSTÜCKE![13]\":FORI=1TO50:GOSUB30052:NEXT"
+    },
+    {
+      "event_id": "dungeon_search_finds_secret_passage",
+      "driver": "twnm",
+      "line": 6022,
+      "effect_ids": [
+        "twnm_l30050"
+      ],
+      "evidence": "H=1 aus Z. 6010 (PEEK(P+A(A))=2); Z. 6020 druckt \"DU FINDEST EINEN\"/\"GEHEIMGANG!\".",
+      "print_texts": [],
+      "raw_line": "IFH=1THENGOSUB30050:T=1:IFFTHENGOSUB6100",
+      "also_at": [
+        "twnp Z.6022"
+      ]
+    },
+    {
+      "event_id": "dungeon_magic_door_found",
+      "driver": "twnm",
+      "line": 6206,
+      "strike_jiffies": 2.86,
+      "effect_ids": [
+        "twnm_l30052"
+      ],
+      "evidence": "Z. 6030 \"DU FINDEST EINE\"/\"MAGISCHE TUER!\" springt nach 6200; die neun Klaenge begleiten den Tueraufbau. Danach entscheidet IFRS<6, ob es weitergeht.",
+      "print_texts": [],
+      "raw_line": "POKE1432,165:POKE1672,165:POKE1558,164:FORI=1TO9:GOSUB30052:NEXT:IFRS<6GOTO100",
+      "also_at": [
+        "twnp Z.6206"
+      ]
+    },
+    {
+      "event_id": "treasure_cave_magic_door_opens",
+      "driver": "twnm",
+      "line": 6220,
+      "effect_ids": [
+        "twnm_l30054"
+      ],
+      "evidence": "Nur mit der MAG. RUESTUNG (RS=6, W$(25)): Z. 6207-6212 erklaeren, dass sie aus Drachenschuppen besteht und die Tuer darauf reagiert. POKE1598,163 auf derselben Zeile setzt das Schluesselloch.",
+      "print_texts": [],
+      "raw_line": "POKE1598,163:GOSUB30054:T=.:GOTO100"
+    },
+    {
+      "event_id": "dragon_lair_step",
+      "driver": "twnn",
+      "line": 218,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Sammelpunkt der vier Richtungen (Z. 210-217): jede zeichnet die Figur an ihrer neuen Stelle und springt hierher. Z. 220 \"BLOCKIERT!\" geht NICHT ueber diese Zeile.",
+      "print_texts": [],
+      "raw_line": "PRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][13]\":GOSUB30010:GOTO2000"
+    },
+    {
+      "event_id": "dragon_lair_player_attacks",
+      "driver": "twnn",
+      "line": 314,
+      "effect_ids": [
+        "twnn_l30050"
+      ],
+      "evidence": "Der Hieb; Z. 314 wuerfelt danach ZZ=FNR(20) gegen AT. Z. 315/316 melden \"VERFEHLT!\" bzw. \"DANEBEN!\" -- beide stumm.",
+      "print_texts": [],
+      "raw_line": "GOSUB30050:ZZ=FNR(20):IFZZ<=ATGOTO320"
+    },
+    {
+      "event_id": "dragon_lair_dragon_parries",
+      "driver": "twnn",
+      "line": 326,
+      "effect_ids": [
+        "twnn_l30052"
+      ],
+      "evidence": "PRINT\"DRACHE PARIERT\" -- Z. 324 IFZZ<3ORFNR(20)>10 entscheidet.",
+      "print_texts": [
+        "DRACHE PARIERT"
+      ],
+      "raw_line": "PRINT\"[9C][B0][AE][11][9D][9D][AD][BD][91][9D][9D]\";:SYS5681:PRINT\"[91]DRACHE PARIERT[13]\":GOSUB30052"
+    },
+    {
+      "event_id": "dragon_lair_player_hits",
+      "driver": "twnn",
+      "line": 330,
+      "effect_ids": [
+        "twnn_l30054"
+      ],
+      "evidence": "Z. 330-332 melden je nach ZZ \"GETROFFEN!\", \"GUTER TREFFER!\" oder \"GLUECKSTREFFER!\"; Z. 336 zieht von M(K) ab, dem getroffenen Kopf.",
+      "print_texts": [
+        "UVWX"
+      ],
+      "raw_line": "PRINT\"[96][12]UV[11][9D][9D]WX\":GOSUB30054:SYS5681:IFZZ>2THENPRINT\"[99][91]GETROFFEN!"
+    },
+    {
+      "event_id": "dragon_lair_dragon_head_severed",
+      "driver": "twnn",
+      "line": 350,
+      "effect_ids": [
+        "twnn_l30054"
+      ],
+      "evidence": "M(K)=. und PRINT\"ABGESCHLAGEN!\" -- der Lindwurm hat drei Koepfe (K=X/2-1 aus der Spalte), und das ist das Ende von einem.",
+      "print_texts": [
+        "UVWX",
+        "ABGESCHLAGEN!"
+      ],
+      "raw_line": "M(K)=.:PRINT\"[1C][12]UV[11][9D][9D]WX[91][9D][9D]\":SYS5681:PRINT\"[96]ABGESCHLAGEN![1C][13]\":GOSUB30054"
+    },
+    {
+      "event_id": "dragon_lair_player_flees",
+      "driver": "twnn",
+      "line": 1801,
+      "effect_ids": [
+        "twnn_l1801"
+      ],
+      "evidence": "Z. 1802 \"-- DU FLIEHST --\"; erreichbar aus Z. 222 (IFY>9GOTO1800), also nur vom Ausgang aus.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,10:POKES+4,33:FORI=5TO50:POKES+1,I:NEXT"
+    },
+    {
+      "event_id": "dragon_lair_dragon_inhales",
+      "driver": "twnn",
+      "line": 2012,
+      "effect_ids": [
+        "twnn_l2012"
+      ],
+      "evidence": "Z. 2010 \"DER DRACHE HOLT\" / \"TIEF LUFT...\" -- die Rampe 100->200 laeuft mit I/10, also in Zehntelschritten.",
+      "print_texts": [],
+      "raw_line": "POKES+4,129:FORI=100TO200:POKES+1,I/10:NEXT:GOTO100"
+    },
+    {
+      "event_id": "dragon_lair_dragon_breathes_fire",
+      "driver": "twnn",
+      "line": 2028,
+      "effect_ids": [
+        "twnn_l2028"
+      ],
+      "evidence": "Z. 2026 \"DER DRACHE SPEIT\" / \"FEUER!\". Zwei Stimmen; POKEV+21,Z blendet genau die Sprites der noch lebenden Koepfe ein (Z aus Z. 2020: Summe der 2^I ueber M(I)>0).",
+      "print_texts": [],
+      "raw_line": "POKES+4,129:POKES+11,129:POKEV+21,Z:GOSUB2300:POKEV+23,7:POKEV+33,2:POKEV+32,2"
+    },
+    {
+      "event_id": "dragon_lair_leaves_cave",
+      "driver": "twnn",
+      "line": 5224,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 5220-5222: \"KADAVER DES RIESENLINDWURMS ... ENTSETZLICH. EILIG GEHST DU WIEDER HINAUS.\" -- der letzte Schritt vor GOTO6200.",
+      "print_texts": [],
+      "raw_line": "GOSUB900:PRINTD$SPC(1+X+X)\"[91][91][98][D4][D5][91][9D][9D][D2][D3]\":GOSUB30010:POKE2,0:GOTO6200"
+    },
+    {
+      "event_id": "dragon_lair_walk_to_princess",
+      "driver": "twnn",
+      "line": 6024,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 6020/6021: \"DU KANNST JETZT DIE PRINZESSIN BEFREIEN!\" Die Schleife laeuft, bis X=7 -- der Weg zu den beiden Pfosten.",
+      "print_texts": [
+        "ÄÖYZ"
+      ],
+      "raw_line": "IFX<7THENPRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][05][12]ÄÖ[91][9D][9D]YZ[9D][9D]\";:GOSUB30010:X=X+1:FORJ=0TO300:NEXT:GOTO6024"
+    },
+    {
+      "event_id": "dragon_lair_shackle_breaks",
+      "driver": "twnn",
+      "line": 6032,
+      "effect_ids": [
+        "twnn_l30052"
+      ],
+      "evidence": "Eine der beiden Fesseln faellt; als einzige Zeilen der Folge rufen 6032 und 6040 GOSUB30052 statt des Schrittklangs. Die beiden Zeilen unterscheiden sich nur in den Grafikzeichen (CA/CC gegen CB/CD).",
+      "print_texts": [],
+      "raw_line": "PRINT\"[92][9F][CA][11][9D][CC][9D][9D][9D][91]\";:GOSUB30052:FORJ=0TO500:NEXT",
+      "also_at": [
+        "twnn Z.6040"
+      ]
+    },
+    {
+      "event_id": "dragon_lair_princess_fetches_claw",
+      "driver": "twnn",
+      "line": 6100,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 6103-6106: \"DIE PRINZESSIN MACHT SICH AN DER PRANKE DES DRACHEN ZU SCHAFFEN UND TRENNT EINE SEINER KRALLEN AB...\"",
+      "print_texts": [
+        "<=>"
+      ],
+      "raw_line": "PRINTLEFT$(D$,14)SPC(13)\"[9F]<=[11][9D][9D]>[C9][98][D4][D5][91][9D][9D][D2][D3]\";:GOSUB30010:FORI=0TO300:NEXT"
+    },
+    {
+      "event_id": "dragon_lair_princess_returns_with_claw",
+      "driver": "twnn",
+      "line": 6107,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 6110-6113: \"DIE PRINZESSIN REICHT DIR DIE DRACHENKRALLE UND SAGT: HIER, BENUTZE DAS ALS SCHLUESSEL FUER DIE MAGISCHE TUER.\"",
+      "print_texts": [
+        "><="
+      ],
+      "raw_line": "PRINTLEFT$(D$,13)SPC(12)\"[98][D5][11][9D][D3][9F]>[C9][91][9D][9D]<=\";:GOSUB30010:FORI=0TO300:NEXT"
+    },
+    {
+      "event_id": "dragon_lair_princess_departs",
+      "driver": "twnn",
+      "line": 6130,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 6134-6136: \"DIE PRINZESSIN IST FORT. DAS FLUEGELSCHLAGEN DER FEUERECHSE ENTFERNT SICH...\" -- sie leiht sich die Echse aus (Z. 6114-6118).",
+      "print_texts": [
+        "<=>"
+      ],
+      "raw_line": "FORI=1TO3:PRINT\"[98][D2][D3][11][9D][9D][D4][D5][11][9D][9D][9F]<=[11][9D][9D]>[C9][9D][9D][91]\";:GOSUB30010:FORJ=0TO300:NEXTJ,I"
+    },
+    {
+      "event_id": "dragon_lair_fire_lizard_returns",
+      "driver": "twnn",
+      "line": 6140,
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "evidence": "Z. 6137/6138: \"MINUTEN SPAETER IST DAS TIER WIEDER ZURUECK UND WARTET AUF DICH...\" Z. 6144 setzt POKE49358,1.",
+      "print_texts": [
+        "YZÄÖ"
+      ],
+      "raw_line": "GOSUB900:PRINTLEFT$(D$,14)SPC(15)\"[05][12]YZ[11][9D][9D]ÄÖ[98][92][D4][D5][91][9D][9D][D2][D3][9D][9D][9D][9D]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "event_id": "fire_castle_mount_lizard",
+      "driver": "twno",
+      "line": 2506,
+      "effect_ids": [
+        "twno_l2506"
+      ],
+      "evidence": "Z. 2502-2504: \"DU SCHWINGST DICH AUF DEN RUECKEN DER FEUERECHSE!\"; Z. 2500 setzt POKE49157,5 (Reisemodus Feuerechse). Der Klang faellt auf jeden vierten Schleifendurchlauf (IFI/4=INT(I/4)).",
+      "print_texts": [],
+      "raw_line": "FORJ=0TO180:NEXT:IFI/4=INT(I/4)THENSYS6041:POKES+5,160:POKES+1,5:POKES+4,129"
+    },
+    {
+      "event_id": "fire_castle_lava_burns",
+      "driver": "twno",
+      "line": 6210,
+      "effect_ids": [
+        "twno_l6210"
+      ],
+      "evidence": "HP=HP-30 auf derselben Zeile. NICHT die Weltkartenlava (twna Z. 285): hier toetet sie nicht, Z. 6300ff. faengt den Tod ab.",
+      "print_texts": [],
+      "raw_line": "SYS5681:SYS4361:SYS6041:POKES+5,10:POKES+4,129:HP=HP-30:IFHP<1THENHP=."
+    },
+    {
+      "event_id": "fire_castle_demon_revives_player",
+      "driver": "twno",
+      "line": 6314,
+      "effect_ids": [
+        "twno_l6314"
+      ],
+      "evidence": "Z. 6302 zeigt \"DU BIST TOT!\", Z. 6310 nimmt es mit \"ODER DOCH NICHT?\" zurueck, Z. 6312 \"DU FUEHLST EINE STARKE MAGIE...\".",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,12:K=5:POKES+4,33:FORI=0TO80STEP5:K=11-K"
+    },
+    {
+      "event_id": "kroloc_count_destroyed",
+      "driver": "twnp",
+      "line": 5383,
+      "effect_ids": [
+        "twnp_l30054"
+      ],
+      "evidence": "Der einzige Siegweg: BENUTZE DOLC/EICH (Z. 5340). Z. 5380-5382 druckt \"DU STOESST DEM GRAFEN KROLOC DEN EICHENDOLCH GENAU IN SEIN UNTOTES HERZ!\", dann 49 Klaenge mit flackernder Sprite-Farbe (POKE831,FNR(15)); Z. 5384 \"GRAF KROLOC IST TOT!\", Z. 5385 setzt POKE49359,1.",
+      "print_texts": [],
+      "raw_line": "PRINT\" [13]\":FORI=0TO48:POKE831,FNR(15):GOSUB30054:SYS50976:NEXT:SYS49650"
+    },
+    {
+      "event_id": "kroloc_count_attacks_on_entry",
+      "driver": "twnp",
+      "line": 5617,
+      "effect_ids": [
+        "twnp_l5617"
+      ],
+      "evidence": "Z. 5616 druckt \"DER GRAF GREIFT\" / \"DICH SOFORT AN!\" beim Betreten der Gruft (Z. 5610-5611). Zwei Stimmen, die gegenlaeufige Rampe folgt in Z. 5618.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+6,250:POKES+13,250:POKES+4,33:POKES+11,33"
+    },
+    {
+      "event_id": "kroloc_count_misses",
+      "driver": "twnp",
+      "line": 5632,
+      "effect_ids": [
+        "twnp_l30050"
+      ],
+      "evidence": "PRINT\"ER VERFEHLT.\" -- IFFNR(20)<6, der Angriffswurf des Grafen.",
+      "print_texts": [
+        "ER VERFEHLT."
+      ],
+      "raw_line": "IFFNR(20)<6THENPRINT\"[96]ER VERFEHLT.[13]\":GOSUB30050:GOTO5620"
+    },
+    {
+      "event_id": "kroloc_player_parries",
+      "driver": "twnp",
+      "line": 5633,
+      "effect_ids": [
+        "twnp_l30052"
+      ],
+      "evidence": "PRINT\"DU PARIERST.\" -- IFFNR(20)<=PA gegen den Paradewert.",
+      "print_texts": [
+        "DU PARIERST."
+      ],
+      "raw_line": "IFFNR(20)<=PATHENPRINT\"[9C]DU PARIERST.[13]\":GOSUB30052:GOTO5620"
+    },
+    {
+      "event_id": "kroloc_count_hits",
+      "driver": "twnp",
+      "line": 5634,
+      "effect_ids": [
+        "twnp_l30054"
+      ],
+      "evidence": "PRINT\"ER TRIFFT DICH!\"; Z. 5635 rechnet HP=HP-30+RS+SH, Z. 5636 fuehrt bei HP=0 mit K=9 in den Tod.",
+      "print_texts": [
+        "ER TRIFFT DICH!"
+      ],
+      "raw_line": "PRINT\"[96]ER TRIFFT DICH![13]\":POKE53281,2:GOSUB30054:POKE53281,0"
+    },
+    {
+      "event_id": "kroloc_player_miss",
+      "driver": "twnp",
+      "line": 5641,
+      "effect_ids": [
+        "twnp_l30050"
+      ],
+      "evidence": "PRINT\"DU VERFEHLST.\" -- IFFNR(20)>AT nach ATTACKIERE (Z. 5640).",
+      "print_texts": [
+        "DU VERFEHLST."
+      ],
+      "raw_line": "IFFNR(20)>ATTHENPRINT\"[96]DU VERFEHLST.[13]\":GOSUB30050:GOTO5631"
+    },
+    {
+      "event_id": "kroloc_count_parries",
+      "driver": "twnp",
+      "line": 5642,
+      "effect_ids": [
+        "twnp_l30052"
+      ],
+      "evidence": "PRINT\"DER VAMPIRGRAF\" / \"PARIERT.\" -- der Angriff geht NIE durch: Z. 5641/5642 sind die einzigen beiden Ausgaenge.",
+      "print_texts": [
+        "DER VAMPIRGRAF",
+        "PARIERT."
+      ],
+      "raw_line": "PRINT\"[9C]DER VAMPIRGRAF[13]\":SYS5681:PRINT\"PARIERT.[13]\":GOSUB30052:GOTO5631"
+    },
+    {
+      "event_id": "kroloc_count_absorbs_magic",
+      "driver": "twnp",
+      "line": 5645,
+      "effect_ids": [
+        "twnp_l30052"
+      ],
+      "evidence": "Z. 5644 \"DER VAMPIRGRAF\" + \"ABSORBIERT ALLE\" / \"MAGIE...\" -- die Taste Z verpufft ebenfalls.",
+      "print_texts": [
+        "ABSORBIERT ALLE",
+        "MAGIE..."
+      ],
+      "raw_line": "SYS5681:PRINT\"ABSORBIERT ALLE[13]\";:SYS5681:PRINT\"MAGIE...[13]\":GOSUB30052:GOTO5631"
+    },
+    {
+      "event_id": "kroloc_magic_door_opens",
+      "driver": "twnp",
+      "line": 6210,
+      "effect_ids": [
+        "twnp_l30050"
+      ],
+      "evidence": "Z. 6207/6208 fragen \"OB SIE WOHL VER-\" / \"SCHLOSSEN IST?\", Z. 6211/6212 antworten \"NEIN, EIN DRUCK AUF DIE KLINKE, UND DIE TUER SCHWINGT AUF...\". In der Schatzhoehle steht an derselben Stelle ein anderer Text und ein anderer Klang (twnm Z. 6220, GOSUB30054 statt 30050) -- deshalb zwei Ereignisse, keine Kopie.",
+      "print_texts": [],
+      "raw_line": "GOSUB30050:FORI=1TO9:PRINTLEFT$(D$,9+I)SPC(8)\"        \":NEXT:T=1"
+    },
+    {
+      "event_id": "skull_keep_archdemon_attacks",
+      "driver": "twnq",
+      "line": 308,
+      "effect_ids": [
+        "twnq_l308"
+      ],
+      "evidence": "Z. 300/301: \"DER ERZDAEMON RUFT WUETEND: <U$>!\" Z. 306-314 laesst zwei Sprites auf den Spieler zufliegen, die fallende Rampe 33->0 begleitet sie.",
+      "print_texts": [],
+      "raw_line": "POKES+4,33:FORI=33TO0STEP-1:POKES+1,I:NEXT:FORI=0TO1:X(I)=112-PEEK(V+I+I)"
+    },
+    {
+      "event_id": "skull_keep_archdemon_hits",
+      "driver": "twnq",
+      "line": 317,
+      "effect_ids": [
+        "twnq_l317"
+      ],
+      "evidence": "Z. 318 rechnet HP=HP-21+FNR(7)-RS+(RS=6) -- der Einschlag. Die MAG. RUESTUNG (RS=6) bekommt ihren Punkt ueber `+(RS=6)` zurueck.",
+      "print_texts": [],
+      "raw_line": "POKES+1,3+FNR(5):POKES+5,11:POKES+4,129:FORJ=0TO99:NEXT"
+    },
+    {
+      "event_id": "skull_keep_encounter_starts",
+      "driver": "twnq",
+      "line": 401,
+      "effect_ids": [
+        "twnq_l401"
+      ],
+      "evidence": "Z. 400 \"DU WIRST\" / \"ANGEGRIFFEN!\"; zwei Stimmen, gegenlaeufige Rampe in Z. 402, danach \"--- KONFLIKT ---\".",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,11:POKES+12,11:POKES+4,33:POKES+11,33"
+    },
+    {
+      "event_id": "skull_keep_step",
+      "driver": "twnq",
+      "line": 535,
+      "effect_ids": [
+        "twnq_l535"
+      ],
+      "evidence": "Sammelpunkt der vier Richtungen (Z. 530/540/...): sie ziehen erst in Z. 531-534 die Verfolger nach (MP(I)), dann klingt der Schritt. NICHT dasselbe wie Z. 6100 -- die Feste hat zwei Bewegungswege.",
+      "print_texts": [],
+      "raw_line": "SYS4361:SYS6041:POKES+5,16:POKES+1,12:POKES+4,129:GOTO1000"
+    },
+    {
+      "event_id": "skull_keep_player_attacks",
+      "driver": "twnq",
+      "line": 610,
+      "effect_ids": [
+        "twnq_l580"
+      ],
+      "evidence": "Der Hieb selbst steht in GOSUB580 (Z. 580/582: Zielkachel auf 87, Rampe 9->35). Die vier Richtungszeilen rufen ihn mit verschiedenen H-Werten auf -- ein Ereignis, vier Aufrufstellen.",
+      "print_texts": [
+        "NORD"
+      ],
+      "raw_line": "PRINT\"NORD[13]\":H=881:GOSUB580:IFJ=40GOTO620",
+      "also_at": [
+        "twnq Z.614",
+        "twnq Z.616",
+        "twnq Z.618"
+      ]
+    },
+    {
+      "event_id": "skull_keep_monster_parries",
+      "driver": "twnq",
+      "line": 627,
+      "effect_ids": [
+        "twnq_l627"
+      ],
+      "evidence": "PRINT\"PARIERT!\" -- Z. 624 IF10+4*MA>FNR(20), die Paradechance haengt am Monstertyp MA.",
+      "print_texts": [
+        "PARIERT!"
+      ],
+      "raw_line": "POKES+4,17:FORI=0TO30:NEXT:SYS5681:PRINT\"[9C]PARIERT![13]\":POKEH,J:SYS4361:GOTO1000"
+    },
+    {
+      "event_id": "skull_keep_player_hits",
+      "driver": "twnq",
+      "line": 632,
+      "effect_ids": [
+        "twnq_l632"
+      ],
+      "evidence": "Z. 632/633 melden je nach K \"GLUECKSTREFFER!\" (K=1) oder \"GUTER TREFFER!\" (K=2); Z. 640 rechnet den Schaden.",
+      "print_texts": [
+        "GLÜCKSTREFFER!"
+      ],
+      "raw_line": "POKES+4,129:POKEH,40:SYS5681:IFK=1THENPRINT\"[9F]GLÜCKSTREFFER![13]\":SYS5681:GOTO640"
+    },
+    {
+      "event_id": "skull_keep_golem_crumbles",
+      "driver": "twnq",
+      "line": 662,
+      "effect_ids": [
+        "twnq_l662"
+      ],
+      "evidence": "Z. 646 meldet \"GETOETET!\" und springt nach 660. Nur der GOLEM (MA=1) klingt dabei -- das PHANTOM (MA=.) geht in Z. 660 stumm nach 664. POKEH,98 setzt die Truemmerkachel.",
+      "print_texts": [],
+      "raw_line": "POKEH,98:SYS6041:POKES+5,10:POKES+1,FNR(9)+7:SYS4361:POKES+4,129:FORI=0TO259:NEXT"
+    },
+    {
+      "event_id": "skull_keep_monster_steps",
+      "driver": "twnq",
+      "line": 1122,
+      "effect_ids": [
+        "twnq_l1122"
+      ],
+      "evidence": "Z. 1120 versetzt MP(N) auf das neue Feld -- der Zug eines Verfolgers.",
+      "print_texts": [],
+      "raw_line": "SYS4361:SYS6041:POKES+5,16:POKES+1,8:POKES+4,129"
+    },
+    {
+      "event_id": "skull_keep_monster_attacks",
+      "driver": "twnq",
+      "line": 1200,
+      "effect_ids": [
+        "twnq_l1200"
+      ],
+      "evidence": "POKE892,87 setzt die Angriffskachel auf den Spieler; Z. 1202 rampt 13->30 und wuerfelt danach IFFNR(20)<13+4*MA.",
+      "print_texts": [],
+      "raw_line": "POKE51287,7:POKE892,87:SYS4361:SYS6041:POKES+5,8:POKES+4,129"
+    },
+    {
+      "event_id": "skull_keep_player_parries",
+      "driver": "twnq",
+      "line": 1212,
+      "effect_ids": [
+        "twnq_l1212"
+      ],
+      "evidence": "Z. 1214 PRINT\"DU PARIERST!\" -- Z. 1210 IFFNR(20)>PA entscheidet.",
+      "print_texts": [],
+      "raw_line": "POKE51222,4:POKE892,22:SYS6041:POKES+5,8:SYS4361:POKES+1,FNR(20)+8:POKES+4,17"
+    },
+    {
+      "event_id": "skull_keep_monster_hits",
+      "driver": "twnq",
+      "line": 1222,
+      "effect_ids": [
+        "twnq_l1222"
+      ],
+      "evidence": "Z. 1222/1224 drucken \"<PHANTOM|GOLEM> HAT DICH\"; Z. 1224-1230 rechnen die Wucht (Z=22+MA*5, dann die Stufenmeldung).",
+      "print_texts": [],
+      "raw_line": "POKES+4,129:FORI=0TO35:NEXT:SYS5681:PRINT\"[96]\"MID$(\"PHANTOMGOLEM\",1+7*MA,7);"
+    },
+    {
+      "event_id": "skull_keep_crystal_wrong_word",
+      "driver": "twnq",
+      "line": 2324,
+      "effect_ids": [
+        "twnq_l2324"
+      ],
+      "evidence": "Z. 2322-2330: \"DER SPLITTER SCHLAEGT MIT EINEM SINGENDEN TON EINEN FUNKEN AUF DER OBERFLAECHE DES KRISTALLS, ABER SONST PASSIERT NICHTS.\" -- jedes Wort ausser TROFNIH und HINFORT (Z. 2320/2321).",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,10:POKES+1,28:POKES+4,17:SYS5681:PRINT\"EINEM SINGENDEN[13]"
+    },
+    {
+      "event_id": "skull_keep_crystal_curse_kills",
+      "driver": "twnq",
+      "line": 2404,
+      "effect_ids": [
+        "twnq_l2404"
+      ],
+      "evidence": "Z. 2320 `IFA$=\"TROFNIH\"GOTO2400`, und Z. 2400 setzt HP=0. Drei Stimmen gleichzeitig. Das gesuchte Wort ist HINFORT (Z. 2321) -- TROFNIH ist es rueckwaerts und toetet.",
+      "print_texts": [],
+      "raw_line": "POKES+4,129:POKES+11,129:POKES+18,129:FORI=0TO500:NEXT:POKE892,26"
+    },
+    {
+      "event_id": "skull_keep_bannbrecher",
+      "driver": "twnq",
+      "line": 3022,
+      "effect_ids": [
+        "twnq_l3022"
+      ],
+      "evidence": "Derselbe Zauber wie in den Magierorden (twnk/twnl Z. 3022), aber NICHT dieselbe Zeile: hier fuellt Z. 3020/3021 ein Feld um den Spieler herum (H=5934+35*Y+X, J=-5..5) und die Schleife endet auf NEXTJ,I statt NEXT.",
+      "print_texts": [],
+      "raw_line": "NEXTJ,I:POKE53281,14:SYS6041:POKES+5,10:POKES+4,33"
+    },
+    {
+      "event_id": "skull_keep_crystal_activated",
+      "driver": "twnq",
+      "line": 5004,
+      "effect_ids": [
+        "twnq_l5004"
+      ],
+      "evidence": "Z. 2321 `IFA$=\"HINFORT\"GOTO5000`; Z. 5010 druckt \"GESCHAFFT! DER KRISTALL GLUEHT\". Zwei Stimmen, fallende Rampe 33->7.",
+      "print_texts": [],
+      "raw_line": "POKES+4,129:POKES+11,17:FORI=33TO7STEP-1:POKES+1,I:POKES+8,I:NEXT"
+    },
+    {
+      "event_id": "skull_keep_crystal_explodes",
+      "driver": "twnq",
+      "line": 5030,
+      "effect_ids": [
+        "twnq_l5030"
+      ],
+      "evidence": "Z. 5024-5028: \"DANN EXPLODIERT DER KRISTALL FOERMLICH IN EINEM REINEN WEISSEN LICHT...\"; Z. 5032 wechselt die Tonhoehe 200-mal (K=65-K) und faerbt dabei die Feste um.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,12:K=12:POKEV+33,1:POKEV+32,1:POKES+4,33"
+    },
+    {
+      "event_id": "skull_keep_shockwave",
+      "driver": "twnq",
+      "line": 5042,
+      "effect_ids": [
+        "twnq_l5042"
+      ],
+      "evidence": "Z. 5044 ersetzt reihenweise Kachel 1 durch 10 (K=898-11*I) -- die Druckwelle, die durch das Bild laeuft.",
+      "print_texts": [],
+      "raw_line": "SYS6041:POKES+5,76:POKES+4,129:FORI=0TO4:POKES+1,30+I*20:K=898-11*I"
+    },
+    {
+      "event_id": "skull_keep_sunlight_returns",
+      "driver": "twnq",
+      "line": 5132,
+      "effect_ids": [
+        "twnq_l5132"
+      ],
+      "evidence": "Z. 5136-5140: \"DIE WOLKENDECKE REISST AUF, UND HELLES SONNENLICHT UEBERFLUTET DAS LAND. DAS GLEICHGEWICHT IST WIEDERHERGESTELLT.\"",
+      "print_texts": [],
+      "raw_line": "K=15:POKEV+21,1:POKES+4,129:FORI=0TO12:K=78-K:POKE2040,K:FORJ=0TO33:NEXTJ,I"
+    }
+  ],
+  "events_by_effect": {
+    "twna_l150": [
+      "world_combat_player_flees"
+    ],
+    "twna_l219": [
+      "world_combat_enemy_casts_spell"
+    ],
+    "twna_l220": [
+      "world_combat_spell_warded"
+    ],
+    "twna_l222": [
+      "world_combat_enemy_spell_hits"
+    ],
+    "twna_l304": [
+      "world_spell_fails"
+    ],
+    "twna_l309": [
+      "world_spell_gift_neutral"
+    ],
+    "twna_l319": [
+      "world_spell_wunderheilung"
+    ],
+    "twna_l325": [
+      "world_spell_schutzschild"
+    ],
+    "twna_l329": [
+      "world_spell_totenbann"
+    ],
+    "twna_l333": [
+      "world_combat_enemy_destroyed_by_spell"
+    ],
+    "twna_l341": [
+      "world_spell_lichtschild"
+    ],
+    "twna_l345": [
+      "world_spell_gewandtheit"
+    ],
+    "twna_l349": [
+      "world_spell_donnerkeil"
+    ],
+    "twna_l356": [
+      "world_spell_gift_und_galle"
+    ],
+    "twna_l360": [
+      "world_spell_feuerball"
+    ],
+    "twna_l364": [
+      "world_spell_furchtfluch"
+    ],
+    "twna_l369": [
+      "world_spell_flammenspur"
+    ],
+    "twna_l373": [
+      "world_spell_zeit_gefrier"
+    ],
+    "twna_l377": [
+      "world_spell_todesblitz"
+    ],
+    "twna_l381": [
+      "world_spell_mag_bombe"
+    ],
+    "twna_l382": [
+      "world_combat_enemy_hit_by_spell"
+    ],
+    "twna_l386": [
+      "world_combat_player_hit_by_own_spell"
+    ],
+    "twna_l58": [
+      "world_combat_encounter_starts"
+    ],
+    "twna_l584": [
+      "world_combat_enemy_steps",
+      "world_combat_player_steps",
+      "world_step",
+      "world_step"
+    ],
+    "twna_l585": [
+      "world_step",
+      "world_step"
+    ],
+    "twna_l586": [
+      "world_step"
+    ],
+    "twna_l589": [
+      "world_takeoff"
+    ],
+    "twna_l590": [
+      "world_catapult_fires",
+      "world_combat_enemy_misses",
+      "world_combat_enemy_shot_blocked",
+      "world_combat_player_miss",
+      "world_combat_shot_blocked"
+    ],
+    "twna_l591": [
+      "world_combat_enemy_flees",
+      "world_combat_enemy_parries",
+      "world_combat_player_parries",
+      "world_combat_player_poisoned",
+      "world_pause",
+      "world_poisoned"
+    ],
+    "twna_l592": [
+      "world_catapult_impact",
+      "world_combat_enemy_hits",
+      "world_combat_enemy_poison_damage",
+      "world_combat_player_hits",
+      "world_lava_burns",
+      "world_poison_damage",
+      "world_starvation_damage"
+    ],
+    "twnb_l1004": [
+      "druid_magic_receptivity_raised"
+    ],
+    "twnc_l1080": [
+      "training_attack_or_parry"
+    ],
+    "twnd_l1034": [
+      "healer_treatment"
+    ],
+    "twnd_l6100": [
+      "location_step"
+    ],
+    "twne_l1162": [
+      "training_strength"
+    ],
+    "twnf_l1114": [
+      "training_dexterity"
+    ],
+    "twng_l1114": [
+      "training_charisma"
+    ],
+    "twnj_l1011": [
+      "city_gate_toll_paid"
+    ],
+    "twnj_l4140": [
+      "gambling_cards_shuffled"
+    ],
+    "twnj_l5020": [
+      "gambling_card_dealt"
+    ],
+    "twnj_l5060": [
+      "gambling_card_revealed"
+    ],
+    "twnk_l3022": [
+      "magic_order_bannbrecher"
+    ],
+    "twnm_l1012": [
+      "dungeon_combat_encounter_starts"
+    ],
+    "twnm_l1800": [
+      "dungeon_combat_player_flees"
+    ],
+    "twnm_l30000": [
+      "dungeon_step",
+      "dungeon_trap_acid"
+    ],
+    "twnm_l30050": [
+      "dungeon_combat_enemy_misses",
+      "dungeon_combat_player_miss",
+      "dungeon_magic_wind_blows_out_light",
+      "dungeon_search_finds_secret_passage",
+      "dungeon_spell_mag_licht",
+      "dungeon_trap_arrow",
+      "dungeon_trap_astral_drain",
+      "dungeon_trap_gas",
+      "treasure_cave_door_opens_with_dragon_claw"
+    ],
+    "twnm_l30052": [
+      "dungeon_combat_enemy_casts_spell",
+      "dungeon_combat_enemy_flees",
+      "dungeon_combat_enemy_parries",
+      "dungeon_combat_player_parries",
+      "dungeon_combat_spell_warded",
+      "dungeon_goblin_steals_food",
+      "dungeon_magic_door_found",
+      "dungeon_trap_evaded",
+      "dungeon_treasure_gold_found",
+      "treasure_cave_crystal_shard_taken",
+      "treasure_cave_hoard_gold"
+    ],
+    "twnm_l30053": [
+      "dungeon_bump_into_wall"
+    ],
+    "twnm_l30054": [
+      "dungeon_combat_enemy_hits",
+      "dungeon_combat_enemy_spell_hits",
+      "dungeon_combat_player_critical_hit",
+      "dungeon_combat_player_hits",
+      "dungeon_poison_damage",
+      "dungeon_starvation_damage",
+      "dungeon_trap_astral_drain",
+      "dungeon_trap_needle",
+      "dungeon_trap_rockfall",
+      "treasure_cave_magic_door_opens"
+    ],
+    "twnm_l4091": [
+      "dungeon_spell_fails"
+    ],
+    "twnm_l4160": [
+      "dungeon_spell_gift_neutral"
+    ],
+    "twnm_l4214": [
+      "dungeon_spell_wunderheilung"
+    ],
+    "twnm_l4254": [
+      "dungeon_spell_schutzschild"
+    ],
+    "twnm_l4354": [
+      "dungeon_spell_lichtschild"
+    ],
+    "twnm_l4404": [
+      "dungeon_spell_gewandtheit"
+    ],
+    "twnm_l4504": [
+      "dungeon_spell_donnerkeil"
+    ],
+    "twnm_l4554": [
+      "dungeon_spell_gift_und_galle"
+    ],
+    "twnm_l4604": [
+      "dungeon_spell_feuerball"
+    ],
+    "twnm_l4754": [
+      "dungeon_spell_zeit_gefrier"
+    ],
+    "twnm_l4804": [
+      "dungeon_spell_todesblitz"
+    ],
+    "twnm_l5290": [
+      "dungeon_trap_explosion"
+    ],
+    "twnm_l5520": [
+      "treasure_cave_crystal_shard_tone_played"
+    ],
+    "twnm_l5530": [
+      "treasure_cave_crystal_shard_answers"
+    ],
+    "twnm_l810": [
+      "dungeon_light_lit"
+    ],
+    "twnn_l1801": [
+      "dragon_lair_player_flees"
+    ],
+    "twnn_l2012": [
+      "dragon_lair_dragon_inhales"
+    ],
+    "twnn_l2028": [
+      "dragon_lair_dragon_breathes_fire"
+    ],
+    "twnn_l30010": [
+      "dragon_lair_fire_lizard_returns",
+      "dragon_lair_leaves_cave",
+      "dragon_lair_princess_departs",
+      "dragon_lair_princess_fetches_claw",
+      "dragon_lair_princess_returns_with_claw",
+      "dragon_lair_step",
+      "dragon_lair_walk_to_princess"
+    ],
+    "twnn_l30050": [
+      "dragon_lair_player_attacks"
+    ],
+    "twnn_l30052": [
+      "dragon_lair_dragon_parries",
+      "dragon_lair_shackle_breaks"
+    ],
+    "twnn_l30054": [
+      "dragon_lair_dragon_head_severed",
+      "dragon_lair_player_hits"
+    ],
+    "twno_l2506": [
+      "fire_castle_mount_lizard"
+    ],
+    "twno_l6210": [
+      "fire_castle_lava_burns"
+    ],
+    "twno_l6314": [
+      "fire_castle_demon_revives_player"
+    ],
+    "twnp_l30050": [
+      "kroloc_count_misses",
+      "kroloc_magic_door_opens",
+      "kroloc_player_miss"
+    ],
+    "twnp_l30052": [
+      "kroloc_count_absorbs_magic",
+      "kroloc_count_parries",
+      "kroloc_player_parries"
+    ],
+    "twnp_l30054": [
+      "kroloc_count_destroyed",
+      "kroloc_count_hits"
+    ],
+    "twnp_l5617": [
+      "kroloc_count_attacks_on_entry"
+    ],
+    "twnq_l1122": [
+      "skull_keep_monster_steps"
+    ],
+    "twnq_l1200": [
+      "skull_keep_monster_attacks"
+    ],
+    "twnq_l1212": [
+      "skull_keep_player_parries"
+    ],
+    "twnq_l1222": [
+      "skull_keep_monster_hits"
+    ],
+    "twnq_l2324": [
+      "skull_keep_crystal_wrong_word"
+    ],
+    "twnq_l2404": [
+      "skull_keep_crystal_curse_kills"
+    ],
+    "twnq_l3022": [
+      "skull_keep_bannbrecher"
+    ],
+    "twnq_l308": [
+      "skull_keep_archdemon_attacks"
+    ],
+    "twnq_l317": [
+      "skull_keep_archdemon_hits"
+    ],
+    "twnq_l401": [
+      "skull_keep_encounter_starts"
+    ],
+    "twnq_l5004": [
+      "skull_keep_crystal_activated"
+    ],
+    "twnq_l5030": [
+      "skull_keep_crystal_explodes"
+    ],
+    "twnq_l5042": [
+      "skull_keep_shockwave"
+    ],
+    "twnq_l5132": [
+      "skull_keep_sunlight_returns"
+    ],
+    "twnq_l535": [
+      "skull_keep_step"
+    ],
+    "twnq_l580": [
+      "skull_keep_player_attacks"
+    ],
+    "twnq_l627": [
+      "skull_keep_monster_parries"
+    ],
+    "twnq_l632": [
+      "skull_keep_player_hits"
+    ],
+    "twnq_l662": [
+      "skull_keep_golem_crumbles"
+    ]
+  },
+  "uncovered_sites": [],
+  "non_event_sites": [
+    {
+      "driver": "twnb",
+      "line": 514,
+      "kind": "continuation",
+      "reason": "Dasselbe in der Druidenhuette, zum Klang aus Z. 510/512.",
+      "effect_ids": [
+        "twnb_l514"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0"
+    },
+    {
+      "driver": "twnc",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twnc_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twnd",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twnd_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twne",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twne_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twnf",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twnf_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twng",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twng_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twnh",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twnh_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twni",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twni_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twnj",
+      "line": 1036,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnd Z.1036: Loslassen des Heilerklangs aus Z. 1034/1035: beide Gates zurueck, Rahmen und Hintergrund auf 0.",
+      "effect_ids": [
+        "twnj_l1036"
+      ],
+      "raw_line": "POKE53281,0:POKE53280,0:POKES+11,0:POKES+4,0:SYS5681:IFH=12THENGOSUB10000:GOTO400"
+    },
+    {
+      "driver": "twnm",
+      "line": 1016,
+      "kind": "continuation",
+      "reason": "Gegenlaeufige Rampe der Kampfansage aus Z. 1012; das Zeilenende nimmt beide Gates wieder zurueck.",
+      "effect_ids": [
+        "twnm_l1016"
+      ],
+      "raw_line": "FORI=5TO80:POKES+1,I:POKES+8,90-I:NEXT:POKES+4,32:POKES+11,32:POKE198,0"
+    },
+    {
+      "driver": "twnm",
+      "line": 4990,
+      "kind": "unreachable",
+      "reason": "Die Hammerschlagroutine der MAG. BOMBE, aus twna Z. 387 kopiert. Im Dungeon gibt es den Zauber nicht: Z. 4041 faengt J=16 vorab ab, und kein GOTO/GOSUB im ganzen Treiber zeigt auf 4990.",
+      "effect_ids": [
+        "twnm_l4990"
+      ],
+      "raw_line": "SYS6041:POKES+5,11:POKES+1,3:POKES+4,129"
+    },
+    {
+      "driver": "twnm",
+      "line": 5522,
+      "kind": "continuation",
+      "reason": "Loslassen des in Z. 5520 angeschlagenen Tons (POKES+4,16 loescht das Gate).",
+      "effect_ids": [
+        "twnm_l5522"
+      ],
+      "raw_line": "FORI=0TO444:NEXT:POKES+4,16:FORI=0TO500:NEXT"
+    },
+    {
+      "driver": "twnm",
+      "line": 5532,
+      "kind": "continuation",
+      "reason": "Loslassen der Splitterantwort aus Z. 5530 (POKES+4,32).",
+      "effect_ids": [
+        "twnm_l5532"
+      ],
+      "raw_line": "FORI=0TO444:NEXT:POKES+4,32:FORI=0TO500:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 5242,
+      "kind": "melody",
+      "reason": "Die gemeinsame Anschlagzeile beider Melodien (GOSUB5240): beide Gates auf, dann I Warteschleifen -- das ist die Notenlaenge.",
+      "effect_ids": [
+        "twnn_l5242"
+      ],
+      "raw_line": "POKES+4,33:POKES+11,33:FORJ=0TOI:NEXT:RETURN"
+    },
+    {
+      "driver": "twnn",
+      "line": 5310,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 1 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS5681:I=400:SYS6041:POKES+1,8:POKES,180:POKES+8,11:POKES+7,158:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5311,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 2 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,9:POKES,196:POKES+8,13:POKES+7,10:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5312,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 3 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,8:POKES,180:POKES+8,11:POKES+7,158:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5313,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 4 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,8:POKES,55:POKES+8,10:POKES+7,247:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5314,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 5 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,7:POKES,81:POKES+8,9:POKES+7,196:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5315,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 6 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,8:POKES,55:POKES+8,10:POKES+7,247:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5316,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 7 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,8:POKES,180:POKES+8,11:POKES+7,158:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5317,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 8 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,9:POKES,196:POKES+8,13:POKES+7,10:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5318,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 9 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,8:POKES,180:POKES+8,11:POKES+7,158:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 5319,
+      "kind": "melody",
+      "reason": "Eintrittsmelodie, Note 10 von 10 (Z. 5300-5302: DU BETRITTST DIE HOEHLE DES FUERCHTERLICHEN RIESENLINDWURMS).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,8:POKES,55:POKES+8,10:POKES+7,247:GOSUB5240:GOSUB901"
+    },
+    {
+      "driver": "twnn",
+      "line": 6002,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 1 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6003,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 2 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,19:POKES,137:POKES+8,23:POKES+7,59:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6004,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 3 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6005,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 4 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=600:SYS6041:POKES+1,21:POKES,237:POKES+8,26:POKES+7,20:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6006,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 5 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6007,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 6 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,19:POKES,137:POKES+8,23:POKES+7,59:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6008,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 7 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6009,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 8 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,23:POKES,59:POKES+8,29:POKES+7,69:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6010,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 9 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,21:POKES,237:POKES+8,26:POKES+7,20:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6011,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 10 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,19:POKES,137:POKES+8,23:POKES+7,59:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6012,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 11 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=400:SYS6041:POKES+1,16:POKES,109:POKES+8,19:POKES+7,137:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6013,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 12 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6014,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 13 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=600:SYS6041:POKES+1,16:POKES,109:POKES+8,19:POKES+7,137:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6015,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 14 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,19:POKES,137:POKES+8,23:POKES+7,59:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6016,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 15 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=200:SYS6041:POKES+1,21:POKES,237:POKES+8,26:POKES+7,20:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6017,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 16 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "SYS6041:POKES+1,16:POKES,109:POKES+8,19:POKES+7,137:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6018,
+      "kind": "melody",
+      "reason": "Siegmelodie, Note 17 von 17 (Z. 6000/6001: --- SIEG! --- DER DRACHE IST GETOETET!).",
+      "effect_ids": [
+        "twnn_l5240"
+      ],
+      "raw_line": "I=600:SYS6041:POKES+1,17:POKES,103:POKES+8,21:POKES+7,237:GOSUB5240"
+    },
+    {
+      "driver": "twnn",
+      "line": 6026,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "FORI=0TO2:PRINT\"[98][92][11][D4][D5][91][9D][9D][D2][D3][91][9D][9D][05][12]ÄÖ[91][9D][9D]YZ[9D][9D]\";:GOSUB30010:FORJ=0TO300:NEXTJ,I"
+    },
+    {
+      "driver": "twnn",
+      "line": 6028,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D]YZ[11][9D][9D]ÄÖ[98][92][D4][D5][91][9D][9D][D2][D3][9D][9D][9D][9D]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6030,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[98][92][11][D4][D5][91][9D][9D][D2][D3][91][9D][9D][05][12]ÄÖ[91][9D][9D]YZ\";:GOSUB30010:FORJ=0TO800:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6034,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][11][9D][9D][12][05]YZ[9D][9D][11]ÄÖ[9D][9D][91]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6036,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "FORI=0TO1:PRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][05][12]ÄÖ[91][9D][9D]YZ[9D][9D]\";:GOSUB30010:FORJ=0TO300:NEXTJ,I"
+    },
+    {
+      "driver": "twnn",
+      "line": 6038,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[98][92][11][D4][D5][91][9D][9D][D2][D3][91][9D][9D][05][12]ÄÖ[91][9D][9D]YZ[9D][9D][9D]\";:GOSUB30010:FORJ=0TO800:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6042,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][11][9D][9D][12][05]YZ[9D][9D][11]ÄÖ[9D][9D][91]\";:GOSUB30010:FORJ=0TO600:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6044,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_walk_to_princess`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][91][91][9F][92][DC][DD][11][9D][9D][DC][DD][11][9D][9D]<=[11][9D][9D]>[C9]\":GOSUB30010:FORI=0TO500:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6101,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_fetches_claw`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[11][9D][9D][9D][9D][D4][D5][91][9D][9D][9F]>[C9][91][9D][9D]<=\";:GOSUB30010:FORI=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6102,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_fetches_claw`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][9D]<=[11][9D][9D]>[C9][98][D5][91][9D][D3]\":GOSUB30010:FORI=0TO500:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6108,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_returns_with_claw`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][98][D4][D5][11][9D][9D][9F]<=[11][9D][9D]>[C9]\";:GOSUB30010:FORI=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6109,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_returns_with_claw`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][98][D4][D5][91][9D][9D][D2][D3][9F]<=[11][9D][9D]>[C9]\";:GOSUB30010:FORI=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6132,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_departs`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D]<=[11][9D][9D]>[C9][98][D4][D5][91][9D][9D][D2][D3]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6133,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_departs`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][9D][9D][D2][D3][11][9D][9D][D4][D5][11][9D][9D][9F]<=[11][9D][9D]>[C9]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6134,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_princess_departs`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[98][9D][9D][D4][D5][91][9D][9D][D2][D3]\":GOSUB30010:FORJ=0TO300:NEXT:SYS5681:PRINT\"[99]DIE PRINZESSIN[13]"
+    },
+    {
+      "driver": "twnn",
+      "line": 6141,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_fire_lizard_returns`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "FORI=1TO3:PRINT\"[92][98][D2][D3][11][9D][9D][D4][D5][11][9D][9D][05][12]YZ[11][9D][9D]ÄÖ[9D][9D][91]\";:GOSUB30010:FORJ=0TO300:NEXTJ,I"
+    },
+    {
+      "driver": "twnn",
+      "line": 6142,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_fire_lizard_returns`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D]YZ[11][9D][9D]ÄÖ[98][92][D4][D5][91][9D][9D][D2][D3]\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6143,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_fire_lizard_returns`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[9D][9D][9D][9D][D2][D3][11][9D][9D][D4][D5][11][9D][9D][12][05]YZ[11][9D][9D]ÄÖ\";:GOSUB30010:FORJ=0TO300:NEXT"
+    },
+    {
+      "driver": "twnn",
+      "line": 6144,
+      "kind": "animation",
+      "reason": "Weiteres Bild von `dragon_lair_fire_lizard_returns`; jedes Bild ruft denselben Schrittklang.",
+      "effect_ids": [
+        "twnn_l30010"
+      ],
+      "raw_line": "PRINT\"[92][98][9D][9D][D4][D5][91][9D][9D][D2][D3]\":GOSUB30010:FORJ=0TO300:NEXT:POKE49358,1:POKE2,0"
+    },
+    {
+      "driver": "twnp",
+      "line": 1016,
+      "kind": "continuation",
+      "reason": "wortgleiche Kopie von twnm Z.1016: Gegenlaeufige Rampe der Kampfansage aus Z. 1012; das Zeilenende nimmt beide Gates wieder zurueck.",
+      "effect_ids": [
+        "twnp_l1016"
+      ],
+      "raw_line": "FORI=5TO80:POKES+1,I:POKES+8,90-I:NEXT:POKES+4,32:POKES+11,32:POKE198,0"
+    },
+    {
+      "driver": "twnp",
+      "line": 4990,
+      "kind": "unreachable",
+      "reason": "wortgleiche Kopie von twnm Z.4990: Die Hammerschlagroutine der MAG. BOMBE, aus twna Z. 387 kopiert. Im Dungeon gibt es den Zauber nicht: Z. 4041 faengt J=16 vorab ab, und kein GOTO/GOSUB im ganzen Treiber zeigt auf 4990.",
+      "effect_ids": [
+        "twnp_l4990"
+      ],
+      "raw_line": "SYS6041:POKES+5,11:POKES+1,3:POKES+4,129"
+    },
+    {
+      "driver": "twnp",
+      "line": 5618,
+      "kind": "continuation",
+      "reason": "Gegenlaeufige Rampe der Grafenansage aus Z. 5617.",
+      "effect_ids": [
+        "twnp_l5618"
+      ],
+      "raw_line": "FORI=5TO120:POKES+1,I:POKES+8,130-I:NEXT:POKES+4,32:POKES+11,32:POKE198,0"
+    },
+    {
+      "driver": "twnr",
+      "line": 3002,
+      "kind": "melody",
+      "reason": "Abschnitt 1, Stimme 1: T0(I) ueber GOSUB3010.",
+      "effect_ids": [
+        "twnr_l3002"
+      ],
+      "raw_line": "FORI=0TO10:X=T0(I):GOSUB3010:POKES+1,J:POKES,K:POKES+4,33"
+    },
+    {
+      "driver": "twnr",
+      "line": 3004,
+      "kind": "melody",
+      "reason": "Abschnitt 1, Stimme 2: T1(I), nur wenn X<>0.",
+      "effect_ids": [
+        "twnr_l3004"
+      ],
+      "raw_line": "X=T1(I):IFXTHENGOSUB3010:POKES+8,J:POKES+7,K:POKES+11,33"
+    },
+    {
+      "driver": "twnr",
+      "line": 3008,
+      "kind": "melody",
+      "reason": "Abschnitt 1: beide Gates zum Notenende zurueck.",
+      "effect_ids": [
+        "twnr_l3008"
+      ],
+      "raw_line": "NEXT:POKES+4,32:POKES+11,32:NEXT"
+    },
+    {
+      "driver": "twnr",
+      "line": 3022,
+      "kind": "melody",
+      "reason": "Abschnitt 2, Stimme 1: dieselbe Folge T0(I), aber ueber GOSUB3012 (X^1.02) leicht angehoben.",
+      "effect_ids": [
+        "twnr_l3022"
+      ],
+      "raw_line": "FORI=0TO10:X=T0(I):GOSUB3012:POKES+1,J:POKES,K:POKES+4,33"
+    },
+    {
+      "driver": "twnr",
+      "line": 3024,
+      "kind": "melody",
+      "reason": "Abschnitt 2, Stimme 2: T1(I) unveraendert.",
+      "effect_ids": [
+        "twnr_l3024"
+      ],
+      "raw_line": "X=T1(I):IFXTHENGOSUB3010:POKES+8,J:POKES+7,K:POKES+11,33"
+    },
+    {
+      "driver": "twnr",
+      "line": 3028,
+      "kind": "melody",
+      "reason": "Abschnitt 2: beide Gates zum Notenende zurueck.",
+      "effect_ids": [
+        "twnr_l3028"
+      ],
+      "raw_line": "NEXT:POKES+4,32:POKES+11,32:NEXT:POKEV+21,7"
+    },
+    {
+      "driver": "twnr",
+      "line": 3042,
+      "kind": "melody",
+      "reason": "Abschnitt 3: fuenf Noten aus TR(), zweimal (FORL=0TO1), waehrend Z. 3045 mit POKEV+3,Y ein Sprite herabfahren laesst.",
+      "effect_ids": [
+        "twnr_l3042"
+      ],
+      "raw_line": "FORI=0TO4:X=TR(I):GOSUB3010:POKES+1,J:POKES,K:POKES+4,33"
+    },
+    {
+      "driver": "twnr",
+      "line": 3046,
+      "kind": "melody",
+      "reason": "Abschnitt 3: Gates zurueck, danach GOTO3001 -- das Stueck laeuft in Schleife, bis Q gesetzt ist.",
+      "effect_ids": [
+        "twnr_l3046"
+      ],
+      "raw_line": "NEXT:POKES+4,32:POKES+11,32:NEXTI,L:Q=[FF]:TN(10)=20:POKEV+21,.:GOTO3001"
+    }
+  ],
+  "mirror_rejected": [
+    "twnj Z.6100"
+  ]
+}

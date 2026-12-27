@@ -1,0 +1,257 @@
+{
+  "merchant_count": 14,
+  "merchants": [
+    {
+      "id": "trisdic_armorer",
+      "display_name": "GUNDOLF",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "trisdic",
+      "world_position": {
+        "x": 79,
+        "y": 49
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 15,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twnd.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 15)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "trisdic_weaponsmith",
+      "display_name": "CASPARIUS",
+      "npc_role": "Waffenschmied",
+      "location_id": "trisdic",
+      "world_position": {
+        "x": 79,
+        "y": 49
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 15,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twnd.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 15)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "worthal_armorer_01",
+      "display_name": "OLOF",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "worthal",
+      "world_position": {
+        "x": 45,
+        "y": 36
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 15,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twne.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 15)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "worthal_weaponsmith_01",
+      "display_name": "ERIK",
+      "npc_role": "Waffenschmied",
+      "location_id": "worthal",
+      "world_position": {
+        "x": 45,
+        "y": 36
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 15,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twne.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 15)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "gaht_armorer_01",
+      "display_name": "GARWIN",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "gaht",
+      "world_position": {
+        "x": 22,
+        "y": 46
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twnf.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "gaht_weaponsmith_01",
+      "display_name": "ELRIK",
+      "npc_role": "Waffenschmied",
+      "location_id": "gaht",
+      "world_position": {
+        "x": 22,
+        "y": 46
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twnf.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "ackbah_armorer_01",
+      "display_name": "ABDULLAH",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "ackbah",
+      "world_position": {
+        "x": 28,
+        "y": 113
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twng.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "ackbah_weaponsmith_01",
+      "display_name": "MUSTAFA",
+      "npc_role": "Waffenschmied",
+      "location_id": "ackbah",
+      "world_position": {
+        "x": 28,
+        "y": 113
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twng.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "damraskan_armorer_01",
+      "display_name": "TEMUCHIN",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "damraskan",
+      "world_position": {
+        "x": 101,
+        "y": 58
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twnh.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "damraskan_weaponsmith_01",
+      "display_name": "GRIF",
+      "npc_role": "Waffenschmied",
+      "location_id": "damraskan",
+      "world_position": {
+        "x": 101,
+        "y": 58
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twnh.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "muspel_armorer_01",
+      "display_name": "GWENDALL",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "muspel",
+      "world_position": {
+        "x": 105,
+        "y": 25
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twni.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "muspel_weaponsmith_01",
+      "display_name": "THORMIN",
+      "npc_role": "Waffenschmied",
+      "location_id": "muspel",
+      "world_position": {
+        "x": 105,
+        "y": 25
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twni.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "mubrak_armorer_01",
+      "display_name": "HARP",
+      "npc_role": "Ruestungsmacher",
+      "location_id": "mubrak",
+      "world_position": {
+        "x": 9,
+        "y": 61
+      },
+      "shop_type": "armor",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "RUES",
+      "source_reference": "ddd.twnj.prg Z. 280-297/400-430 (NPC-Erkennung H=2, Schluesselwort RUES), Z. 821 (Name), Z. 2000-2033 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "mubrak_weaponsmith_01",
+      "display_name": "LAYTHON",
+      "npc_role": "Waffenschmied",
+      "location_id": "mubrak",
+      "world_position": {
+        "x": 9,
+        "y": 61
+      },
+      "shop_type": "weapon",
+      "buy_enabled": true,
+      "sell_enabled": true,
+      "stock_mode": "unlimited",
+      "charisma_divisor": 25,
+      "npc_dialogue_keyword": "WAFF",
+      "source_reference": "ddd.twnj.prg Z. 280-297/400-430 (NPC-Erkennung H=3, Schluesselwort WAFF), Z. 822 (Name), Z. 2040-2057 (Kauf-/Verkaufsablauf), Z. 2010/2029 (Charisma-Divisor 25)",
+      "confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "generated_by": "tools/extract_dragon_lair_melodies.py",
+  "source": "ddd.twnn.prg Z. 5240-5242, 5310-5319, 6002-6018",
+  "timing": {
+    "measured_notes_loops_jiffies": [
+      [
+        9,
+        2400,
+        202.0
+      ],
+      [
+        17,
+        6000,
+        471.0
+      ]
+    ]
+  },
+  "envelopes": {
+    "melody": {
+      "attack_decay": 11,
+      "sustain_release": 6
+    },
+    "bass": {
+      "attack_decay": 9,
+      "sustain_release": 0
+    }
+  },
+  "melodies": {
+    "arrival": [
+      {
+        "line": 5310,
+        "loops": 400,
+        "registers": [
+          2228,
+          2974
+        ],
+        "melody_hz": 130.84,
+        "bass_hz": 174.649,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 5311,
+        "loops": 200,
+        "registers": [
+          2500,
+          3338
+        ],
+        "melody_hz": 146.813,
+        "bass_hz": 196.025,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5312,
+        "loops": 200,
+        "registers": [
+          2228,
+          2974
+        ],
+        "melody_hz": 130.84,
+        "bass_hz": 174.649,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5313,
+        "loops": 400,
+        "registers": [
+          2103,
+          2807
+        ],
+        "melody_hz": 123.499,
+        "bass_hz": 164.842,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 5314,
+        "loops": 200,
+        "registers": [
+          1873,
+          2500
+        ],
+        "melody_hz": 109.993,
+        "bass_hz": 146.813,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5315,
+        "loops": 200,
+        "registers": [
+          2103,
+          2807
+        ],
+        "melody_hz": 123.499,
+        "bass_hz": 164.842,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5316,
+        "loops": 400,
+        "registers": [
+          2228,
+          2974
+        ],
+        "melody_hz": 130.84,
+        "bass_hz": 174.649,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 5317,
+        "loops": 200,
+        "registers": [
+          2500,
+          3338
+        ],
+        "melody_hz": 146.813,
+        "bass_hz": 196.025,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5318,
+        "loops": 200,
+        "registers": [
+          2228,
+          2974
+        ],
+        "melody_hz": 130.84,
+        "bass_hz": 174.649,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 5319,
+        "loops": 400,
+        "registers": [
+          2103,
+          2807
+        ],
+        "melody_hz": 123.499,
+        "bass_hz": 164.842,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      }
+    ],
+    "victory": [
+      {
+        "line": 6002,
+        "loops": 400,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 6003,
+        "loops": 200,
+        "registers": [
+          5001,
+          5947
+        ],
+        "melody_hz": 293.686,
+        "bass_hz": 349.24,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6004,
+        "loops": 400,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 6005,
+        "loops": 600,
+        "registers": [
+          5613,
+          6676
+        ],
+        "melody_hz": 329.625,
+        "bass_hz": 392.05,
+        "silent_seconds": 0.07727,
+        "seconds": 0.71288
+      },
+      {
+        "line": 6006,
+        "loops": 400,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 6007,
+        "loops": 200,
+        "registers": [
+          5001,
+          5947
+        ],
+        "melody_hz": 293.686,
+        "bass_hz": 349.24,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6008,
+        "loops": 200,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6009,
+        "loops": 400,
+        "registers": [
+          5947,
+          7493
+        ],
+        "melody_hz": 349.24,
+        "bass_hz": 440.029,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 6010,
+        "loops": 200,
+        "registers": [
+          5613,
+          6676
+        ],
+        "melody_hz": 329.625,
+        "bass_hz": 392.05,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6011,
+        "loops": 200,
+        "registers": [
+          5001,
+          5947
+        ],
+        "melody_hz": 293.686,
+        "bass_hz": 349.24,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6012,
+        "loops": 400,
+        "registers": [
+          4205,
+          5001
+        ],
+        "melody_hz": 246.94,
+        "bass_hz": 293.686,
+        "silent_seconds": 0.07727,
+        "seconds": 0.5096
+      },
+      {
+        "line": 6013,
+        "loops": 200,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6014,
+        "loops": 600,
+        "registers": [
+          4205,
+          5001
+        ],
+        "melody_hz": 246.94,
+        "bass_hz": 293.686,
+        "silent_seconds": 0.07727,
+        "seconds": 0.71288
+      },
+      {
+        "line": 6015,
+        "loops": 600,
+        "registers": [
+          5001,
+          5947
+        ],
+        "melody_hz": 293.686,
+        "bass_hz": 349.24,
+        "silent_seconds": 0.07727,
+        "seconds": 0.71288
+      },
+      {
+        "line": 6016,
+        "loops": 200,
+        "registers": [
+          5613,
+          6676
+        ],
+        "melody_hz": 329.625,
+        "bass_hz": 392.05,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6017,
+        "loops": 200,
+        "registers": [
+          4205,
+          5001
+        ],
+        "melody_hz": 246.94,
+        "bass_hz": 293.686,
+        "silent_seconds": 0.07727,
+        "seconds": 0.30631
+      },
+      {
+        "line": 6018,
+        "loops": 600,
+        "registers": [
+          4455,
+          5613
+        ],
+        "melody_hz": 261.621,
+        "bass_hz": 329.625,
+        "silent_seconds": 0.07727,
+        "seconds": 0.71288
+      }
+    ]
+  }
+}

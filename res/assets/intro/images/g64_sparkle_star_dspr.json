@@ -1,0 +1,67 @@
+{
+  "source_file": "g64_ddd.dspr.prg",
+  "usage_note": "Funkelstern auf dem DRACHENBILD der G64 (Sprite 0, Multicolor, nicht expandiert). Routine $119A blitzt ihn auf: Zeigerfolge $3C-$3B-$3A-$39-$38-$39-$3A-$3B-$3C, danach eine Phase unsichtbar, dann eine neue Position. Frame 0 ist der groesste Stern ($0E00 = Zeiger $38), Frame 4 der kleinste ($0F00 = $3C). Siehe docs/g64_intro_scroll_speed_measurement.md Abschnitt 6.",
+  "frame_size": {
+    "width": 24,
+    "height": 21
+  },
+  "frame_count": 5,
+  "colour_indices": {
+    "01_multicolour_1": 14,
+    "10_sprite_colour": 1,
+    "11_multicolour_2": 6
+  },
+  "palette_profile": "dschwen",
+  "frames": [
+    {
+      "frame": 0,
+      "sprite_pointer": 56,
+      "address": "$0E00",
+      "atlas_position": {
+        "x": 0,
+        "y": 0
+      },
+      "set_pixels": 82
+    },
+    {
+      "frame": 1,
+      "sprite_pointer": 57,
+      "address": "$0E40",
+      "atlas_position": {
+        "x": 24,
+        "y": 0
+      },
+      "set_pixels": 54
+    },
+    {
+      "frame": 2,
+      "sprite_pointer": 58,
+      "address": "$0E80",
+      "atlas_position": {
+        "x": 48,
+        "y": 0
+      },
+      "set_pixels": 42
+    },
+    {
+      "frame": 3,
+      "sprite_pointer": 59,
+      "address": "$0EC0",
+      "atlas_position": {
+        "x": 72,
+        "y": 0
+      },
+      "set_pixels": 22
+    },
+    {
+      "frame": 4,
+      "sprite_pointer": 60,
+      "address": "$0F00",
+      "atlas_position": {
+        "x": 96,
+        "y": 0
+      },
+      "set_pixels": 10
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "rules": [
+    {
+      "rule_id": "food_castle_corollus",
+      "innkeeper_id": "castle_corollus",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 45,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 45,
+        "charisma_divisor": 1.0
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 25,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnc.prg Z. 1040-1045: 25 Luxusportionen; Z=45-CH (einziger Ort ohne INT-Division, hier als charisma_divisor 1.0 modelliert, rechnerisch identisch); NA=NA+25; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_trisdic_quorus",
+      "innkeeper_id": "trisdic_quorus",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 18,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 18,
+        "charisma_divisor": 1.5
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 20,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnd.prg Z. 1040-1045: 20 Rationen; Z=18-INT(CH/1.5); NA=NA+20; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_worthal_kulinarus",
+      "innkeeper_id": "worthal_kulinarus",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 16,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 16,
+        "charisma_divisor": 1.5
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 15,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twne.prg Z. 1040-1045: 15 Rationen; Z=16-INT(CH/1.5); NA=NA+15; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_gaht_elrond",
+      "innkeeper_id": "gaht_elrond",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 14,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 14,
+        "charisma_divisor": 1.6
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 10,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnf.prg Z. 1040-1045: 10 Rationen; Z=14-INT(CH/1.6); NA=NA+10; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_ackbah_ali",
+      "innkeeper_id": "ackbah_ali",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 14,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 14,
+        "charisma_divisor": 1.6
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 10,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twng.prg Z. 1040-1045: Code addiert NA=NA+10. Die Referenzauflage nennt im Text der Z. 1042 abweichend 20 Rationen -- ein Textfehler, den die G64 behoben hat (dort steht 10). Seit 2026-08-23 stimmen Text und Wert im Port ueberein, siehe AGENTS.md (bei Zweifel gilt die G64).",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_damraskan_talenc",
+      "innkeeper_id": "damraskan_talenc",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 12,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 12,
+        "charisma_divisor": 1.7
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 12,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnh.prg Z. 1040-1045: 12 Rationen; Z=12-INT(CH/1.7); NA=NA+12; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_muspel_osmond",
+      "innkeeper_id": "muspel_osmond",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 16,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 16,
+        "charisma_divisor": 1.7
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 16,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twni.prg Z. 1040-1045: 16 Rationen; Z=16-INT(CH/1.7); NA=NA+16; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "food_mubrak_raskell",
+      "innkeeper_id": "mubrak_raskell",
+      "service_type": "food",
+      "keyword": "ESSE",
+      "fixed_gold_cost": 15,
+      "gold_cost_formula": {
+        "mode": "charisma_divisor",
+        "base_cost": 15,
+        "charisma_divisor": 1.5
+      },
+      "food_rule": {
+        "mode": "add_rations_capped",
+        "amount": 10,
+        "maximum": 250
+      },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnj.prg Z. 1040-1045: 10 Rationen; Z=15-INT(CH/1.5); NA=NA+10; IFNA>250THENNA=250",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "dialog_only_worthal_dolph",
+      "innkeeper_id": "worthal_dolph",
+      "service_type": "dialog_only",
+      "keyword": "WIRT",
+      "fixed_gold_cost": 0,
+      "gold_cost_formula": {
+        "mode": "none"
+      },
+      "food_rule": {
+        "mode": "none"
+      },
+      "confirmation_required": false,
+      "source_reference": "ddd.twne.prg Z. 1140-1142: WIRT liefert nur Dialog, keine Bezahlung, keine Regeneration, kein Schlaf",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "dialog_only_damraskan_selver",
+      "innkeeper_id": "damraskan_selver",
+      "service_type": "dialog_only",
+      "keyword": "WIRT",
+      "fixed_gold_cost": 0,
+      "gold_cost_formula": {
+        "mode": "none"
+      },
+      "food_rule": {
+        "mode": "none"
+      },
+      "confirmation_required": false,
+      "source_reference": "ddd.twnh.prg Z. 1200-1210: WIRT liefert nur Dialog, keine Bezahlung, keine Regeneration, kein Schlaf",
+      "confidence": "high"
+    }
+  ]
+}

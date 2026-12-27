@@ -1,0 +1,7191 @@
+{
+  "schema_version": 1,
+  "tile_size": 16,
+  "atlas_path": "res://assets/generated/magic_orders/magic_order_tiles.png",
+  "locations": {
+    "white_circle": {
+      "atlas_row": 0,
+      "charset": "ddd.chrk.prg",
+      "tiles": {
+        "0": {
+          "tile_id": 0,
+          "atlas": {
+            "x": 0,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            65,
+            66,
+            67,
+            68
+          ],
+          "runtime_recoloured": true,
+          "runtime_recolour_reference": "ddd.twnk.prg Z. 3026/3028 -- die Bannbrecher-Ausblendung der Mauer"
+        },
+        "1": {
+          "tile_id": 1,
+          "atlas": {
+            "x": 1,
+            "y": 0
+          },
+          "color_index": 14,
+          "character_indices": [
+            69,
+            70,
+            69,
+            70
+          ]
+        },
+        "2": {
+          "tile_id": 2,
+          "atlas": {
+            "x": 2,
+            "y": 0
+          },
+          "color_index": 3,
+          "character_indices": [
+            71,
+            71,
+            71,
+            72
+          ]
+        },
+        "3": {
+          "tile_id": 3,
+          "atlas": {
+            "x": 3,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            73,
+            73,
+            73,
+            73
+          ]
+        },
+        "4": {
+          "tile_id": 4,
+          "atlas": {
+            "x": 4,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        "5": {
+          "tile_id": 5,
+          "atlas": {
+            "x": 5,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        "6": {
+          "tile_id": 6,
+          "atlas": {
+            "x": 6,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            90,
+            91,
+            92,
+            93
+          ]
+        },
+        "7": {
+          "tile_id": 7,
+          "atlas": {
+            "x": 7,
+            "y": 0
+          },
+          "color_index": 7,
+          "character_indices": [
+            73,
+            73,
+            73,
+            73
+          ]
+        },
+        "8": {
+          "tile_id": 8,
+          "atlas": {
+            "x": 8,
+            "y": 0
+          },
+          "color_index": 12,
+          "character_indices": [
+            82,
+            83,
+            84,
+            85
+          ]
+        },
+        "9": {
+          "tile_id": 9,
+          "atlas": {
+            "x": 9,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            86,
+            87,
+            88,
+            89
+          ]
+        },
+        "10": {
+          "tile_id": 10,
+          "atlas": {
+            "x": 10,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            71,
+            71,
+            71,
+            72
+          ]
+        },
+        "11": {
+          "tile_id": 11,
+          "atlas": {
+            "x": 11,
+            "y": 0
+          },
+          "color_index": 11,
+          "character_indices": [
+            94,
+            95,
+            96,
+            97
+          ]
+        },
+        "12": {
+          "tile_id": 12,
+          "atlas": {
+            "x": 12,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        "13": {
+          "tile_id": 13,
+          "atlas": {
+            "x": 13,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            111,
+            108,
+            113,
+            115
+          ]
+        },
+        "14": {
+          "tile_id": 14,
+          "atlas": {
+            "x": 14,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            116,
+            117,
+            118,
+            119
+          ]
+        },
+        "15": {
+          "tile_id": 15,
+          "atlas": {
+            "x": 15,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        "16": {
+          "tile_id": 16,
+          "atlas": {
+            "x": 16,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            126,
+            127,
+            128
+          ]
+        },
+        "17": {
+          "tile_id": 17,
+          "atlas": {
+            "x": 17,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            133,
+            134,
+            135,
+            136
+          ]
+        },
+        "18": {
+          "tile_id": 18,
+          "atlas": {
+            "x": 18,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            129,
+            130,
+            131,
+            132
+          ]
+        },
+        "19": {
+          "tile_id": 19,
+          "atlas": {
+            "x": 19,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            99,
+            100,
+            101,
+            102
+          ]
+        },
+        "20": {
+          "tile_id": 20,
+          "atlas": {
+            "x": 20,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "21": {
+          "tile_id": 21,
+          "atlas": {
+            "x": 21,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            137,
+            138,
+            139,
+            140
+          ]
+        },
+        "22": {
+          "tile_id": 22,
+          "atlas": {
+            "x": 22,
+            "y": 0
+          },
+          "color_index": 14,
+          "character_indices": [
+            112,
+            110,
+            109,
+            125
+          ]
+        },
+        "23": {
+          "tile_id": 23,
+          "atlas": {
+            "x": 23,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        "24": {
+          "tile_id": 24,
+          "atlas": {
+            "x": 24,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        "25": {
+          "tile_id": 25,
+          "atlas": {
+            "x": 25,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            145,
+            146,
+            147,
+            148
+          ]
+        },
+        "26": {
+          "tile_id": 26,
+          "atlas": {
+            "x": 26,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        "27": {
+          "tile_id": 27,
+          "atlas": {
+            "x": 27,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            153,
+            154,
+            155,
+            156
+          ]
+        },
+        "28": {
+          "tile_id": 28,
+          "atlas": {
+            "x": 28,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        "29": {
+          "tile_id": 29,
+          "atlas": {
+            "x": 29,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            174,
+            162,
+            163,
+            164
+          ]
+        },
+        "30": {
+          "tile_id": 30,
+          "atlas": {
+            "x": 30,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            165,
+            166,
+            167,
+            168
+          ]
+        },
+        "31": {
+          "tile_id": 31,
+          "atlas": {
+            "x": 31,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        "32": {
+          "tile_id": 32,
+          "atlas": {
+            "x": 32,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            200,
+            201,
+            202,
+            203
+          ]
+        },
+        "33": {
+          "tile_id": 33,
+          "atlas": {
+            "x": 33,
+            "y": 0
+          },
+          "color_index": 3,
+          "character_indices": [
+            190,
+            191,
+            192,
+            193
+          ]
+        },
+        "34": {
+          "tile_id": 34,
+          "atlas": {
+            "x": 34,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            169,
+            170,
+            171,
+            172
+          ]
+        },
+        "35": {
+          "tile_id": 35,
+          "atlas": {
+            "x": 35,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            32,
+            197,
+            198,
+            199
+          ]
+        },
+        "36": {
+          "tile_id": 36,
+          "atlas": {
+            "x": 36,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            194,
+            195,
+            196,
+            196
+          ]
+        },
+        "37": {
+          "tile_id": 37,
+          "atlas": {
+            "x": 37,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            231,
+            232,
+            233,
+            234
+          ]
+        },
+        "38": {
+          "tile_id": 38,
+          "atlas": {
+            "x": 38,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            223,
+            224,
+            225,
+            226
+          ]
+        },
+        "39": {
+          "tile_id": 39,
+          "atlas": {
+            "x": 39,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        "40": {
+          "tile_id": 40,
+          "atlas": {
+            "x": 40,
+            "y": 0
+          },
+          "color_index": 12,
+          "character_indices": [
+            235,
+            236,
+            237,
+            238
+          ]
+        },
+        "41": {
+          "tile_id": 41,
+          "atlas": {
+            "x": 41,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            239,
+            240,
+            241,
+            242
+          ]
+        },
+        "42": {
+          "tile_id": 42,
+          "atlas": {
+            "x": 42,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        "43": {
+          "tile_id": 43,
+          "atlas": {
+            "x": 43,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            173,
+            162,
+            163,
+            164
+          ]
+        },
+        "44": {
+          "tile_id": 44,
+          "atlas": {
+            "x": 44,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            174,
+            162,
+            163,
+            164
+          ]
+        },
+        "45": {
+          "tile_id": 45,
+          "atlas": {
+            "x": 45,
+            "y": 0
+          },
+          "color_index": 7,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "46": {
+          "tile_id": 46,
+          "atlas": {
+            "x": 46,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "47": {
+          "tile_id": 47,
+          "atlas": {
+            "x": 47,
+            "y": 0
+          },
+          "color_index": 12,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "48": {
+          "tile_id": 48,
+          "atlas": {
+            "x": 48,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        "49": {
+          "tile_id": 49,
+          "atlas": {
+            "x": 49,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        "50": {
+          "tile_id": 50,
+          "atlas": {
+            "x": 50,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            188,
+            187,
+            177,
+            178
+          ]
+        },
+        "51": {
+          "tile_id": 51,
+          "atlas": {
+            "x": 51,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            175,
+            176,
+            177,
+            178
+          ]
+        },
+        "52": {
+          "tile_id": 52,
+          "atlas": {
+            "x": 52,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            179,
+            180,
+            177,
+            178
+          ]
+        },
+        "53": {
+          "tile_id": 53,
+          "atlas": {
+            "x": 53,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            185,
+            176,
+            182,
+            178
+          ]
+        },
+        "54": {
+          "tile_id": 54,
+          "atlas": {
+            "x": 54,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            181,
+            180,
+            182,
+            178
+          ]
+        },
+        "55": {
+          "tile_id": 55,
+          "atlas": {
+            "x": 55,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            183,
+            184,
+            177,
+            178
+          ]
+        },
+        "56": {
+          "tile_id": 56,
+          "atlas": {
+            "x": 56,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            182,
+            178
+          ]
+        },
+        "57": {
+          "tile_id": 57,
+          "atlas": {
+            "x": 57,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            188,
+            187,
+            177,
+            178
+          ]
+        },
+        "58": {
+          "tile_id": 58,
+          "atlas": {
+            "x": 58,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            243,
+            244,
+            210,
+            211
+          ]
+        },
+        "59": {
+          "tile_id": 59,
+          "atlas": {
+            "x": 59,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            243,
+            244,
+            210,
+            211
+          ]
+        },
+        "60": {
+          "tile_id": 60,
+          "atlas": {
+            "x": 60,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "61": {
+          "tile_id": 61,
+          "atlas": {
+            "x": 61,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            209,
+            210,
+            211
+          ]
+        },
+        "62": {
+          "tile_id": 62,
+          "atlas": {
+            "x": 62,
+            "y": 0
+          },
+          "color_index": 12,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "63": {
+          "tile_id": 63,
+          "atlas": {
+            "x": 63,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "64": {
+          "tile_id": 64,
+          "atlas": {
+            "x": 64,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            212,
+            213,
+            210,
+            211
+          ]
+        },
+        "65": {
+          "tile_id": 65,
+          "atlas": {
+            "x": 65,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "66": {
+          "tile_id": 66,
+          "atlas": {
+            "x": 66,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            216,
+            215,
+            210,
+            211
+          ]
+        },
+        "67": {
+          "tile_id": 67,
+          "atlas": {
+            "x": 67,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            227,
+            228,
+            229,
+            230
+          ]
+        },
+        "68": {
+          "tile_id": 68,
+          "atlas": {
+            "x": 68,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            221,
+            215,
+            222,
+            211
+          ]
+        },
+        "69": {
+          "tile_id": 69,
+          "atlas": {
+            "x": 69,
+            "y": 0
+          },
+          "color_index": 13,
+          "character_indices": [
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        "70": {
+          "tile_id": 70,
+          "atlas": {
+            "x": 70,
+            "y": 0
+          },
+          "color_index": 5,
+          "character_indices": [
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        "71": {
+          "tile_id": 71,
+          "atlas": {
+            "x": 71,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            194,
+            195,
+            196,
+            197
+          ]
+        },
+        "72": {
+          "tile_id": 72,
+          "atlas": {
+            "x": 72,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        "73": {
+          "tile_id": 73,
+          "atlas": {
+            "x": 73,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            190,
+            191,
+            192,
+            193
+          ]
+        },
+        "74": {
+          "tile_id": 74,
+          "atlas": {
+            "x": 74,
+            "y": 0
+          },
+          "color_index": 15,
+          "character_indices": [
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        "75": {
+          "tile_id": 75,
+          "atlas": {
+            "x": 75,
+            "y": 0
+          },
+          "color_index": 12,
+          "character_indices": [
+            202,
+            203,
+            204,
+            205
+          ]
+        },
+        "76": {
+          "tile_id": 76,
+          "atlas": {
+            "x": 76,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            212,
+            210,
+            214
+          ]
+        },
+        "77": {
+          "tile_id": 77,
+          "atlas": {
+            "x": 77,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            213,
+            252,
+            215,
+            254
+          ]
+        },
+        "78": {
+          "tile_id": 78,
+          "atlas": {
+            "x": 78,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            253,
+            224,
+            255,
+            226
+          ]
+        },
+        "79": {
+          "tile_id": 79,
+          "atlas": {
+            "x": 79,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            225,
+            216,
+            227,
+            218
+          ]
+        },
+        "80": {
+          "tile_id": 80,
+          "atlas": {
+            "x": 80,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            217,
+            212,
+            219,
+            214
+          ]
+        },
+        "81": {
+          "tile_id": 81,
+          "atlas": {
+            "x": 81,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            213,
+            220,
+            215,
+            222
+          ]
+        },
+        "82": {
+          "tile_id": 82,
+          "atlas": {
+            "x": 82,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            221,
+            209,
+            223,
+            211
+          ]
+        },
+        "83": {
+          "tile_id": 83,
+          "atlas": {
+            "x": 83,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            206,
+            210,
+            207
+          ]
+        },
+        "84": {
+          "tile_id": 84,
+          "atlas": {
+            "x": 84,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            206,
+            209,
+            207,
+            211
+          ]
+        },
+        "85": {
+          "tile_id": 85,
+          "atlas": {
+            "x": 85,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        "86": {
+          "tile_id": 86,
+          "atlas": {
+            "x": 86,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            249,
+            250,
+            251
+          ]
+        },
+        "87": {
+          "tile_id": 87,
+          "atlas": {
+            "x": 87,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            244,
+            245,
+            246,
+            247
+          ]
+        },
+        "88": {
+          "tile_id": 88,
+          "atlas": {
+            "x": 88,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            240,
+            241,
+            242,
+            243
+          ]
+        },
+        "89": {
+          "tile_id": 89,
+          "atlas": {
+            "x": 89,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            236,
+            237,
+            238,
+            239
+          ]
+        },
+        "90": {
+          "tile_id": 90,
+          "atlas": {
+            "x": 90,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            232,
+            233,
+            234,
+            235
+          ]
+        },
+        "91": {
+          "tile_id": 91,
+          "atlas": {
+            "x": 91,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            228,
+            229,
+            230,
+            231
+          ]
+        },
+        "92": {
+          "tile_id": 92,
+          "atlas": {
+            "x": 92,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            222,
+            223,
+            224,
+            225
+          ]
+        },
+        "93": {
+          "tile_id": 93,
+          "atlas": {
+            "x": 93,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            218,
+            219,
+            220,
+            221
+          ]
+        },
+        "94": {
+          "tile_id": 94,
+          "atlas": {
+            "x": 94,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            214,
+            215,
+            216,
+            217
+          ]
+        },
+        "95": {
+          "tile_id": 95,
+          "atlas": {
+            "x": 95,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            210,
+            211,
+            212,
+            213
+          ]
+        },
+        "96": {
+          "tile_id": 96,
+          "atlas": {
+            "x": 96,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            206,
+            207,
+            208,
+            209
+          ]
+        },
+        "97": {
+          "tile_id": 97,
+          "atlas": {
+            "x": 97,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            199,
+            200,
+            201
+          ]
+        },
+        "98": {
+          "tile_id": 98,
+          "atlas": {
+            "x": 98,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            195,
+            196,
+            197,
+            198
+          ]
+        },
+        "99": {
+          "tile_id": 99,
+          "atlas": {
+            "x": 99,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            192,
+            193,
+            194
+          ]
+        },
+        "100": {
+          "tile_id": 100,
+          "atlas": {
+            "x": 100,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            218,
+            182,
+            220,
+            183
+          ]
+        },
+        "101": {
+          "tile_id": 101,
+          "atlas": {
+            "x": 101,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            190,
+            191,
+            238,
+            239
+          ]
+        },
+        "102": {
+          "tile_id": 102,
+          "atlas": {
+            "x": 102,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        "103": {
+          "tile_id": 103,
+          "atlas": {
+            "x": 103,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            184,
+            188,
+            185
+          ]
+        },
+        "104": {
+          "tile_id": 104,
+          "atlas": {
+            "x": 104,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            184,
+            187,
+            185,
+            189
+          ]
+        },
+        "105": {
+          "tile_id": 105,
+          "atlas": {
+            "x": 105,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            181,
+            181,
+            32,
+            32
+          ]
+        },
+        "106": {
+          "tile_id": 106,
+          "atlas": {
+            "x": 106,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            179,
+            90,
+            180,
+            92
+          ]
+        },
+        "107": {
+          "tile_id": 107,
+          "atlas": {
+            "x": 107,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            179,
+            173,
+            180,
+            174
+          ]
+        },
+        "108": {
+          "tile_id": 108,
+          "atlas": {
+            "x": 108,
+            "y": 0
+          },
+          "color_index": 10,
+          "character_indices": [
+            90,
+            173,
+            92,
+            174
+          ]
+        },
+        "109": {
+          "tile_id": 109,
+          "atlas": {
+            "x": 109,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            122,
+            127,
+            123
+          ]
+        },
+        "110": {
+          "tile_id": 110,
+          "atlas": {
+            "x": 110,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            120,
+            127,
+            121
+          ]
+        },
+        "111": {
+          "tile_id": 111,
+          "atlas": {
+            "x": 111,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            118,
+            119,
+            127,
+            123
+          ]
+        },
+        "112": {
+          "tile_id": 112,
+          "atlas": {
+            "x": 112,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            126,
+            42,
+            43
+          ]
+        },
+        "113": {
+          "tile_id": 113,
+          "atlas": {
+            "x": 113,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            111,
+            108,
+            115,
+            113
+          ]
+        },
+        "114": {
+          "tile_id": 114,
+          "atlas": {
+            "x": 114,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            116,
+            117,
+            60,
+            62
+          ]
+        },
+        "115": {
+          "tile_id": 115,
+          "atlas": {
+            "x": 115,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            252,
+            253,
+            254,
+            255
+          ]
+        },
+        "116": {
+          "tile_id": 116,
+          "atlas": {
+            "x": 116,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            244,
+            226,
+            246,
+            227
+          ]
+        },
+        "117": {
+          "tile_id": 117,
+          "atlas": {
+            "x": 117,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            242,
+            243,
+            246,
+            251
+          ]
+        },
+        "118": {
+          "tile_id": 118,
+          "atlas": {
+            "x": 118,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            242,
+            36,
+            246,
+            240
+          ]
+        },
+        "119": {
+          "tile_id": 119,
+          "atlas": {
+            "x": 119,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            145,
+            91,
+            147,
+            93
+          ]
+        },
+        "120": {
+          "tile_id": 120,
+          "atlas": {
+            "x": 120,
+            "y": 0
+          },
+          "color_index": 8,
+          "character_indices": [
+            91,
+            146,
+            92,
+            146
+          ]
+        },
+        "121": {
+          "tile_id": 121,
+          "atlas": {
+            "x": 121,
+            "y": 0
+          },
+          "color_index": 1,
+          "character_indices": [
+            42,
+            43,
+            185,
+            185
+          ]
+        },
+        "122": {
+          "tile_id": 122,
+          "atlas": {
+            "x": 122,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "123": {
+          "tile_id": 123,
+          "atlas": {
+            "x": 123,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "124": {
+          "tile_id": 124,
+          "atlas": {
+            "x": 124,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "125": {
+          "tile_id": 125,
+          "atlas": {
+            "x": 125,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "126": {
+          "tile_id": 126,
+          "atlas": {
+            "x": 126,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "127": {
+          "tile_id": 127,
+          "atlas": {
+            "x": 127,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "128": {
+          "tile_id": 128,
+          "atlas": {
+            "x": 128,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "129": {
+          "tile_id": 129,
+          "atlas": {
+            "x": 129,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "130": {
+          "tile_id": 130,
+          "atlas": {
+            "x": 130,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "131": {
+          "tile_id": 131,
+          "atlas": {
+            "x": 131,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "132": {
+          "tile_id": 132,
+          "atlas": {
+            "x": 132,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "133": {
+          "tile_id": 133,
+          "atlas": {
+            "x": 133,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "134": {
+          "tile_id": 134,
+          "atlas": {
+            "x": 134,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "135": {
+          "tile_id": 135,
+          "atlas": {
+            "x": 135,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "136": {
+          "tile_id": 136,
+          "atlas": {
+            "x": 136,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "137": {
+          "tile_id": 137,
+          "atlas": {
+            "x": 137,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "138": {
+          "tile_id": 138,
+          "atlas": {
+            "x": 138,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "139": {
+          "tile_id": 139,
+          "atlas": {
+            "x": 139,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "140": {
+          "tile_id": 140,
+          "atlas": {
+            "x": 140,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "141": {
+          "tile_id": 141,
+          "atlas": {
+            "x": 141,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "142": {
+          "tile_id": 142,
+          "atlas": {
+            "x": 142,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "143": {
+          "tile_id": 143,
+          "atlas": {
+            "x": 143,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "144": {
+          "tile_id": 144,
+          "atlas": {
+            "x": 144,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "145": {
+          "tile_id": 145,
+          "atlas": {
+            "x": 145,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "146": {
+          "tile_id": 146,
+          "atlas": {
+            "x": 146,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "147": {
+          "tile_id": 147,
+          "atlas": {
+            "x": 147,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "148": {
+          "tile_id": 148,
+          "atlas": {
+            "x": 148,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "149": {
+          "tile_id": 149,
+          "atlas": {
+            "x": 149,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "150": {
+          "tile_id": 150,
+          "atlas": {
+            "x": 150,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "151": {
+          "tile_id": 151,
+          "atlas": {
+            "x": 151,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "152": {
+          "tile_id": 152,
+          "atlas": {
+            "x": 152,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "153": {
+          "tile_id": 153,
+          "atlas": {
+            "x": 153,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "154": {
+          "tile_id": 154,
+          "atlas": {
+            "x": 154,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "155": {
+          "tile_id": 155,
+          "atlas": {
+            "x": 155,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "156": {
+          "tile_id": 156,
+          "atlas": {
+            "x": 156,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "157": {
+          "tile_id": 157,
+          "atlas": {
+            "x": 157,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "158": {
+          "tile_id": 158,
+          "atlas": {
+            "x": 158,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "159": {
+          "tile_id": 159,
+          "atlas": {
+            "x": 159,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "160": {
+          "tile_id": 160,
+          "atlas": {
+            "x": 160,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "161": {
+          "tile_id": 161,
+          "atlas": {
+            "x": 161,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "162": {
+          "tile_id": 162,
+          "atlas": {
+            "x": 162,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "163": {
+          "tile_id": 163,
+          "atlas": {
+            "x": 163,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "164": {
+          "tile_id": 164,
+          "atlas": {
+            "x": 164,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "165": {
+          "tile_id": 165,
+          "atlas": {
+            "x": 165,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "166": {
+          "tile_id": 166,
+          "atlas": {
+            "x": 166,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "167": {
+          "tile_id": 167,
+          "atlas": {
+            "x": 167,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "168": {
+          "tile_id": 168,
+          "atlas": {
+            "x": 168,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "169": {
+          "tile_id": 169,
+          "atlas": {
+            "x": 169,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "170": {
+          "tile_id": 170,
+          "atlas": {
+            "x": 170,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "171": {
+          "tile_id": 171,
+          "atlas": {
+            "x": 171,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "172": {
+          "tile_id": 172,
+          "atlas": {
+            "x": 172,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "173": {
+          "tile_id": 173,
+          "atlas": {
+            "x": 173,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "174": {
+          "tile_id": 174,
+          "atlas": {
+            "x": 174,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "175": {
+          "tile_id": 175,
+          "atlas": {
+            "x": 175,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "176": {
+          "tile_id": 176,
+          "atlas": {
+            "x": 176,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "177": {
+          "tile_id": 177,
+          "atlas": {
+            "x": 177,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "178": {
+          "tile_id": 178,
+          "atlas": {
+            "x": 178,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "179": {
+          "tile_id": 179,
+          "atlas": {
+            "x": 179,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "180": {
+          "tile_id": 180,
+          "atlas": {
+            "x": 180,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "181": {
+          "tile_id": 181,
+          "atlas": {
+            "x": 181,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "182": {
+          "tile_id": 182,
+          "atlas": {
+            "x": 182,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "183": {
+          "tile_id": 183,
+          "atlas": {
+            "x": 183,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "184": {
+          "tile_id": 184,
+          "atlas": {
+            "x": 184,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "185": {
+          "tile_id": 185,
+          "atlas": {
+            "x": 185,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "186": {
+          "tile_id": 186,
+          "atlas": {
+            "x": 186,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "187": {
+          "tile_id": 187,
+          "atlas": {
+            "x": 187,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "188": {
+          "tile_id": 188,
+          "atlas": {
+            "x": 188,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "189": {
+          "tile_id": 189,
+          "atlas": {
+            "x": 189,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "190": {
+          "tile_id": 190,
+          "atlas": {
+            "x": 190,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "191": {
+          "tile_id": 191,
+          "atlas": {
+            "x": 191,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "192": {
+          "tile_id": 192,
+          "atlas": {
+            "x": 192,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "193": {
+          "tile_id": 193,
+          "atlas": {
+            "x": 193,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "194": {
+          "tile_id": 194,
+          "atlas": {
+            "x": 194,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "195": {
+          "tile_id": 195,
+          "atlas": {
+            "x": 195,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "196": {
+          "tile_id": 196,
+          "atlas": {
+            "x": 196,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "197": {
+          "tile_id": 197,
+          "atlas": {
+            "x": 197,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "198": {
+          "tile_id": 198,
+          "atlas": {
+            "x": 198,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "199": {
+          "tile_id": 199,
+          "atlas": {
+            "x": 199,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "200": {
+          "tile_id": 200,
+          "atlas": {
+            "x": 200,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "201": {
+          "tile_id": 201,
+          "atlas": {
+            "x": 201,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "202": {
+          "tile_id": 202,
+          "atlas": {
+            "x": 202,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "203": {
+          "tile_id": 203,
+          "atlas": {
+            "x": 203,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "204": {
+          "tile_id": 204,
+          "atlas": {
+            "x": 204,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "205": {
+          "tile_id": 205,
+          "atlas": {
+            "x": 205,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "206": {
+          "tile_id": 206,
+          "atlas": {
+            "x": 206,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "207": {
+          "tile_id": 207,
+          "atlas": {
+            "x": 207,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "208": {
+          "tile_id": 208,
+          "atlas": {
+            "x": 208,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "209": {
+          "tile_id": 209,
+          "atlas": {
+            "x": 209,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "210": {
+          "tile_id": 210,
+          "atlas": {
+            "x": 210,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "211": {
+          "tile_id": 211,
+          "atlas": {
+            "x": 211,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "212": {
+          "tile_id": 212,
+          "atlas": {
+            "x": 212,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "213": {
+          "tile_id": 213,
+          "atlas": {
+            "x": 213,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "214": {
+          "tile_id": 214,
+          "atlas": {
+            "x": 214,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "215": {
+          "tile_id": 215,
+          "atlas": {
+            "x": 215,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "216": {
+          "tile_id": 216,
+          "atlas": {
+            "x": 216,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "217": {
+          "tile_id": 217,
+          "atlas": {
+            "x": 217,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "218": {
+          "tile_id": 218,
+          "atlas": {
+            "x": 218,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "219": {
+          "tile_id": 219,
+          "atlas": {
+            "x": 219,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "220": {
+          "tile_id": 220,
+          "atlas": {
+            "x": 220,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "221": {
+          "tile_id": 221,
+          "atlas": {
+            "x": 221,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "222": {
+          "tile_id": 222,
+          "atlas": {
+            "x": 222,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "223": {
+          "tile_id": 223,
+          "atlas": {
+            "x": 223,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "224": {
+          "tile_id": 224,
+          "atlas": {
+            "x": 224,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "225": {
+          "tile_id": 225,
+          "atlas": {
+            "x": 225,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "226": {
+          "tile_id": 226,
+          "atlas": {
+            "x": 226,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "227": {
+          "tile_id": 227,
+          "atlas": {
+            "x": 227,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "228": {
+          "tile_id": 228,
+          "atlas": {
+            "x": 228,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "229": {
+          "tile_id": 229,
+          "atlas": {
+            "x": 229,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "230": {
+          "tile_id": 230,
+          "atlas": {
+            "x": 230,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "231": {
+          "tile_id": 231,
+          "atlas": {
+            "x": 231,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "232": {
+          "tile_id": 232,
+          "atlas": {
+            "x": 232,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "233": {
+          "tile_id": 233,
+          "atlas": {
+            "x": 233,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "234": {
+          "tile_id": 234,
+          "atlas": {
+            "x": 234,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "235": {
+          "tile_id": 235,
+          "atlas": {
+            "x": 235,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "236": {
+          "tile_id": 236,
+          "atlas": {
+            "x": 236,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "237": {
+          "tile_id": 237,
+          "atlas": {
+            "x": 237,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "238": {
+          "tile_id": 238,
+          "atlas": {
+            "x": 238,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "239": {
+          "tile_id": 239,
+          "atlas": {
+            "x": 239,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "240": {
+          "tile_id": 240,
+          "atlas": {
+            "x": 240,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "241": {
+          "tile_id": 241,
+          "atlas": {
+            "x": 241,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "242": {
+          "tile_id": 242,
+          "atlas": {
+            "x": 242,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "243": {
+          "tile_id": 243,
+          "atlas": {
+            "x": 243,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "244": {
+          "tile_id": 244,
+          "atlas": {
+            "x": 244,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "245": {
+          "tile_id": 245,
+          "atlas": {
+            "x": 245,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "246": {
+          "tile_id": 246,
+          "atlas": {
+            "x": 246,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "247": {
+          "tile_id": 247,
+          "atlas": {
+            "x": 247,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "248": {
+          "tile_id": 248,
+          "atlas": {
+            "x": 248,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "249": {
+          "tile_id": 249,
+          "atlas": {
+            "x": 249,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "250": {
+          "tile_id": 250,
+          "atlas": {
+            "x": 250,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "251": {
+          "tile_id": 251,
+          "atlas": {
+            "x": 251,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "252": {
+          "tile_id": 252,
+          "atlas": {
+            "x": 252,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "253": {
+          "tile_id": 253,
+          "atlas": {
+            "x": 253,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "254": {
+          "tile_id": 254,
+          "atlas": {
+            "x": 254,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "255": {
+          "tile_id": 255,
+          "atlas": {
+            "x": 255,
+            "y": 0
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "black_tower": {
+      "atlas_row": 16,
+      "charset": "ddd.chrl.prg",
+      "tiles": {
+        "0": {
+          "tile_id": 0,
+          "atlas": {
+            "x": 0,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            65,
+            66,
+            67,
+            68
+          ],
+          "runtime_recoloured": true,
+          "runtime_recolour_reference": "ddd.twnl.prg Z. 3026/3028 -- die Bannbrecher-Ausblendung der Mauer"
+        },
+        "1": {
+          "tile_id": 1,
+          "atlas": {
+            "x": 1,
+            "y": 16
+          },
+          "color_index": 14,
+          "character_indices": [
+            69,
+            70,
+            69,
+            70
+          ]
+        },
+        "2": {
+          "tile_id": 2,
+          "atlas": {
+            "x": 2,
+            "y": 16
+          },
+          "color_index": 3,
+          "character_indices": [
+            71,
+            71,
+            71,
+            72
+          ]
+        },
+        "3": {
+          "tile_id": 3,
+          "atlas": {
+            "x": 3,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            73,
+            73,
+            73,
+            73
+          ]
+        },
+        "4": {
+          "tile_id": 4,
+          "atlas": {
+            "x": 4,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        "5": {
+          "tile_id": 5,
+          "atlas": {
+            "x": 5,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        "6": {
+          "tile_id": 6,
+          "atlas": {
+            "x": 6,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            90,
+            91,
+            92,
+            93
+          ]
+        },
+        "7": {
+          "tile_id": 7,
+          "atlas": {
+            "x": 7,
+            "y": 16
+          },
+          "color_index": 7,
+          "character_indices": [
+            73,
+            73,
+            73,
+            73
+          ]
+        },
+        "8": {
+          "tile_id": 8,
+          "atlas": {
+            "x": 8,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            82,
+            83,
+            84,
+            85
+          ]
+        },
+        "9": {
+          "tile_id": 9,
+          "atlas": {
+            "x": 9,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            86,
+            87,
+            88,
+            89
+          ]
+        },
+        "10": {
+          "tile_id": 10,
+          "atlas": {
+            "x": 10,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            71,
+            71,
+            71,
+            72
+          ]
+        },
+        "11": {
+          "tile_id": 11,
+          "atlas": {
+            "x": 11,
+            "y": 16
+          },
+          "color_index": 11,
+          "character_indices": [
+            94,
+            95,
+            96,
+            97
+          ]
+        },
+        "12": {
+          "tile_id": 12,
+          "atlas": {
+            "x": 12,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        "13": {
+          "tile_id": 13,
+          "atlas": {
+            "x": 13,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            111,
+            108,
+            113,
+            115
+          ]
+        },
+        "14": {
+          "tile_id": 14,
+          "atlas": {
+            "x": 14,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            116,
+            117,
+            118,
+            119
+          ]
+        },
+        "15": {
+          "tile_id": 15,
+          "atlas": {
+            "x": 15,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        "16": {
+          "tile_id": 16,
+          "atlas": {
+            "x": 16,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            126,
+            127,
+            128
+          ]
+        },
+        "17": {
+          "tile_id": 17,
+          "atlas": {
+            "x": 17,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            133,
+            134,
+            135,
+            136
+          ]
+        },
+        "18": {
+          "tile_id": 18,
+          "atlas": {
+            "x": 18,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            129,
+            130,
+            131,
+            132
+          ]
+        },
+        "19": {
+          "tile_id": 19,
+          "atlas": {
+            "x": 19,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            99,
+            100,
+            101,
+            102
+          ]
+        },
+        "20": {
+          "tile_id": 20,
+          "atlas": {
+            "x": 20,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "21": {
+          "tile_id": 21,
+          "atlas": {
+            "x": 21,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            137,
+            138,
+            139,
+            140
+          ]
+        },
+        "22": {
+          "tile_id": 22,
+          "atlas": {
+            "x": 22,
+            "y": 16
+          },
+          "color_index": 14,
+          "character_indices": [
+            112,
+            110,
+            109,
+            125
+          ]
+        },
+        "23": {
+          "tile_id": 23,
+          "atlas": {
+            "x": 23,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        "24": {
+          "tile_id": 24,
+          "atlas": {
+            "x": 24,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        "25": {
+          "tile_id": 25,
+          "atlas": {
+            "x": 25,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            145,
+            146,
+            147,
+            148
+          ]
+        },
+        "26": {
+          "tile_id": 26,
+          "atlas": {
+            "x": 26,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        "27": {
+          "tile_id": 27,
+          "atlas": {
+            "x": 27,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            153,
+            154,
+            155,
+            156
+          ]
+        },
+        "28": {
+          "tile_id": 28,
+          "atlas": {
+            "x": 28,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        "29": {
+          "tile_id": 29,
+          "atlas": {
+            "x": 29,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            174,
+            162,
+            163,
+            164
+          ]
+        },
+        "30": {
+          "tile_id": 30,
+          "atlas": {
+            "x": 30,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            165,
+            166,
+            167,
+            168
+          ]
+        },
+        "31": {
+          "tile_id": 31,
+          "atlas": {
+            "x": 31,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        "32": {
+          "tile_id": 32,
+          "atlas": {
+            "x": 32,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            200,
+            201,
+            202,
+            203
+          ]
+        },
+        "33": {
+          "tile_id": 33,
+          "atlas": {
+            "x": 33,
+            "y": 16
+          },
+          "color_index": 3,
+          "character_indices": [
+            190,
+            191,
+            192,
+            193
+          ]
+        },
+        "34": {
+          "tile_id": 34,
+          "atlas": {
+            "x": 34,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            169,
+            170,
+            171,
+            172
+          ]
+        },
+        "35": {
+          "tile_id": 35,
+          "atlas": {
+            "x": 35,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            32,
+            197,
+            198,
+            199
+          ]
+        },
+        "36": {
+          "tile_id": 36,
+          "atlas": {
+            "x": 36,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            194,
+            195,
+            196,
+            196
+          ]
+        },
+        "37": {
+          "tile_id": 37,
+          "atlas": {
+            "x": 37,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            231,
+            232,
+            233,
+            234
+          ]
+        },
+        "38": {
+          "tile_id": 38,
+          "atlas": {
+            "x": 38,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            223,
+            224,
+            225,
+            226
+          ]
+        },
+        "39": {
+          "tile_id": 39,
+          "atlas": {
+            "x": 39,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        "40": {
+          "tile_id": 40,
+          "atlas": {
+            "x": 40,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            235,
+            236,
+            237,
+            238
+          ]
+        },
+        "41": {
+          "tile_id": 41,
+          "atlas": {
+            "x": 41,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            239,
+            240,
+            241,
+            242
+          ]
+        },
+        "42": {
+          "tile_id": 42,
+          "atlas": {
+            "x": 42,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        "43": {
+          "tile_id": 43,
+          "atlas": {
+            "x": 43,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            173,
+            162,
+            163,
+            164
+          ]
+        },
+        "44": {
+          "tile_id": 44,
+          "atlas": {
+            "x": 44,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            174,
+            162,
+            163,
+            164
+          ]
+        },
+        "45": {
+          "tile_id": 45,
+          "atlas": {
+            "x": 45,
+            "y": 16
+          },
+          "color_index": 7,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "46": {
+          "tile_id": 46,
+          "atlas": {
+            "x": 46,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "47": {
+          "tile_id": 47,
+          "atlas": {
+            "x": 47,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            217,
+            218,
+            219,
+            220
+          ]
+        },
+        "48": {
+          "tile_id": 48,
+          "atlas": {
+            "x": 48,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        "49": {
+          "tile_id": 49,
+          "atlas": {
+            "x": 49,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        "50": {
+          "tile_id": 50,
+          "atlas": {
+            "x": 50,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            188,
+            187,
+            177,
+            178
+          ]
+        },
+        "51": {
+          "tile_id": 51,
+          "atlas": {
+            "x": 51,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            175,
+            176,
+            177,
+            178
+          ]
+        },
+        "52": {
+          "tile_id": 52,
+          "atlas": {
+            "x": 52,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            179,
+            180,
+            177,
+            178
+          ]
+        },
+        "53": {
+          "tile_id": 53,
+          "atlas": {
+            "x": 53,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            185,
+            176,
+            182,
+            178
+          ]
+        },
+        "54": {
+          "tile_id": 54,
+          "atlas": {
+            "x": 54,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            181,
+            180,
+            182,
+            178
+          ]
+        },
+        "55": {
+          "tile_id": 55,
+          "atlas": {
+            "x": 55,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            183,
+            184,
+            177,
+            178
+          ]
+        },
+        "56": {
+          "tile_id": 56,
+          "atlas": {
+            "x": 56,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            182,
+            178
+          ]
+        },
+        "57": {
+          "tile_id": 57,
+          "atlas": {
+            "x": 57,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            188,
+            187,
+            177,
+            178
+          ]
+        },
+        "58": {
+          "tile_id": 58,
+          "atlas": {
+            "x": 58,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            243,
+            244,
+            210,
+            211
+          ]
+        },
+        "59": {
+          "tile_id": 59,
+          "atlas": {
+            "x": 59,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            243,
+            244,
+            210,
+            211
+          ]
+        },
+        "60": {
+          "tile_id": 60,
+          "atlas": {
+            "x": 60,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "61": {
+          "tile_id": 61,
+          "atlas": {
+            "x": 61,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            209,
+            210,
+            211
+          ]
+        },
+        "62": {
+          "tile_id": 62,
+          "atlas": {
+            "x": 62,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "63": {
+          "tile_id": 63,
+          "atlas": {
+            "x": 63,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "64": {
+          "tile_id": 64,
+          "atlas": {
+            "x": 64,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            212,
+            213,
+            210,
+            211
+          ]
+        },
+        "65": {
+          "tile_id": 65,
+          "atlas": {
+            "x": 65,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            214,
+            215,
+            210,
+            211
+          ]
+        },
+        "66": {
+          "tile_id": 66,
+          "atlas": {
+            "x": 66,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            216,
+            215,
+            210,
+            211
+          ]
+        },
+        "67": {
+          "tile_id": 67,
+          "atlas": {
+            "x": 67,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            227,
+            228,
+            229,
+            230
+          ]
+        },
+        "68": {
+          "tile_id": 68,
+          "atlas": {
+            "x": 68,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            221,
+            215,
+            222,
+            211
+          ]
+        },
+        "69": {
+          "tile_id": 69,
+          "atlas": {
+            "x": 69,
+            "y": 16
+          },
+          "color_index": 13,
+          "character_indices": [
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        "70": {
+          "tile_id": 70,
+          "atlas": {
+            "x": 70,
+            "y": 16
+          },
+          "color_index": 5,
+          "character_indices": [
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        "71": {
+          "tile_id": 71,
+          "atlas": {
+            "x": 71,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            194,
+            195,
+            196,
+            197
+          ]
+        },
+        "72": {
+          "tile_id": 72,
+          "atlas": {
+            "x": 72,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        "73": {
+          "tile_id": 73,
+          "atlas": {
+            "x": 73,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            190,
+            191,
+            192,
+            193
+          ]
+        },
+        "74": {
+          "tile_id": 74,
+          "atlas": {
+            "x": 74,
+            "y": 16
+          },
+          "color_index": 15,
+          "character_indices": [
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        "75": {
+          "tile_id": 75,
+          "atlas": {
+            "x": 75,
+            "y": 16
+          },
+          "color_index": 12,
+          "character_indices": [
+            202,
+            203,
+            204,
+            205
+          ]
+        },
+        "76": {
+          "tile_id": 76,
+          "atlas": {
+            "x": 76,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            212,
+            210,
+            214
+          ]
+        },
+        "77": {
+          "tile_id": 77,
+          "atlas": {
+            "x": 77,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            213,
+            252,
+            215,
+            254
+          ]
+        },
+        "78": {
+          "tile_id": 78,
+          "atlas": {
+            "x": 78,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            253,
+            224,
+            255,
+            226
+          ]
+        },
+        "79": {
+          "tile_id": 79,
+          "atlas": {
+            "x": 79,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            225,
+            216,
+            227,
+            218
+          ]
+        },
+        "80": {
+          "tile_id": 80,
+          "atlas": {
+            "x": 80,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            217,
+            212,
+            219,
+            214
+          ]
+        },
+        "81": {
+          "tile_id": 81,
+          "atlas": {
+            "x": 81,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            213,
+            220,
+            215,
+            222
+          ]
+        },
+        "82": {
+          "tile_id": 82,
+          "atlas": {
+            "x": 82,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            221,
+            209,
+            223,
+            211
+          ]
+        },
+        "83": {
+          "tile_id": 83,
+          "atlas": {
+            "x": 83,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            208,
+            206,
+            210,
+            207
+          ]
+        },
+        "84": {
+          "tile_id": 84,
+          "atlas": {
+            "x": 84,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            206,
+            209,
+            207,
+            211
+          ]
+        },
+        "85": {
+          "tile_id": 85,
+          "atlas": {
+            "x": 85,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        "86": {
+          "tile_id": 86,
+          "atlas": {
+            "x": 86,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            249,
+            250,
+            251
+          ]
+        },
+        "87": {
+          "tile_id": 87,
+          "atlas": {
+            "x": 87,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            244,
+            245,
+            246,
+            247
+          ]
+        },
+        "88": {
+          "tile_id": 88,
+          "atlas": {
+            "x": 88,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            240,
+            241,
+            242,
+            243
+          ]
+        },
+        "89": {
+          "tile_id": 89,
+          "atlas": {
+            "x": 89,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            236,
+            237,
+            238,
+            239
+          ]
+        },
+        "90": {
+          "tile_id": 90,
+          "atlas": {
+            "x": 90,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            232,
+            233,
+            234,
+            235
+          ]
+        },
+        "91": {
+          "tile_id": 91,
+          "atlas": {
+            "x": 91,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            228,
+            229,
+            230,
+            231
+          ]
+        },
+        "92": {
+          "tile_id": 92,
+          "atlas": {
+            "x": 92,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            222,
+            223,
+            224,
+            225
+          ]
+        },
+        "93": {
+          "tile_id": 93,
+          "atlas": {
+            "x": 93,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            218,
+            219,
+            220,
+            221
+          ]
+        },
+        "94": {
+          "tile_id": 94,
+          "atlas": {
+            "x": 94,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            214,
+            215,
+            216,
+            217
+          ]
+        },
+        "95": {
+          "tile_id": 95,
+          "atlas": {
+            "x": 95,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            210,
+            211,
+            212,
+            213
+          ]
+        },
+        "96": {
+          "tile_id": 96,
+          "atlas": {
+            "x": 96,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            206,
+            207,
+            208,
+            209
+          ]
+        },
+        "97": {
+          "tile_id": 97,
+          "atlas": {
+            "x": 97,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            199,
+            200,
+            201
+          ]
+        },
+        "98": {
+          "tile_id": 98,
+          "atlas": {
+            "x": 98,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            195,
+            196,
+            197,
+            198
+          ]
+        },
+        "99": {
+          "tile_id": 99,
+          "atlas": {
+            "x": 99,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            248,
+            192,
+            193,
+            194
+          ]
+        },
+        "100": {
+          "tile_id": 100,
+          "atlas": {
+            "x": 100,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            218,
+            182,
+            220,
+            183
+          ]
+        },
+        "101": {
+          "tile_id": 101,
+          "atlas": {
+            "x": 101,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            190,
+            191,
+            238,
+            239
+          ]
+        },
+        "102": {
+          "tile_id": 102,
+          "atlas": {
+            "x": 102,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        "103": {
+          "tile_id": 103,
+          "atlas": {
+            "x": 103,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            186,
+            184,
+            188,
+            185
+          ]
+        },
+        "104": {
+          "tile_id": 104,
+          "atlas": {
+            "x": 104,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            184,
+            187,
+            185,
+            189
+          ]
+        },
+        "105": {
+          "tile_id": 105,
+          "atlas": {
+            "x": 105,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            181,
+            181,
+            32,
+            32
+          ]
+        },
+        "106": {
+          "tile_id": 106,
+          "atlas": {
+            "x": 106,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            179,
+            90,
+            180,
+            92
+          ]
+        },
+        "107": {
+          "tile_id": 107,
+          "atlas": {
+            "x": 107,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            179,
+            173,
+            180,
+            174
+          ]
+        },
+        "108": {
+          "tile_id": 108,
+          "atlas": {
+            "x": 108,
+            "y": 16
+          },
+          "color_index": 10,
+          "character_indices": [
+            90,
+            173,
+            92,
+            174
+          ]
+        },
+        "109": {
+          "tile_id": 109,
+          "atlas": {
+            "x": 109,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            122,
+            127,
+            123
+          ]
+        },
+        "110": {
+          "tile_id": 110,
+          "atlas": {
+            "x": 110,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            120,
+            127,
+            121
+          ]
+        },
+        "111": {
+          "tile_id": 111,
+          "atlas": {
+            "x": 111,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            118,
+            119,
+            127,
+            123
+          ]
+        },
+        "112": {
+          "tile_id": 112,
+          "atlas": {
+            "x": 112,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            124,
+            126,
+            42,
+            43
+          ]
+        },
+        "113": {
+          "tile_id": 113,
+          "atlas": {
+            "x": 113,
+            "y": 16
+          },
+          "color_index": 7,
+          "character_indices": [
+            111,
+            108,
+            115,
+            113
+          ]
+        },
+        "114": {
+          "tile_id": 114,
+          "atlas": {
+            "x": 114,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            116,
+            117,
+            60,
+            62
+          ]
+        },
+        "115": {
+          "tile_id": 115,
+          "atlas": {
+            "x": 115,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            252,
+            253,
+            254,
+            255
+          ]
+        },
+        "116": {
+          "tile_id": 116,
+          "atlas": {
+            "x": 116,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            244,
+            226,
+            246,
+            227
+          ]
+        },
+        "117": {
+          "tile_id": 117,
+          "atlas": {
+            "x": 117,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            242,
+            243,
+            246,
+            251
+          ]
+        },
+        "118": {
+          "tile_id": 118,
+          "atlas": {
+            "x": 118,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            242,
+            36,
+            246,
+            240
+          ]
+        },
+        "119": {
+          "tile_id": 119,
+          "atlas": {
+            "x": 119,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            145,
+            91,
+            147,
+            93
+          ]
+        },
+        "120": {
+          "tile_id": 120,
+          "atlas": {
+            "x": 120,
+            "y": 16
+          },
+          "color_index": 8,
+          "character_indices": [
+            91,
+            146,
+            92,
+            146
+          ]
+        },
+        "121": {
+          "tile_id": 121,
+          "atlas": {
+            "x": 121,
+            "y": 16
+          },
+          "color_index": 1,
+          "character_indices": [
+            42,
+            43,
+            185,
+            185
+          ]
+        },
+        "122": {
+          "tile_id": 122,
+          "atlas": {
+            "x": 122,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "123": {
+          "tile_id": 123,
+          "atlas": {
+            "x": 123,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "124": {
+          "tile_id": 124,
+          "atlas": {
+            "x": 124,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "125": {
+          "tile_id": 125,
+          "atlas": {
+            "x": 125,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "126": {
+          "tile_id": 126,
+          "atlas": {
+            "x": 126,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "127": {
+          "tile_id": 127,
+          "atlas": {
+            "x": 127,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "128": {
+          "tile_id": 128,
+          "atlas": {
+            "x": 128,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "129": {
+          "tile_id": 129,
+          "atlas": {
+            "x": 129,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "130": {
+          "tile_id": 130,
+          "atlas": {
+            "x": 130,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "131": {
+          "tile_id": 131,
+          "atlas": {
+            "x": 131,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "132": {
+          "tile_id": 132,
+          "atlas": {
+            "x": 132,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "133": {
+          "tile_id": 133,
+          "atlas": {
+            "x": 133,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "134": {
+          "tile_id": 134,
+          "atlas": {
+            "x": 134,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "135": {
+          "tile_id": 135,
+          "atlas": {
+            "x": 135,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "136": {
+          "tile_id": 136,
+          "atlas": {
+            "x": 136,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "137": {
+          "tile_id": 137,
+          "atlas": {
+            "x": 137,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "138": {
+          "tile_id": 138,
+          "atlas": {
+            "x": 138,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "139": {
+          "tile_id": 139,
+          "atlas": {
+            "x": 139,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "140": {
+          "tile_id": 140,
+          "atlas": {
+            "x": 140,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "141": {
+          "tile_id": 141,
+          "atlas": {
+            "x": 141,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "142": {
+          "tile_id": 142,
+          "atlas": {
+            "x": 142,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "143": {
+          "tile_id": 143,
+          "atlas": {
+            "x": 143,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "144": {
+          "tile_id": 144,
+          "atlas": {
+            "x": 144,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "145": {
+          "tile_id": 145,
+          "atlas": {
+            "x": 145,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "146": {
+          "tile_id": 146,
+          "atlas": {
+            "x": 146,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "147": {
+          "tile_id": 147,
+          "atlas": {
+            "x": 147,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "148": {
+          "tile_id": 148,
+          "atlas": {
+            "x": 148,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "149": {
+          "tile_id": 149,
+          "atlas": {
+            "x": 149,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "150": {
+          "tile_id": 150,
+          "atlas": {
+            "x": 150,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "151": {
+          "tile_id": 151,
+          "atlas": {
+            "x": 151,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "152": {
+          "tile_id": 152,
+          "atlas": {
+            "x": 152,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "153": {
+          "tile_id": 153,
+          "atlas": {
+            "x": 153,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "154": {
+          "tile_id": 154,
+          "atlas": {
+            "x": 154,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "155": {
+          "tile_id": 155,
+          "atlas": {
+            "x": 155,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "156": {
+          "tile_id": 156,
+          "atlas": {
+            "x": 156,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "157": {
+          "tile_id": 157,
+          "atlas": {
+            "x": 157,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "158": {
+          "tile_id": 158,
+          "atlas": {
+            "x": 158,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "159": {
+          "tile_id": 159,
+          "atlas": {
+            "x": 159,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "160": {
+          "tile_id": 160,
+          "atlas": {
+            "x": 160,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "161": {
+          "tile_id": 161,
+          "atlas": {
+            "x": 161,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "162": {
+          "tile_id": 162,
+          "atlas": {
+            "x": 162,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "163": {
+          "tile_id": 163,
+          "atlas": {
+            "x": 163,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "164": {
+          "tile_id": 164,
+          "atlas": {
+            "x": 164,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "165": {
+          "tile_id": 165,
+          "atlas": {
+            "x": 165,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "166": {
+          "tile_id": 166,
+          "atlas": {
+            "x": 166,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "167": {
+          "tile_id": 167,
+          "atlas": {
+            "x": 167,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "168": {
+          "tile_id": 168,
+          "atlas": {
+            "x": 168,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "169": {
+          "tile_id": 169,
+          "atlas": {
+            "x": 169,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "170": {
+          "tile_id": 170,
+          "atlas": {
+            "x": 170,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "171": {
+          "tile_id": 171,
+          "atlas": {
+            "x": 171,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "172": {
+          "tile_id": 172,
+          "atlas": {
+            "x": 172,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "173": {
+          "tile_id": 173,
+          "atlas": {
+            "x": 173,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "174": {
+          "tile_id": 174,
+          "atlas": {
+            "x": 174,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "175": {
+          "tile_id": 175,
+          "atlas": {
+            "x": 175,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "176": {
+          "tile_id": 176,
+          "atlas": {
+            "x": 176,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "177": {
+          "tile_id": 177,
+          "atlas": {
+            "x": 177,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "178": {
+          "tile_id": 178,
+          "atlas": {
+            "x": 178,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "179": {
+          "tile_id": 179,
+          "atlas": {
+            "x": 179,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "180": {
+          "tile_id": 180,
+          "atlas": {
+            "x": 180,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "181": {
+          "tile_id": 181,
+          "atlas": {
+            "x": 181,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "182": {
+          "tile_id": 182,
+          "atlas": {
+            "x": 182,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "183": {
+          "tile_id": 183,
+          "atlas": {
+            "x": 183,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "184": {
+          "tile_id": 184,
+          "atlas": {
+            "x": 184,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "185": {
+          "tile_id": 185,
+          "atlas": {
+            "x": 185,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "186": {
+          "tile_id": 186,
+          "atlas": {
+            "x": 186,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "187": {
+          "tile_id": 187,
+          "atlas": {
+            "x": 187,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "188": {
+          "tile_id": 188,
+          "atlas": {
+            "x": 188,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "189": {
+          "tile_id": 189,
+          "atlas": {
+            "x": 189,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "190": {
+          "tile_id": 190,
+          "atlas": {
+            "x": 190,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "191": {
+          "tile_id": 191,
+          "atlas": {
+            "x": 191,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "192": {
+          "tile_id": 192,
+          "atlas": {
+            "x": 192,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "193": {
+          "tile_id": 193,
+          "atlas": {
+            "x": 193,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "194": {
+          "tile_id": 194,
+          "atlas": {
+            "x": 194,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "195": {
+          "tile_id": 195,
+          "atlas": {
+            "x": 195,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "196": {
+          "tile_id": 196,
+          "atlas": {
+            "x": 196,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "197": {
+          "tile_id": 197,
+          "atlas": {
+            "x": 197,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "198": {
+          "tile_id": 198,
+          "atlas": {
+            "x": 198,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "199": {
+          "tile_id": 199,
+          "atlas": {
+            "x": 199,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "200": {
+          "tile_id": 200,
+          "atlas": {
+            "x": 200,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "201": {
+          "tile_id": 201,
+          "atlas": {
+            "x": 201,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "202": {
+          "tile_id": 202,
+          "atlas": {
+            "x": 202,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "203": {
+          "tile_id": 203,
+          "atlas": {
+            "x": 203,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "204": {
+          "tile_id": 204,
+          "atlas": {
+            "x": 204,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "205": {
+          "tile_id": 205,
+          "atlas": {
+            "x": 205,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "206": {
+          "tile_id": 206,
+          "atlas": {
+            "x": 206,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "207": {
+          "tile_id": 207,
+          "atlas": {
+            "x": 207,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "208": {
+          "tile_id": 208,
+          "atlas": {
+            "x": 208,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "209": {
+          "tile_id": 209,
+          "atlas": {
+            "x": 209,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "210": {
+          "tile_id": 210,
+          "atlas": {
+            "x": 210,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "211": {
+          "tile_id": 211,
+          "atlas": {
+            "x": 211,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "212": {
+          "tile_id": 212,
+          "atlas": {
+            "x": 212,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "213": {
+          "tile_id": 213,
+          "atlas": {
+            "x": 213,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "214": {
+          "tile_id": 214,
+          "atlas": {
+            "x": 214,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "215": {
+          "tile_id": 215,
+          "atlas": {
+            "x": 215,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "216": {
+          "tile_id": 216,
+          "atlas": {
+            "x": 216,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "217": {
+          "tile_id": 217,
+          "atlas": {
+            "x": 217,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "218": {
+          "tile_id": 218,
+          "atlas": {
+            "x": 218,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "219": {
+          "tile_id": 219,
+          "atlas": {
+            "x": 219,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "220": {
+          "tile_id": 220,
+          "atlas": {
+            "x": 220,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "221": {
+          "tile_id": 221,
+          "atlas": {
+            "x": 221,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "222": {
+          "tile_id": 222,
+          "atlas": {
+            "x": 222,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "223": {
+          "tile_id": 223,
+          "atlas": {
+            "x": 223,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "224": {
+          "tile_id": 224,
+          "atlas": {
+            "x": 224,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "225": {
+          "tile_id": 225,
+          "atlas": {
+            "x": 225,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "226": {
+          "tile_id": 226,
+          "atlas": {
+            "x": 226,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "227": {
+          "tile_id": 227,
+          "atlas": {
+            "x": 227,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "228": {
+          "tile_id": 228,
+          "atlas": {
+            "x": 228,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "229": {
+          "tile_id": 229,
+          "atlas": {
+            "x": 229,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "230": {
+          "tile_id": 230,
+          "atlas": {
+            "x": 230,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "231": {
+          "tile_id": 231,
+          "atlas": {
+            "x": 231,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "232": {
+          "tile_id": 232,
+          "atlas": {
+            "x": 232,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "233": {
+          "tile_id": 233,
+          "atlas": {
+            "x": 233,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "234": {
+          "tile_id": 234,
+          "atlas": {
+            "x": 234,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "235": {
+          "tile_id": 235,
+          "atlas": {
+            "x": 235,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "236": {
+          "tile_id": 236,
+          "atlas": {
+            "x": 236,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "237": {
+          "tile_id": 237,
+          "atlas": {
+            "x": 237,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "238": {
+          "tile_id": 238,
+          "atlas": {
+            "x": 238,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "239": {
+          "tile_id": 239,
+          "atlas": {
+            "x": 239,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "240": {
+          "tile_id": 240,
+          "atlas": {
+            "x": 240,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "241": {
+          "tile_id": 241,
+          "atlas": {
+            "x": 241,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "242": {
+          "tile_id": 242,
+          "atlas": {
+            "x": 242,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "243": {
+          "tile_id": 243,
+          "atlas": {
+            "x": 243,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "244": {
+          "tile_id": 244,
+          "atlas": {
+            "x": 244,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "245": {
+          "tile_id": 245,
+          "atlas": {
+            "x": 245,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "246": {
+          "tile_id": 246,
+          "atlas": {
+            "x": 246,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "247": {
+          "tile_id": 247,
+          "atlas": {
+            "x": 247,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "248": {
+          "tile_id": 248,
+          "atlas": {
+            "x": 248,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "249": {
+          "tile_id": 249,
+          "atlas": {
+            "x": 249,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "250": {
+          "tile_id": 250,
+          "atlas": {
+            "x": 250,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "251": {
+          "tile_id": 251,
+          "atlas": {
+            "x": 251,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "252": {
+          "tile_id": 252,
+          "atlas": {
+            "x": 252,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "253": {
+          "tile_id": 253,
+          "atlas": {
+            "x": 253,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "254": {
+          "tile_id": 254,
+          "atlas": {
+            "x": 254,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "255": {
+          "tile_id": 255,
+          "atlas": {
+            "x": 255,
+            "y": 16
+          },
+          "color_index": 0,
+          "character_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

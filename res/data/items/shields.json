@@ -1,0 +1,21 @@
+{
+  "shield_count": 2,
+  "shields": [
+    {
+      "index": 0,
+      "name": "KLEINER SCHILD",
+      "ownership_address": 49273,
+      "block_value": 1,
+      "source_reference": "DDD-Quellcode.bas Z. 244-245 (feste Konstanten SH=1/SH=2), DATA Z. 595 (Name)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 1,
+      "name": "GROSSER SCHILD",
+      "ownership_address": 49274,
+      "block_value": 2,
+      "source_reference": "DDD-Quellcode.bas Z. 244-245 (feste Konstanten SH=1/SH=2), DATA Z. 595 (Name)",
+      "confidence": "confirmed"
+    }
+  ]
+}

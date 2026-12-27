@@ -1,0 +1,295 @@
+{
+  "area_id": 1,
+  "width": 11,
+  "height": 11,
+  "tile_size": {
+	"width": 16,
+	"height": 16
+  },
+  "tileset_path": "res://assets/locations/druid_cottage/druid_cottage_tiles.png",
+  "tiles": [
+	[
+	  3,
+	  3,
+	  3,
+	  3,
+	  3,
+	  3,
+	  4,
+	  4,
+	  4,
+	  5,
+	  5
+	],
+	[
+	  3,
+	  9,
+	  9,
+	  9,
+	  9,
+	  9,
+	  9,
+	  9,
+	  9,
+	  9,
+	  4
+	],
+	[
+	  3,
+	  9,
+	  76,
+	  77,
+	  78,
+	  79,
+	  80,
+	  81,
+	  82,
+	  9,
+	  4
+	],
+	[
+	  3,
+	  9,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  9,
+	  4
+	],
+	[
+	  3,
+	  9,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  9,
+	  11,
+	  72,
+	  11,
+	  11,
+	  11,
+	  73,
+	  11,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  9,
+	  11,
+	  11,
+	  11,
+	  75,
+	  11,
+	  11,
+	  11,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  9,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  9,
+	  83,
+	  84,
+	  11,
+	  11,
+	  11,
+	  11,
+	  11,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  9,
+	  9,
+	  9,
+	  9,
+	  11,
+	  9,
+	  9,
+	  9,
+	  9,
+	  3
+	],
+	[
+	  3,
+	  3,
+	  4,
+	  4,
+	  3,
+	  8,
+	  3,
+	  4,
+	  4,
+	  3,
+	  3
+	]
+  ],
+  "tile_info": {
+	"3": {
+	  "atlas_index": 0,
+	  "walkable": true,
+	  "category": "exterior_border"
+	},
+	"4": {
+	  "atlas_index": 1,
+	  "walkable": true,
+	  "category": "exterior_border"
+	},
+	"5": {
+	  "atlas_index": 2,
+	  "walkable": true,
+	  "category": "exterior_border"
+	},
+	"8": {
+	  "atlas_index": 3,
+	  "walkable": true,
+	  "category": "door"
+	},
+	"9": {
+	  "atlas_index": 4,
+	  "walkable": false,
+	  "category": "wall"
+	},
+	"11": {
+	  "atlas_index": 5,
+	  "walkable": true,
+	  "category": "floor"
+	},
+	"27": {
+	  "atlas_index": 6,
+	  "walkable": false,
+	  "category": "player_start_marker"
+	},
+	"71": {
+	  "atlas_index": 7,
+	  "walkable": false,
+	  "category": "npc_cerfax"
+	},
+	"72": {
+	  "atlas_index": 8,
+	  "walkable": false,
+	  "category": "furniture_probable"
+	},
+	"73": {
+	  "atlas_index": 9,
+	  "walkable": false,
+	  "category": "furniture_probable"
+	},
+	"74": {
+	  "atlas_index": 10,
+	  "walkable": false,
+	  "category": "npc_cat"
+	},
+	"75": {
+	  "atlas_index": 11,
+	  "walkable": false,
+	  "category": "furniture_probable"
+	},
+	"76": {
+	  "atlas_index": 12,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"77": {
+	  "atlas_index": 13,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"78": {
+	  "atlas_index": 14,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"79": {
+	  "atlas_index": 15,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"80": {
+	  "atlas_index": 16,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"81": {
+	  "atlas_index": 17,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"82": {
+	  "atlas_index": 18,
+	  "walkable": false,
+	  "category": "lettering_segment"
+	},
+	"83": {
+	  "atlas_index": 19,
+	  "walkable": false,
+	  "category": "furniture_probable"
+	},
+	"84": {
+	  "atlas_index": 20,
+	  "walkable": false,
+	  "category": "furniture_probable"
+	}
+  },
+  "player_start": {
+	"x": 5,
+	"y": 9
+  },
+  "player_marker_raw_value": 27,
+  "exit": {
+	"x": 5,
+	"y": 10,
+	"leave_condition": "local_y > 9"
+  },
+  "npcs": [
+	{
+	  "name": "Cerfax",
+	  "raw_tile": 71,
+	  "x": 5,
+	  "y": 4,
+	  "movable": false
+	},
+	{
+	  "name": "Katze 1",
+	  "raw_tile": 74,
+	  "x": 2,
+	  "y": 7,
+	  "movable": true
+	},
+	{
+	  "name": "Katze 2",
+	  "raw_tile": 74,
+	  "x": 7,
+	  "y": 8,
+	  "movable": true
+	}
+  ]
+}

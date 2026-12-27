@@ -1,0 +1,11 @@
+{
+  "converter": "extract_skull_keep_map.py",
+  "converter_version": "1.0.0",
+  "atlas": "assets/generated/skull_keep/skull_keep_tiles.png",
+  "palette": "dschwen",
+  "tile_count": 256,
+  "source_hashes": {
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.chrq.prg": "7d8db2af0aee4106b0cb966026455568a842315ac0ebf05571233cd2283fe087"
+  }
+}

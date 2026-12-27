@@ -1,0 +1,113 @@
+{
+  "source": "ddd.twnb.prg Zeilen 400-534 und 620-628 (detokenisiert 2026-08-06), live gegen VICE-Bildschirmspeicher geprueft -- siehe docs/druid_cottage_dialogue_analysis.md",
+  "format_note": "Alle Texte stehen als Original-PRINT-Zeilen (max. 16 Zeichen, Trennstriche wie im Original). Jede aeussere Liste in *_pages ist eine Seite: zwischen zwei Seiten wartet das Original per GOSUB960 auf einen Tastendruck. Das Zeichen \" ist das Original-Anfuehrungszeichen (dort PETSCII '%', Zeichensatzindex 37 -- bildgleich mit Index 34).",
+  "greeting_lines": ["DU SPRICHST DEN", "DRUIDEN AN."],
+  "default_echo": " ",
+  "default_pages": [["DAMIT KANN", "ICH DIR NICHT", "WEITERHELFEN.\""]],
+  "quick_answer_keyword": "NAME",
+  "quick_answer_chance": 0.5,
+  "insult_echo": " ",
+  "insult_pages": [["DU BIST EIN", "ALTES FERKEL!\""]],
+  "insult_keywords": ["FICK", "PISS", "ARSC", "PORN"],
+  "insult_suffix_match": "OTZ",
+  "no_answer_message": "KEINE ANTWORT!",
+  "abort_chance": 0.05,
+  "abort_echo": " ",
+  "magic_receptivity": {
+	"per_level": 25,
+	"offset": 26,
+	"pages": [["OH, ICH SEHE,", "DU BIST JEZT AUF", "STUFE {level}. DARUM", "ERHÖHE ICH NUN", "DEINE EMPFÄNG-", "LICHKEIT FÜR", "MAGIE.\""]]
+  },
+  "cat": {
+	"greeting_lines": ["DU SPRICHST", "EINE KATZE AN."],
+	"speaker_header": "DIE KATZE SAGT:",
+	"sounds": ["MIAU", "MAUNZ", "FAUCH", "SCHNURR"]
+  },
+  "topics": {
+	"NAME": {
+	  "echo": "?",
+	  "pages": [["ICH BIN", "CERFAX.\""]]
+	},
+	"BERU": {
+	  "echo": "F?",
+	  "pages": [["ICH BIN EIN", "DRUIDE.\""]]
+	},
+	"DRUI": {
+	  "echo": "DE",
+	  "pages": [
+		["WIR DRUIDEN", "SIND WEISE ALTE", "MAGIER, ABER", "MEHR NATURVER-", "BUNDEN ALS DIE", "ZAUBERER."],
+		["WIR SEHEN, WIR", "HEILEN UND", "WIR HELFEN."]
+	  ]
+	},
+	"HILF": {
+	  "echo": "E",
+	  "pages": [["FRAGE, WAS DU", "WISSEN WILLST.", "ICH WEISS SEHR", "VIEL.\""]]
+	},
+	"HELF": {
+	  "echo": "EN",
+	  "pages": [["FRAGE, WAS DU", "WISSEN WILLST.", "ICH WEISS SEHR", "VIEL.\""]]
+	},
+	"SEHE": {
+	  "echo": "N",
+	  "pages": [["ICH SEHE WIE", "DAS BÖSE UNSERE", "WELT EROBERT.\""]]
+	},
+	"WIED": {
+	  "echo": "ERSEHEN.",
+	  "pages": [["MEINE GEBETE", "BEGLEITEN DICH.\""]],
+	  "ends_conversation": true
+	},
+	"GESU": {
+	  "echo": "NDHEIT?",
+	  "pages": [["ICH BIN ER-", "SCHÖPFT. GEHT ES", "DIR DENN GUT?"]],
+	  "yes_no": true,
+	  "yes_pages": [["DAS FREUT MICH", "FÜR DICH.\""]],
+	  "no_pages": [["LASS MICH DICH", "HEILEN...\""]],
+	  "no_triggers_heal": true
+	},
+	"HEIL": {
+	  "echo": "EN",
+	  "pages": [["LASS MICH DICH", "HEILEN...\""]],
+	  "triggers_heal": true
+	},
+	"BOES": {
+	  "echo": "E",
+	  "pages": [["DEN NAMEN DES", "BÖSEN AUSZU-", "SPRECHEN BEDEU-", "TET UNHEIL.\""]]
+	},
+	"WELT": {
+	  "echo": " ",
+	  "pages": [["DAS BÖSE HAT", "DAS GLEICHGE-", "WICHT UNSERER", "WELT ZERSTÖRT.\""]]
+	},
+	"GLEI": {
+	  "echo": "CHGEWICHT",
+	  "pages": [["KOMMST DU VON", "EINER ANDEREN", "WELT?"]],
+	  "yes_no": true,
+	  "yes_pages": [
+		["EINST WAR UNSERE", "WELT SCHÖN UND", "HELL. DIE MEN-", "SCHEN LEBTEN IN", "FRIEDEN UND", "WAREN GLÜCKLICH."],
+		["DOCH DAS BÖSE", "BRACHTE DIE", "EWIGE DUNKELHEIT", "ÜBER UNS, UND", "DIE KREATUREN", "DER FINSTERNIS", "KRIECHEN AUS IH-", "REN LÖCHERN UND", "ÜBERFLUTEN DAS", "LAND."],
+		["DIE SONNE WIRD", "NIE WIEDER AUF-", "GEHEN, DENN DER", "KRISTALL IST", "ZERBROCHEN.\""]
+	  ],
+	  "no_pages": [["DANN MÜSSTEST DU", "DIES WISSEN!\""]]
+	},
+	"KRIS": {
+	  "echo": "TALL",
+	  "pages": [
+		["DER KRISTALL", "DES LICHTS, DER", "DAS GLEICHGE-", "WICHT UNSERER", "WELT BEWAHRTE.", "GETRAGEN VON", "FEUER UND LUFT", "SCHWEBT ER ÜBER", "DER LAVA DES", "GROSSEN VULKANS."],
+		["DOCH DAS BÖSE", "SCHLUG MIT ALL", "SEINER GRAUSAMEN", "MACHT ZU, UND", "DER KRISTALL", "ZERBARST. EIN", "SPLITTER BRACH", "AB. DER KRISTALL", "WURDE SCHWARZ.", "MIT IHM ERLOSCH", "AUCH DIE SONNE."],
+		["DER SPLIITER", "BRACH AUS", "DER RECHTEN", "OBEREN ECKE DES", "KRISTALLS.", "MERKE DIR DIESE", "STELLE!"],
+		["DAS BÖSE", "ERRICHTETE EINE", "UNEINNEHMBARE", "FESTUNG IN FORM", "EINES RIESIGEN", "SCHÄDELS UM DEN", "KRISTALL. DORT", "LAUERT ES UND", "SENDET DAS", "VERDERBEN AUS."],
+		["DER SPLITTER", "ABER WURDE IN", "EINE ANDERE", "DIMENSION GE-", "SCHLEUDERT. ALS", "DU IHN BERÜHR-", "TEST, BRACH EIN", "BANN, UND DER", "SPLITTER UND DU", "WURDET HIERHER", "TELEPORTIERT."],
+		["HAST DU DEN", "SPLITTER?"]
+	  ],
+	  "yes_no": true,
+	  "yes_pages": [["HEILE DEN ", "SCHWARZEN", "KRISTALL!\""]],
+	  "no_pages": [
+		["GEH UND FINDE", "IHN, SONST IST", "UNSERE WELT FÜR", "IMMER VERLOREN."],
+		["DU GEHST AM", "BESTEN NACH", "NORDOSTEN. DANN", "KOMMST DU ZUM", "SCHLOSS DES", "KÖNIGS. DORT", "HILFT MAN DIR.\""]
+	  ]
+	},
+	"SPLI": {
+	  "echo": "TTER",
+	  "pages": [["DER KRISTALL", "UND DER SPLITTER", "MÜSSEN WIEDER", "VEREINT WERDEN!\""]]
+	}
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "converter": "extract_city_maps.py",
+  "converter_version": "1.3.0",
+  "source_paths": [
+    "source/full/ddd.map[d-j].prg",
+    "source/full/ddd.chr[d-j].prg",
+    "source/full/ddd.mapc.prg",
+    "source/full/ddd.chrc.prg",
+    "source/full/ddd.twnc.prg",
+    "source/full/ddd.code.prg"
+  ],
+  "load_addresses": {
+    "maps": "0x1800",
+    "charsets": "0x0800",
+    "code": "0xc540"
+  },
+  "map_dimensions": {
+    "width": 35,
+    "height": 43
+  },
+  "city_count": 8,
+  "cities": [
+    {
+      "city_id": "trisdic",
+      "area_id": 3,
+      "display_name": "Trisdic",
+      "world_position": {
+        "x": 79,
+        "y": 49
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 18,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapd.prg": "f4bd187ad6956cce09428089694827f984f9e0e4afcc91fbd96cf4d956f66414",
+        "source/full/ddd.chrd.prg": "7517a588b8b291d657c96f1511063ab1dd21d644fa32e14e21a93e18389d70bd",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/trisdic.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "worthal",
+      "area_id": 4,
+      "display_name": "Worthal",
+      "world_position": {
+        "x": 45,
+        "y": 36
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 23,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mape.prg": "49520096a9d2013d0894de643bbafe9113c133a6c58b6c0446556495d7dbf9aa",
+        "source/full/ddd.chre.prg": "a8bbd7ab69314a7128dfebcb03f25f102d2795c22082631922d591f3f6ff1278",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/worthal.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "gaht",
+      "area_id": 5,
+      "display_name": "Gaht",
+      "world_position": {
+        "x": 22,
+        "y": 46
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 23,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapf.prg": "ec3a7d6a54d31147b463804deee98063a9f616ee70e3ab85382e2980021f0a30",
+        "source/full/ddd.chrf.prg": "52af23d9b423f8383302c640fa9d1bbcf9ff6688922c7114c27cab7a3bd757ec",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/gaht.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "ackbah",
+      "area_id": 6,
+      "display_name": "Ackbah",
+      "world_position": {
+        "x": 28,
+        "y": 113
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 23,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapg.prg": "1ec99eb633fc65684caaf219f9eeed93391aefbfcecce2cefbeaa49353d011f2",
+        "source/full/ddd.chrg.prg": "13508a2e2c9d05ddfab5dc4a2cf830309d22dd6ce903a6057a86cea77440d7af",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/ackbah.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "damraskan",
+      "area_id": 7,
+      "display_name": "Damraskan",
+      "world_position": {
+        "x": 101,
+        "y": 58
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 24,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.maph.prg": "d38e07e939ab1a9e240f0305e43a417461cc1e5191ebd08ad82145a7bdbf3ae4",
+        "source/full/ddd.chrh.prg": "a95d6517bab76ab26cc86249a00f88f39a270e34ffeb3f3702d8a31cdf6178e7",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/damraskan.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "muspel",
+      "area_id": 8,
+      "display_name": "Muspel",
+      "world_position": {
+        "x": 105,
+        "y": 25
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 33,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapi.prg": "a9671bc31e4dccb50da43591ecc6861fe1d0a98e934100a56d730d53af4ef9aa",
+        "source/full/ddd.chri.prg": "23bb98ddff8069bbfac1b99c38f818c261f9f57e5c04feae7c8a7264adc0ee0c",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/muspel.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "mubrak",
+      "area_id": 9,
+      "display_name": "Mubrak",
+      "world_position": {
+        "x": 9,
+        "y": 61
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800"
+      },
+      "tile_count": 1505,
+      "npc_count": 40,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapj.prg": "142c3c1829d9d5fe4ccb40d16dae374aae5a7be94c48b0659856ce2a050f3fd0",
+        "source/full/ddd.chrj.prg": "0740242d6ce6aa8cb8afb452f9c6c5a0a88b21dd68b3828b8a671194468d53b8",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874"
+      },
+      "generated_files": [
+        "data/cities/mubrak.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "medium",
+        "npc_functions": "partial"
+      }
+    },
+    {
+      "city_id": "castle",
+      "area_id": 2,
+      "display_name": "Schloss",
+      "world_position": {
+        "x": 0,
+        "y": 0
+      },
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800",
+        "map_load_address": "0x1800",
+        "town_prg_header": 2,
+        "town_payload_start": 2,
+        "town_payload_length": 19849,
+        "town_load_address": "0x1e01",
+        "tile_format": "one unsigned byte per map cell, row-major",
+        "map_offset_formula": "2 + y * 35 + x"
+      },
+      "tile_count": 1505,
+      "npc_count": 28,
+      "exit_count": 1,
+      "data_length": 1505,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapc.prg": "402163e01bf6a0ec1f1eebc92005ffdf831b638a35e5fbe9c1e6382ccda8b66f",
+        "source/full/ddd.chrc.prg": "6c1ec400ee8aadaa816601bee512e1fb292f5d7a8bc7840bc0d3c1af9089f242",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+        "source/full/ddd.twnc.prg": "9d4b7872f2609559c72075bf0514abd9f2a6ec17e3ef99f81f6ea9d2b8dd1e8b"
+      },
+      "generated_files": [
+        "data/cities/castle.json",
+        "assets/generated/cities/city_tiles.png",
+        "data/cities/city_tiles.json",
+        "data/cities/city_tiles_manifest.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "high",
+        "npc_positions": "high",
+        "npc_functions": "partial",
+        "npc_movement": "high"
+      }
+    }
+  ],
+  "uncertainties": [
+    "Nicht-Haendlerdienste werden nur als Rollen markiert.",
+    "Die vier DATA-50100-Bewegungsakteure haben keine belegten Dialogfunktionen.",
+    "Schloss-NPCs werden aus ddd.twnc.prg-Rollen und ddd.mapc.prg-Tiles abgeleitet; weitere Schlossdienste bleiben unimplementiert."
+  ]
+}

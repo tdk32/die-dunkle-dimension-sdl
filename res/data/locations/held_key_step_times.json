@@ -1,0 +1,21 @@
+{
+  "source": "Gemessen 2026-12-26 mit tools/original_core/lauftempo.py im laufenden Treiber: Zeit von der gelesenen Richtungstaste bis zur naechsten Tastenabfrage. POKE650,255 laesst alle Tasten wiederholen (Nr. 536).",
+  "places": {
+    "world": {"step_seconds": 0.37, "driver": "twna"},
+    "druid_cottage": {"step_seconds": 0.43, "driver": "twnb"},
+    "castle": {"step_seconds": 0.40, "driver": "twnc"},
+    "trisdic": {"step_seconds": 0.58, "driver": "twnd"},
+    "worthal": {"step_seconds": 0.57, "driver": "twne"},
+    "gaht": {"step_seconds": 0.56, "driver": "twnf"},
+    "ackbah": {"step_seconds": 0.61, "driver": "twng"},
+    "damraskan": {"step_seconds": 0.48, "driver": "twnh"},
+    "muspel": {"step_seconds": 0.52, "driver": "twni"},
+    "mubrak": {"step_seconds": 0.57, "driver": "twnj"},
+    "white_circle": {"step_seconds": 0.24, "driver": "twnk"},
+    "black_tower": {"step_seconds": 0.24, "driver": "twnl"},
+    "schatzhoehle": {"step_seconds": 0.41, "turn_seconds": 0.30, "driver": "twnm"},
+    "fire_castle": {"step_seconds": 0.52, "driver": "twno"},
+    "kroloc_castle": {"step_seconds": 0.39, "turn_seconds": 0.29, "driver": "twnp"},
+    "skull_keep": {"step_seconds": 0.27, "driver": "twnq"}
+  }
+}

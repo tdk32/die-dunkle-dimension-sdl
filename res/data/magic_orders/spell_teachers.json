@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "teacher_count": 17,
+  "teachers": [
+    {
+      "id": "white_circle_garthim",
+      "display_name": "Garthim",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_garthim",
+      "spell_offer_ids": [],
+      "keyword": "",
+      "dialogue_keys": [
+        "magic_master_intro",
+        "magic_master_no_spell"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 260 (H=1 bei Tile 21), Z. 1010-1011 (lehrt selbst keinen Zauber)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_chrolon",
+      "display_name": "Chrolon",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_chrolon",
+      "spell_offer_ids": [
+        "white_circle_chrolon_offer"
+      ],
+      "keyword": "LICH",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 267 (H=7, Keyword identisch zu Ralph, disambiguiert ueber Position), DATA 50000 (Zauber F)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_disdychus",
+      "display_name": "Disdychus",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_disdychus",
+      "spell_offer_ids": [
+        "white_circle_disdychus_offer"
+      ],
+      "keyword": "BANN",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 265, DATA 50000 (Zauber E)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_aspensor",
+      "display_name": "Aspensor",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_aspensor",
+      "spell_offer_ids": [
+        "white_circle_aspensor_offer"
+      ],
+      "keyword": "TOTE",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 269, DATA 50001 (Zauber H)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_vulpa",
+      "display_name": "Vulpa",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_vulpa",
+      "spell_offer_ids": [
+        "white_circle_vulpa_offer"
+      ],
+      "keyword": "GEWA",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 268, DATA 50001 (Zauber G)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_schmendrik",
+      "display_name": "Schmendrik",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_schmendrik",
+      "spell_offer_ids": [
+        "white_circle_schmendrik_offer"
+      ],
+      "keyword": "SCHU",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 263, DATA 50000 (Zauber C)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_harcon",
+      "display_name": "Harcon",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_harcon",
+      "spell_offer_ids": [
+        "white_circle_harcon_offer"
+      ],
+      "keyword": "WUND",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 264, DATA 50000 (Zauber D)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_jaanth",
+      "display_name": "Jaanth",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_jaanth",
+      "spell_offer_ids": [
+        "white_circle_jaanth_offer"
+      ],
+      "keyword": "ENTG",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 262, DATA 50000 (Zauber B)",
+      "confidence": "high"
+    },
+    {
+      "id": "white_circle_ralph",
+      "display_name": "Ralph",
+      "magic_order_id": "white_circle",
+      "npc_id": "white_circle_ralph",
+      "spell_offer_ids": [
+        "white_circle_ralph_offer"
+      ],
+      "keyword": "LICH",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnk.prg Z. 261, DATA 50000 (Zauber A)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_fuchar",
+      "display_name": "Fuchar",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_fuchar",
+      "spell_offer_ids": [
+        "black_tower_fuchar_offer"
+      ],
+      "keyword": "FEUE",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 263 (solution.md Schreibweise 'Furchar' weicht ab, PRG-Quelle 'Fuchar' gewinnt), DATA 50000 (Zauber K)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_archaror",
+      "display_name": "Archaror",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_archaror",
+      "spell_offer_ids": [
+        "black_tower_archaror_offer"
+      ],
+      "keyword": "BOMB",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 268 (Original-Literal x=23, Spielerposition; kartenverifiziert x=24), DATA 50001 (Zauber P)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_diabolus",
+      "display_name": "Diabolus",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_diabolus",
+      "spell_offer_ids": [
+        "black_tower_diabolus_offer"
+      ],
+      "keyword": "GIFT",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 262 (nur falls H noch 0, d.h. Z. 261 nicht bereits griff), DATA 50000 (Zauber J)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_horax",
+      "display_name": "Horax",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_horax",
+      "spell_offer_ids": [
+        "black_tower_horax_offer"
+      ],
+      "keyword": "ZEIT",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 266 (Original-Literal x=21, Spielerposition; kartenverifiziert x=22), DATA 50001 (Zauber N)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_ortwin",
+      "display_name": "Ortwin",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_ortwin",
+      "spell_offer_ids": [
+        "black_tower_ortwin_offer"
+      ],
+      "keyword": "DONN",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 261, DATA 50000 (Zauber I)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_necronomos",
+      "display_name": "Necronomos",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_necronomos",
+      "spell_offer_ids": [
+        "black_tower_necronomos_offer"
+      ],
+      "keyword": "TODE",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 267 (Original-Literal y=22, Spielerposition; kartenverifiziert y=23), DATA 50001 (Zauber O)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_fulminictus",
+      "display_name": "Fulminictus",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_fulminictus",
+      "spell_offer_ids": [
+        "black_tower_fulminictus_offer"
+      ],
+      "keyword": "FLAM",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "ddd.twnl.prg Z. 264, DATA 50001 (Zauber L)",
+      "confidence": "high"
+    },
+    {
+      "id": "black_tower_borallus",
+      "display_name": "Borallus",
+      "magic_order_id": "black_tower",
+      "npc_id": "black_tower_borallus",
+      "spell_offer_ids": [
+        "black_tower_borallus_offer"
+      ],
+      "keyword": "FURC",
+      "dialogue_keys": [
+        "spell_teacher_intro",
+        "spell_teacher_learn_prompt",
+        "spell_teacher_intelligence_denied",
+        "spell_teacher_price_prompt",
+        "spell_teacher_gold_denied",
+        "spell_teacher_success"
+      ],
+      "source_reference": "G64/ddd.twnl.prg Z. 265, DATA 50001 (Zauber M): FURCHTFLUCH,7,15,200 -- Referenzauflage: FURCHTFLUCH,11,15,250. Es gilt die G64 (Abweichung Nr. 173.4, nachgezogen in Nr. 177).",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "innkeepers": [
+    {
+      "id": "castle_corollus",
+      "display_name": "Corollus",
+      "title": "Koch",
+      "city_id": "castle",
+      "npc_id": "castle_cook_01",
+      "innkeeper_rule_ids": [
+        "food_castle_corollus"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnc.prg Z. 263 (J=111 -> H=5), Z. 284/805 (KOCH), Z. 824 (Name Corollus), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "trisdic_quorus",
+      "display_name": "Quorus",
+      "title": "Wirt",
+      "city_id": "trisdic",
+      "npc_id": "trisdic_cook_01",
+      "innkeeper_rule_ids": [
+        "food_trisdic_quorus"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnd.prg Z. 263 (J=111 -> H=5), Z. 284 (GASTWIRT)/Z. 805 (WIRT), Z. 824 (Name Quorus), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "worthal_kulinarus",
+      "display_name": "Kulinarus",
+      "title": "Koch",
+      "city_id": "worthal",
+      "npc_id": "worthal_cook_01",
+      "innkeeper_rule_ids": [
+        "food_worthal_kulinarus"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twne.prg Z. 263 (J=111 -> H=5), Z. 284/805 (KOCH), Z. 824 (Name Kulinarus), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "worthal_dolph",
+      "display_name": "Dolph",
+      "title": "Gastwirt",
+      "city_id": "worthal",
+      "npc_id": "worthal_innkeeper_01",
+      "innkeeper_rule_ids": [
+        "dialog_only_worthal_dolph"
+      ],
+      "keyword": "WIRT",
+      "dialogue_keys": [
+        "WIRT",
+        "BERU"
+      ],
+      "source_reference": "ddd.twne.prg Z. 266 (J=16 und Y=16/17 -> H=7), Z. 286/807 (GASTWIRT), Z. 826 (Name Dolph), Z. 412 und Z. 1140-1142 (WIRT-Dialog ohne Zustandsaenderung). Eigene Rolle neben dem Koch Kulinarus (H=5), nicht derselbe NPC.",
+      "confidence": "high"
+    },
+    {
+      "id": "gaht_elrond",
+      "display_name": "Elrond",
+      "title": "Wirt",
+      "city_id": "gaht",
+      "npc_id": "gaht_innkeeper_01",
+      "innkeeper_rule_ids": [
+        "food_gaht_elrond"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnf.prg Z. 263 (J=111 -> H=5), Z. 284 (GASTWIRT)/Z. 805 (WIRT), Z. 824 (Name Elrond), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "ackbah_ali",
+      "display_name": "Ali",
+      "title": "Wirt",
+      "city_id": "ackbah",
+      "npc_id": "ackbah_innkeeper_01",
+      "innkeeper_rule_ids": [
+        "food_ackbah_ali"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twng.prg Z. 263 (J=111 -> H=5), Z. 284 (GASTWIRT)/Z. 805 (WIRT), Z. 824 (Name Ali), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "damraskan_talenc",
+      "display_name": "Talenc",
+      "title": "Koch",
+      "city_id": "damraskan",
+      "npc_id": "damraskan_cook_01",
+      "innkeeper_rule_ids": [
+        "food_damraskan_talenc"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnh.prg Z. 263 (J=111 -> H=5), Z. 284/805 (KOCH), Z. 824 (Name Talenc), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "damraskan_selver",
+      "display_name": "Selver",
+      "title": "Wirt",
+      "city_id": "damraskan",
+      "npc_id": "damraskan_innkeeper_01",
+      "innkeeper_rule_ids": [
+        "dialog_only_damraskan_selver"
+      ],
+      "keyword": "WIRT",
+      "dialogue_keys": [
+        "WIRT",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnh.prg Z. 265 (J=16 und 17<Y<21 -> H=7), Z. 286 (GASTWIRT)/Z. 807 (WIRT), Z. 826 (Name Selver), Z. 422 und Z. 1200-1210 (WIRT-Dialog ohne Zustandsaenderung). Eigene Rolle neben dem Koch Talenc (H=5), nicht derselbe NPC.",
+      "confidence": "high"
+    },
+    {
+      "id": "muspel_osmond",
+      "display_name": "Osmond",
+      "title": "Koch",
+      "city_id": "muspel",
+      "npc_id": "muspel_cook_01",
+      "innkeeper_rule_ids": [
+        "food_muspel_osmond"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twni.prg Z. 263 (J=111 -> H=5), Z. 284/805 (KOCH), Z. 824 (Name Osmond), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    },
+    {
+      "id": "mubrak_raskell",
+      "display_name": "Raskell",
+      "title": "Koch",
+      "city_id": "mubrak",
+      "npc_id": "mubrak_cook_01",
+      "innkeeper_rule_ids": [
+        "food_mubrak_raskell"
+      ],
+      "keyword": "ESSE",
+      "dialogue_keys": [
+        "ESSE",
+        "BERU"
+      ],
+      "source_reference": "ddd.twnj.prg Z. 263 (J=111 -> H=5), Z. 284/805 (KOCH), Z. 824 (Name Raskell), Z. 1040-1045 (ESSE)",
+      "confidence": "high"
+    }
+  ]
+}

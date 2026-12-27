@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_by": "tools/extract_gambling_cards.py",
+  "source_reference": "source/full/ddd.twnj.prg lines 5000-5090 (Zeichencodes und Farben); Glyphen aus source/full/ddd.chrj.prg",
+  "source_hash": "0740242d6ce6aa8cb8afb452f9c6c5a0a88b21dd68b3828b8a671194468d53b8",
+  "glyph_size": 8,
+  "card_columns": 5,
+  "card_rows": 6,
+  "min_card_value": 1,
+  "max_card_value": 7,
+  "parts": {
+    "frame": {
+      "texture_path": "res://assets/cities/gambling/card_frame.png",
+      "color_index": 15,
+      "cell_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "source_reference": "ddd.twnj.prg lines 5000, 5010, 5020"
+    },
+    "back_fill": {
+      "texture_path": "res://assets/cities/gambling/card_back_fill.png",
+      "color_index": 14,
+      "cell_offset": {
+        "x": 1,
+        "y": 1
+      },
+      "source_reference": "ddd.twnj.prg line 5010"
+    },
+    "digits": {
+      "texture_path": "res://assets/cities/gambling/card_digits.png",
+      "color_index": 1,
+      "cell_offsets": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 4
+        }
+      ],
+      "row_height": 8,
+      "source_reference": "ddd.twnj.prg lines 5040, 5050"
+    },
+    "pip": {
+      "texture_path": "res://assets/cities/gambling/card_pip.png",
+      "cell_offset": {
+        "x": 1,
+        "y": 2
+      },
+      "color_indices": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        13,
+        14
+      ],
+      "color_petscii": [
+        159,
+        156,
+        30,
+        158,
+        129,
+        150,
+        153,
+        154
+      ],
+      "source_reference": "ddd.twnj.prg lines 5040 (Farbwahl), 5050 (Zeichen)"
+    },
+    "joins": {
+      "texture_path": "res://assets/cities/gambling/card_joins.png",
+      "color_index": 15,
+      "cell_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 5
+        }
+      ],
+      "row_height": 8,
+      "source_reference": "ddd.twnj.prg lines 5000, 5010 (IFKTHEN)"
+    }
+  },
+  "notes": "Weisse Masken, keine eingefaerbten Bilder -- die Farbe setzt die Darstellungsschicht ueber C64Palette. Die Rueckseite ist Rahmen + back_fill (Z. 5000-5020), die Vorderseite Rahmen + zwei Ziffernzeilen + pip (Z. 5040/5050); back_fill wird dabei vollstaendig ueberschrieben."
+}

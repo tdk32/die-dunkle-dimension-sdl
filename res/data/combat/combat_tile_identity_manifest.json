@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "captured": "2026-08-04",
+  "source_doc": "docs/combat_tile_identity_analysis.md",
+  "note": "Konsolidierte, live-verifizierte Bedeutung der Werte im 121-Byte-Kampf-Tile-Puffer ($0340/832, siehe docs/combat_screen_analysis.md Abschnitt 3). Jeder Eintrag ist in docs/combat_tile_identity_analysis.md mit mindestens einer unabhaengigen Quelle (Quellcode-Tabelle und/oder Live-VICE-Beobachtung) belegt -- keine Vermutungen ohne Beleg.",
+  "player": {
+    "tile_id": 27,
+    "hex": "$1B",
+    "confidence": "confirmed",
+    "source": "DDD-Quellcode.bas Z. 69 (POKEP,27)",
+    "note": "Immer Tile 27 im Kampf, unabhaengig vom Transportmodus (Feuerechse/zu Fuss live gegengeprueft)."
+  },
+  "attack_marker": {
+    "tile_id": 21,
+    "hex": "$15",
+    "confidence": "confirmed",
+    "source": "DDD-Quellcode.bas Z. 169/178-182 (Z=21, Angriffs-/Projektil-Marker)",
+    "note": "Bewegt sich schrittweise vom Gegner zum Spieler (POKEH,Z:SYS4361 pro Feld). Ueberschreibt am Zielfeld temporaer das dort befindliche Tile (Spieler-Tile 27 eingeschlossen) -- KEINE eigene Spielerdarstellung, siehe docs/combat_tile_identity_analysis.md Abschnitt 4.4. Farbe 7 (gelb) normalerweise, 13 (hellgruen) fuer Gegnerkategorien Z2=1/9.",
+    "variant_tiles": [
+      {"tile_id": 22, "hex": "$16", "color_default": 14, "note": "alternativer Marker fuer andere Gegnerkategorien (Z.170)"},
+      {"tile_id": 24, "hex": "$18", "note": "Marker-Variante Z.174 (Gegnerkategorie Z2=10), KEIN Beleg fuer eigene Farbe. WICHTIG: identischer numerischer Tile-Wert wie der unten gelistete Dekorationswert 24 -- kein Widerspruch, sondern zwei unterschiedliche Verwendungszwecke DESSELBEN Zeichensatz-Tiles (statische Terrain-Deko beim Kartenaufbau vs. dynamischer Kampfmarker fuer eine bestimmte Gegnerkategorie), je nach Kontext von unterschiedlichem Code gesetzt."},
+      {"tile_id": 25, "hex": "$19", "note": "Marker-Variante Z.175 (Gegnerkategorie Z2=11), KEIN Beleg fuer eigene Farbe. Gleiche Doppelverwendung wie Tile 24, siehe dortige Anmerkung."}
+    ]
+  },
+  "hit_marker": {
+    "tile_id": 23,
+    "hex": "$17",
+    "confidence": "confirmed",
+    "source": "DDD-Quellcode.bas Z. 133 (Spieler->Gegner) und Z. 187 (Gegner->Spieler), identischer Mechanismus fuer beide Richtungen",
+    "color_forced": 10,
+    "color_name": "hellrot",
+    "note": "POKE51223,10 (= $C800+23) ueberschreibt die Farbtabelle dynamisch. Live bestaetigt (Screen-RAM UND Color-RAM) in combat_hit_marker_tile23."
+  },
+  "enemy_tile_formula": {
+    "formula": "tile_id = M(I) + 32",
+    "confidence": "confirmed",
+    "source": "docs/combat_screen_analysis.md Abschnitt 8.2/9",
+    "confirmed_examples": [
+      {"m_index": 13, "tile_id": 45, "hex": "$2D", "name": "SANDVIPER", "frame": "combat_sandviper_ranged_state"},
+      {"m_index": 34, "tile_id": 66, "hex": "$42", "name": "RAEUBER", "frame": "combat_raeuber_melee_state"},
+      {"m_index": 26, "tile_id": 58, "hex": "$3A", "name": "WALDSCHRAT", "frame": "combat_waldschrat_forest_encounter", "encounter_type": "terrain_special"},
+      {"m_index": 28, "tile_id": 60, "hex": "$3C", "name": "MOORLEICHE", "frame": "combat_moorleiche_goblin_swamp", "encounter_type": "terrain_special"},
+      {"m_index": 28, "tile_id": 60, "hex": "$3C", "name": "ZOMBIE", "frame": "combat_zombie_hills", "encounter_type": "regular", "note": "identisches Tile wie MOORLEICHE -- Original hat keine eigene Moorleiche-Grafik, verwendet die ZOMBIE-Grafik"},
+      {"m_index": 19, "tile_id": 51, "hex": "$33", "name": "GOBLIN", "frame": "combat_moorleiche_goblin_swamp", "note": "loest die urspruenglich in den Vorsitzungen offene $33-Frage"},
+      {"m_index": 22, "tile_id": 54, "hex": "$36", "name": "BRUECKENTROLL", "frame": "combat_bridge_trolls", "encounter_type": "terrain_special", "note": "trat zweifach gleichzeitig im selben Kampf auf"},
+      {"m_index": 1, "tile_id": 33, "hex": "$21", "name": "WASSERMANN", "frame": "combat_wassermann_water_terrain"}
+    ]
+  },
+  "decoration_tiles": {
+    "confidence": "confirmed",
+    "note": "Wiederkehrende, ortsfeste Werte ohne Bezug zu Spieler-/Gegneraktionen -- reine Terrain-Dekoration (Buesche/Objekte), kein Akteur.",
+    "tile_ids": [4, 24, 25, 70]
+  },
+  "terrain_background_tiles": {
+    "confidence": "confirmed",
+    "source": "identisch zu WorldTileTypes.Id (0-19), siehe docs/combat_screen_analysis.md Abschnitt 5",
+    "confirmed_examples": [
+      {"tile_id": 3, "name": "TERRAIN_GRASSLAND", "frame": "combat_sandviper_ranged_state"},
+      {"tile_id": 7, "name": "TERRAIN_DESERT", "frame": "combat_goblin_desert"},
+      {"tile_id": 1, "name": "TERRAIN_WATER_SHALLOW", "frame": "combat_wassermann_water_terrain"},
+      {"tile_id": 2, "name": "TERRAIN_WATER_SHOAL", "frame": "combat_bridge_trolls"},
+      {"tile_id": 11, "name": "TERRAIN_BRIDGE", "frame": "combat_bridge_trolls"}
+    ]
+  },
+  "known_open_questions": [
+    "Exakte Zeichensatz-Bitmap-Differenz zwischen Tile 27 (Spieler) und Tile 21 (Angriffs-Marker an der Spielerposition) nicht pixelweise verglichen.",
+    "Farbe von Tile 24/25 (weitere Angriffs-Marker-Varianten) nicht belegt (kein expliziter POKE in DDD-Quellcode.bas Z.174/175 gefunden)."
+  ]
+}

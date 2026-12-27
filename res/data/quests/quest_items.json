@@ -1,0 +1,65 @@
+{
+  "quest_items": [
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Kristallsplitter",
+      "item_id": "crystal_shard",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 214; source/full/ddd.twnm.prg lines 549, 5500-5552; manuals/solution.md lines 1045, 1048; docs/crystal_shard_bonus_room_original_analysis.md",
+      "storage_type": "quest_flag_bool"
+    },
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Drachenkralle",
+      "item_id": "dragon_claw",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 221; source/full/ddd.twnn.prg lines 6110-6144; source/full/ddd.twnm.prg lines 5340-5420; manuals/solution.md lines 996, 1027; docs/crystal_shard_bonus_room_original_analysis.md",
+      "storage_type": "quest_flag_bool"
+    },
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Glasfloete",
+      "item_id": "glass_flute",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 213; source/full/ddd.twnj.prg lines 423, 1130-1134; source/full/ddd.twnm.prg lines 5350, 5500-5552; docs/crystal_shard_bonus_room_original_analysis.md",
+      "storage_type": "quest_flag_bool"
+    },
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Blasrohr",
+      "item_id": "blasrohr",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 107; source/full/ddd.twnj.prg lines 2200-2230",
+      "storage_type": "quest_flag_bool"
+    },
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Elbenbogen",
+      "item_id": "elbenbogen",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 111; source/full/ddd.twnf.prg lines 1140-1153",
+      "storage_type": "quest_flag_bool"
+    },
+    {
+      "confidence": "high",
+      "consumable": false,
+      "default_amount": 0,
+      "display_name": "Eichendolch",
+      "item_id": "eichendolch",
+      "maximum_quantity": 1,
+      "source_reference": "reverse-engineering-dschwen/FLAGS.md line 212; source/full/ddd.twnj.prg lines 442, 1210-1212",
+      "storage_type": "quest_flag_bool"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,43 @@
+{
+  "converter": {
+    "name": "extract_equipment_data.py",
+    "version": "1.1.0"
+  },
+  "analysis_source": "docs/equipment_system_analysis.md",
+  "sources": {
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "expected_size": 2706
+    },
+    "source/full/DDD-Quellcode.bas": {
+      "note": "Namen aus DATA Z. 594-595 transkribiert, nicht binaer gelesen"
+    }
+  },
+  "code_load_address": "0xC540",
+  "code_header_bytes": 2,
+  "tables": {
+    "weapon_damage": 50512,
+    "weapon_minimum_dexterity": 50540,
+    "armor_minimum_strength": 50559
+  },
+  "weapon_count": 19,
+  "armor_count": 7,
+  "shield_count": 2,
+  "weapon_indices_unique": true,
+  "armor_indices_unique": true,
+  "shield_indices_unique": true,
+  "output_sha256": {
+    "weapons.json": "034679298e90a500a25f7a5f8c22f715c9416b4305f424df5156adfa15268e1b",
+    "armor.json": "4365a93a49348545d8637f40c49b01f089bdfe403f35c60f4e61a91e6bf4c58a",
+    "shields.json": "10dc6d727c558e939befd9f56a43d20b895926c651c12afbb9a2321b102d1eba"
+  },
+  "generated_files": [
+    "weapons.json",
+    "armor.json",
+    "shields.json"
+  ],
+  "originality_status": "Numerische Werte direkt aus ddd.code.prg gelesen. Namen aus BASIC-DATA-Zeilen transkribiert (reiner Text, kein Binaerlesen noetig/moeglich). Schildwerte sind feste Original-Konstanten (SH=1/SH=2), keine Tabelle im Original vorhanden.",
+  "known_uncertainties": [
+    "Grund fuer die explizite Schildabfrage bei Waffenindex 18 (Zauberschwingen) statt automatischer Zuweisung wie bei Index 0-6 ist nicht aus dem Code ableitbar (siehe docs/equipment_system_analysis.md Abschnitt 3/8)."
+  ]
+}

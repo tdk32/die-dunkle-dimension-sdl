@@ -1,0 +1,22 @@
+{
+	"schema_version": 1,
+	"source_reference": "source/full/ddd.twne.prg lines 264, 285, 411, 806, 825, 1100-1132, 9000-9004",
+	"notes": "Der Alte Seebaer ist der einzige Verkaeufer des Sextanten und kommt im ganzen Original nur in Thorwal vor: N$=\"SEEM\" steht ausschliesslich in ddd.twne.prg Z. 411. H=6 gibt es zwar in jeder Stadt, meint dort aber eine andere Rolle (Z. 806 des jeweiligen Treibers).",
+	"sextant_flag_id": "original_49347_sextant_obtained",
+	"beer_price_gold": 2,
+	"beer_price_source_reference": "ddd.twne.prg Z. 1123 (Z=2:GOSUB9000)",
+	"sextant_price_base_gold": 420,
+	"sextant_price_gold_per_charisma": 10,
+	"sextant_price_source_reference": "ddd.twne.prg Z. 1131 (Z=420-CHR*10)",
+	"old_sailors": [
+		{
+			"id": "worthal_kaptn_hook",
+			"city_id": "worthal",
+			"npc_id": "worthal_old_sailor_01",
+			"display_name": "KÄPT'N HOOK",
+			"display_name_source_reference": "ddd.twne.prg Z. 825",
+			"keyword": "SEEM",
+			"confidence": "high"
+		}
+	]
+}

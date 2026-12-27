@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3 uid="uid://ubb8k7bu5jmr"]
+
+[ext_resource type="Script" uid="uid://uhm5iutac3wt" path="res://scripts/map/world_map_debug_view.gd" id="1_3gbsx"]
+
+[node name="WorldMapDebug" type="Node2D" unique_id=1987971710]
+script = ExtResource("1_3gbsx")
+tileset_mode = 1
+
+[node name="TileLayer" type="TileMapLayer" parent="." unique_id=1943353581]
+
+[node name="WorldPlayerMarker" type="Polygon2D" parent="." unique_id=162870457]
+z_index = 10
+color = Color(1, 0.05, 0.05, 1)
+polygon = PackedVector2Array(-7, 0, 0, -7, 7, 0, 0, 7)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=251323640]
+
+[node name="StatusLayer" type="CanvasLayer" parent="." unique_id=1300654640]
+
+[node name="StatusLabel" type="Label" parent="StatusLayer" unique_id=804543248]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 420.0
+offset_bottom = 124.0
+text = "Lade Weltkarte..."

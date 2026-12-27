@@ -1,0 +1,1591 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0001_K
+key Down
+wait 90
+shot 0002_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0003_WAFF
+key Space
+wait 100
+shot 0004_Space
+key K
+wait 100
+shot 0005_K
+key E
+wait 100
+shot 0006_E
+key J
+wait 100
+shot 0007_J
+key Space
+wait 100
+shot 0008_Space
+key Space
+wait 100
+shot 0009_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0010_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0011_K
+key Down
+wait 90
+shot 0012_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0013_WAFF
+key Space
+wait 100
+shot 0014_Space
+key K
+wait 100
+shot 0015_K
+key G
+wait 100
+shot 0016_G
+key J
+wait 100
+shot 0017_J
+key Space
+wait 100
+shot 0018_Space
+key Space
+wait 100
+shot 0019_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0020_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0021_K
+key Down
+wait 90
+shot 0022_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0023_WAFF
+key Space
+wait 100
+shot 0024_Space
+key K
+wait 100
+shot 0025_K
+key B
+wait 100
+shot 0026_B
+key J
+wait 100
+shot 0027_J
+key Space
+wait 100
+shot 0028_Space
+key Space
+wait 100
+shot 0029_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0030_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+set character.gold 3
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0031_K
+key Down
+wait 90
+shot 0032_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0033_WAFF
+key K
+wait 100
+shot 0034_K
+key B
+wait 100
+shot 0035_B
+key J
+wait 100
+shot 0036_J
+key Space
+wait 100
+shot 0037_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0038_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0039_K
+key Down
+wait 90
+shot 0040_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0041_WAFF
+key K
+wait 100
+shot 0042_K
+key C
+wait 100
+shot 0043_C
+key N
+wait 100
+shot 0044_N
+key Space
+wait 100
+shot 0045_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0046_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0047_K
+key Down
+wait 90
+shot 0048_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0049_WAFF
+key K
+wait 100
+shot 0050_K
+key Z
+wait 100
+shot 0051_Z
+key Backspace
+wait 100
+shot 0052_Backspace
+key Space
+wait 100
+shot 0053_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0054_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0055_K
+key Down
+wait 90
+shot 0056_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0057_WAFF
+key Space
+wait 100
+shot 0058_Space
+key V
+wait 100
+shot 0059_V
+key E
+wait 100
+shot 0060_E
+key J
+wait 100
+shot 0061_J
+key Space
+wait 100
+shot 0062_Space
+key Space
+wait 100
+shot 0063_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0064_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0065_K
+key Down
+wait 90
+shot 0066_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0067_WAFF
+key Space
+wait 100
+shot 0068_Space
+key V
+wait 100
+shot 0069_V
+key B
+wait 100
+shot 0070_B
+key J
+wait 100
+shot 0071_J
+key Space
+wait 100
+shot 0072_Space
+key Space
+wait 100
+shot 0073_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0074_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0075_K
+key Down
+wait 90
+shot 0076_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0077_WAFF
+key Space
+wait 100
+shot 0078_Space
+key V
+wait 100
+shot 0079_V
+key A
+wait 100
+shot 0080_A
+key J
+wait 100
+shot 0081_J
+key Space
+wait 100
+shot 0082_Space
+key Space
+wait 100
+shot 0083_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0084_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0085_K
+key Down
+wait 90
+shot 0086_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0087_WAFF
+key V
+wait 100
+shot 0088_V
+key G
+wait 100
+shot 0089_G
+key J
+wait 100
+shot 0090_J
+key Space
+wait 100
+shot 0091_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0092_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 27 2
+wait 20
+key K
+wait 90
+shot 0093_K
+key Down
+wait 90
+shot 0094_Down
+key W
+wait 3
+key A
+wait 3
+key F
+wait 3
+key F
+wait 3
+key Enter
+wait 150
+shot 0095_WAFF
+key N
+wait 100
+shot 0096_N
+key Space
+wait 100
+shot 0097_Space
+key Space
+wait 100
+shot 0098_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0099_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0100_K
+key Down
+wait 90
+shot 0101_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0102_RUES
+key Space
+wait 100
+shot 0103_Space
+key K
+wait 100
+shot 0104_K
+key C
+wait 100
+shot 0105_C
+key J
+wait 100
+shot 0106_J
+key Space
+wait 100
+shot 0107_Space
+key Space
+wait 100
+shot 0108_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0109_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0110_K
+key Down
+wait 90
+shot 0111_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0112_RUES
+key Space
+wait 100
+shot 0113_Space
+key K
+wait 100
+shot 0114_K
+key F
+wait 100
+shot 0115_F
+key J
+wait 100
+shot 0116_J
+key Space
+wait 100
+shot 0117_Space
+key Space
+wait 100
+shot 0118_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0119_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0120_K
+key Down
+wait 90
+shot 0121_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0122_RUES
+key Space
+wait 100
+shot 0123_Space
+key K
+wait 100
+shot 0124_K
+key E
+wait 100
+shot 0125_E
+key J
+wait 100
+shot 0126_J
+key Space
+wait 100
+shot 0127_Space
+key Space
+wait 100
+shot 0128_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0129_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+set character.gold 3
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0130_K
+key Down
+wait 90
+shot 0131_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0132_RUES
+key K
+wait 100
+shot 0133_K
+key B
+wait 100
+shot 0134_B
+key J
+wait 100
+shot 0135_J
+key Space
+wait 100
+shot 0136_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0137_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0138_K
+key Down
+wait 90
+shot 0139_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0140_RUES
+key K
+wait 100
+shot 0141_K
+key C
+wait 100
+shot 0142_C
+key N
+wait 100
+shot 0143_N
+key Space
+wait 100
+shot 0144_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0145_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0146_K
+key Down
+wait 90
+shot 0147_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0148_RUES
+key K
+wait 100
+shot 0149_K
+key Z
+wait 100
+shot 0150_Z
+key Backspace
+wait 100
+shot 0151_Backspace
+key Space
+wait 100
+shot 0152_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0153_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0154_K
+key Down
+wait 90
+shot 0155_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0156_RUES
+key Space
+wait 100
+shot 0157_Space
+key V
+wait 100
+shot 0158_V
+key B
+wait 100
+shot 0159_B
+key J
+wait 100
+shot 0160_J
+key Space
+wait 100
+shot 0161_Space
+key Space
+wait 100
+shot 0162_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0163_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0164_K
+key Down
+wait 90
+shot 0165_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0166_RUES
+key Space
+wait 100
+shot 0167_Space
+key V
+wait 100
+shot 0168_V
+key A
+wait 100
+shot 0169_A
+key J
+wait 100
+shot 0170_J
+key Space
+wait 100
+shot 0171_Space
+key Space
+wait 100
+shot 0172_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0173_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0174_K
+key Down
+wait 90
+shot 0175_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0176_RUES
+key Space
+wait 100
+shot 0177_Space
+key V
+wait 100
+shot 0178_V
+key F
+wait 100
+shot 0179_F
+key J
+wait 100
+shot 0180_J
+key Space
+wait 100
+shot 0181_Space
+key Space
+wait 100
+shot 0182_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0183_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.owned_weapon_ids [0]
+set character.owned_armor_ids [0]
+set character.owned_shield_ids []
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0184_K
+key Down
+wait 90
+shot 0185_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0186_RUES
+key V
+wait 100
+shot 0187_V
+key G
+wait 100
+shot 0188_G
+key J
+wait 100
+shot 0189_J
+key Space
+wait 100
+shot 0190_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0191_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 7 res://scenes/cities/damraskan.tscn 9 3
+wait 20
+key K
+wait 90
+shot 0192_K
+key Down
+wait 90
+shot 0193_Down
+key R
+wait 3
+key U
+wait 3
+key E
+wait 3
+key S
+wait 3
+key Enter
+wait 150
+shot 0194_RUES
+key N
+wait 100
+shot 0195_N
+key Space
+wait 100
+shot 0196_Space
+key Space
+wait 100
+shot 0197_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0198_WIED
+wait 60
+shot ende
+save 1

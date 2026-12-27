@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://magicorderwhitecircle01"]
+
+[ext_resource type="Script" path="res://scripts/magic_orders/magic_order_controller.gd" id="1_controller"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_ingame"]
+
+[node name="WhiteCircleTemple" type="Node2D"]
+script = ExtResource("1_controller")
+location_id = "white_circle"
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_ingame")]
+
+[node name="TileLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+
+[node name="ActorLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+z_index = 10

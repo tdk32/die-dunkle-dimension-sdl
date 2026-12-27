@@ -1,0 +1,1621 @@
+wait 10
+newgame
+set current_area_id 3
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key E
+wait 2
+key S
+wait 2
+key S
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00038_ESSE
+key A
+wait 20
+key Space
+wait 120
+key J
+wait 120
+key N
+wait 20
+shot 00049_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key B
+wait 2
+key E
+wait 2
+key R
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 00085_BERU
+key J
+wait 60
+key 1
+wait 20
+key N
+wait 20
+key A
+wait 60
+shot 00096_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00132_WAFF
+key J
+wait 120
+key J
+wait 20
+key Enter
+wait 120
+key B
+wait 20
+shot 00143_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key N
+wait 2
+key A
+wait 2
+key M
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00179_NAME
+key B
+wait 120
+key 1
+wait 20
+key N
+wait 20
+key A
+wait 20
+shot 00190_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key B
+wait 2
+key E
+wait 2
+key R
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 00226_BERU
+key Space
+wait 60
+key J
+wait 120
+key J
+wait 120
+key Space
+wait 120
+shot 00237_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 00246_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key T
+wait 2
+key A
+wait 2
+key F
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00284_TAFE
+key J
+wait 120
+key J
+wait 120
+key J
+wait 120
+key N
+wait 60
+shot 00295_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key S
+wait 2
+key P
+wait 2
+key L
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00331_SPLI
+key Enter
+wait 120
+key 1
+wait 60
+key 2
+wait 120
+key 2
+wait 60
+shot 00342_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key D
+wait 2
+key R
+wait 2
+key U
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00378_DRUI
+key Space
+wait 20
+key J
+wait 120
+key N
+wait 20
+key B
+wait 60
+shot 00389_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key B
+wait 2
+key O
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 00425_BOES
+key A
+wait 60
+key Space
+wait 120
+key 2
+wait 60
+key B
+wait 20
+shot 00436_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key G
+wait 2
+key L
+wait 2
+key E
+wait 2
+key I
+wait 2
+key Enter
+wait 100
+shot 00472_GLEI
+key J
+wait 120
+key 1
+wait 20
+key Space
+wait 20
+key 2
+wait 60
+shot 00483_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key S
+wait 2
+key P
+wait 2
+key I
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00519_SPIE
+key J
+wait 120
+key J
+wait 120
+key B
+wait 60
+key Space
+wait 120
+shot 00530_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key G
+wait 2
+key O
+wait 2
+key L
+wait 2
+key D
+wait 2
+key Enter
+wait 100
+shot 00566_GOLD
+key Space
+wait 120
+key 2
+wait 120
+key 2
+wait 20
+key J
+wait 60
+shot 00577_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 30 2
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00613_HILF
+key 2
+wait 120
+key Enter
+wait 20
+key J
+wait 120
+key Space
+wait 120
+shot 00624_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 00633_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 22 4
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key W
+wait 2
+key A
+wait 2
+key E
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 00671_WAEC
+key 2
+wait 60
+key J
+wait 120
+key J
+wait 60
+key J
+wait 20
+shot 00682_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 22 4
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key S
+wait 2
+key T
+wait 2
+key A
+wait 2
+key D
+wait 2
+key Enter
+wait 100
+shot 00718_STAD
+key Space
+wait 20
+key N
+wait 60
+key 1
+wait 60
+key J
+wait 20
+shot 00729_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 22 4
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00765_WAFF
+key 2
+wait 60
+key A
+wait 60
+key J
+wait 60
+key A
+wait 60
+shot 00776_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 22 4
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 00812_HILF
+key 1
+wait 60
+key Enter
+wait 60
+key N
+wait 20
+key J
+wait 20
+shot 00823_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 22 4
+wait 20
+key K
+wait 12
+key Right
+wait 90
+key N
+wait 2
+key A
+wait 2
+key M
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 00859_NAME
+key J
+wait 20
+key Enter
+wait 20
+key J
+wait 60
+key B
+wait 20
+shot 00870_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 00879_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 4
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key W
+wait 2
+key A
+wait 2
+key E
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 00917_WAEC
+key A
+wait 60
+key B
+wait 120
+key Space
+wait 20
+key A
+wait 120
+shot 00928_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 4
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key S
+wait 2
+key T
+wait 2
+key A
+wait 2
+key D
+wait 2
+key Enter
+wait 100
+shot 00964_STAD
+key Enter
+wait 120
+key J
+wait 60
+key Enter
+wait 120
+key 1
+wait 60
+shot 00975_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 4
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key N
+wait 2
+key A
+wait 2
+key M
+wait 2
+key E
+wait 2
+key Enter
+wait 100
+shot 01011_NAME
+key 1
+wait 60
+key J
+wait 60
+key Enter
+wait 60
+key J
+wait 20
+shot 01022_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 4
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key G
+wait 2
+key E
+wait 2
+key S
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 01058_GESU
+key J
+wait 20
+key 2
+wait 20
+key J
+wait 60
+key B
+wait 20
+shot 01069_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 25 4
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key W
+wait 2
+key A
+wait 2
+key F
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 01105_WAFF
+key J
+wait 20
+key B
+wait 20
+key A
+wait 20
+key Space
+wait 120
+shot 01116_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01125_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key F
+wait 2
+key R
+wait 2
+key A
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 01163_FRAU
+key B
+wait 60
+key 2
+wait 20
+key J
+wait 60
+key 2
+wait 60
+shot 01174_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key V
+wait 2
+key E
+wait 2
+key R
+wait 2
+key G
+wait 2
+key Enter
+wait 100
+shot 01210_VERG
+key 2
+wait 60
+key J
+wait 20
+key J
+wait 120
+key Space
+wait 120
+shot 01221_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key U
+wait 2
+key Y
+wait 2
+key R
+wait 2
+key P
+wait 2
+key Enter
+wait 100
+shot 01257_UYRP
+key Space
+wait 60
+key J
+wait 120
+key J
+wait 20
+key A
+wait 60
+shot 01268_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key S
+wait 2
+key C
+wait 2
+key H
+wait 2
+key A
+wait 2
+key Enter
+wait 100
+shot 01304_SCHA
+key J
+wait 120
+key A
+wait 20
+key A
+wait 60
+key Enter
+wait 20
+shot 01315_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key G
+wait 2
+key E
+wait 2
+key S
+wait 2
+key U
+wait 2
+key Enter
+wait 100
+shot 01351_GESU
+key Space
+wait 120
+key Space
+wait 20
+key Space
+wait 20
+key A
+wait 120
+shot 01362_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key A
+wait 2
+key R
+wait 2
+key S
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 01398_ARSC
+key A
+wait 60
+key Enter
+wait 20
+key B
+wait 20
+key N
+wait 60
+shot 01409_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 28 5
+wait 20
+key K
+wait 12
+key Left
+wait 90
+key H
+wait 2
+key I
+wait 2
+key L
+wait 2
+key F
+wait 2
+key Enter
+wait 100
+shot 01445_HILF
+key N
+wait 20
+key A
+wait 60
+key Space
+wait 120
+key J
+wait 20
+shot 01456_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01465_wied
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 5 5
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key A
+wait 2
+key R
+wait 2
+key S
+wait 2
+key C
+wait 2
+key Enter
+wait 100
+shot 01503_ARSC
+key N
+wait 120
+key B
+wait 60
+key 2
+wait 120
+key Space
+wait 60
+shot 01514_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 5 5
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key R
+wait 2
+key U
+wait 2
+key E
+wait 2
+key S
+wait 2
+key Enter
+wait 100
+shot 01550_RUES
+key J
+wait 20
+key J
+wait 20
+key 2
+wait 20
+key Space
+wait 20
+shot 01561_antwort
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+place 3 res://scenes/cities/trisdic.tscn 5 5
+wait 20
+key K
+wait 12
+key Down
+wait 90
+key Z
+wait 2
+key A
+wait 2
+key U
+wait 2
+key B
+wait 2
+key Enter
+wait 100
+shot 01597_ZAUB
+key 2
+wait 120
+key B
+wait 20
+key 2
+wait 120
+key Space
+wait 120
+shot 01608_antwort
+key W
+wait 2
+key I
+wait 2
+key E
+wait 2
+key D
+wait 2
+key Enter
+wait 60
+shot 01617_wied
+save 1

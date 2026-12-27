@@ -1,0 +1,29 @@
+{
+  "note": "Live-VICE-Zustand des Namenseingabe-Bildschirms ('EIN NEUES SPIEL!', nach Druecken von N am Startmenue, vor jeder Namenseingabe), aufgenommen 2026-08-03. screen_ram/color_ram je 1000 Byte ab $0400/$D800, 40x25 Zeichen. charset_0800 = kompletter Zeichensatz ab $0800 (256 Zeichen x 8 Byte) -- byte-identisch mit ddd.chrb.prg-Body ausser den 8 aktiv rotierenden Wasser-/Cursor-Zeichen $41-$48 und den noch nicht analysierten Verzierungszeichen $FA-$FF (siehe docs/original_start_menu_analysis.md Abschnitt 6 fuer denselben offenen Befund).",
+  "screen_ram_hex_row_major_40x25": "SEE screen_ram.json",
+  "color_ram_hex_row_major_40x25": "SEE color_ram.json",
+  "charset_hex": "SEE charset_0800.json",
+  "source_code_identification": {
+    "screen_source": "source/full/ddd.prep.prg: GOSUB9100/9110 (Titel, identisch zum Startmenue), Zeile 1000 (\"EIN NEUES SPIEL!\" + Haus-Icons, Screencodes $C2/$C3/$C4/$C5 -- dieselben Icon-Zeichen wie beim N/L-Startmenue), Zeilen 1030/1040 (Erklaerungstext), Zeile 1050 (Eingabefeld-Vorzeichnung), Zeilen 1100-1152 (GETU$-Eingabeschleife mit Blink-Cursor), Zeilen 1160-1182 (Geschlechtsvermutung + Sicherheitsnachfrage), Zeile 1200 (Verzoegerung vor Bildschirmwechsel)",
+    "charset_source": "source/full/ddd.chrb.prg (identisch zum Startmenue-Zeichensatz)"
+  },
+  "layout_columns_rows_confirmed_live": {
+    "row0_1": "Titel 'DIE DUNKLE DIMENSION' (byte-identisch zum Startmenue)",
+    "row4_5_cols8_29": "'EIN NEUES SPIEL!' mit Haus-Icons beidseitig (Text gelb, Icons weiss)",
+    "row8_col3": "ERSTELLEN WIR ZUNAECHST EINEN NEUEN (cyan)",
+    "row9_col3": "SPIELERCHARAKTER. BITTE GIB DEINEN (cyan)",
+    "row10_col11": "SPIELERNAMEN EIN: (cyan)",
+    "row13_col9": "Namensfeld '>>> ' (hellrot) + 13 Zeichenplaetze (Buchstabe weiss / unbenutzt gelber Bindestrich / aktuelle Position blinkender Cursor-gelber-Bindestrich) + ' <<<' (hellrot)",
+    "row16_col6": "<NAME>? - ICH WETTE, DU (weiss)",
+    "row17_col6": "BIST <MAENNLICH/WEIBLICH>LICH, ODER? (J/N) (weiss)",
+    "row20_col0_confirmed_via_N_answer": "OH, ENTSCHULDIGE BITTE, MEIN <MAEDCHEN/JUNGE>, DA (weiss) -- live getestet",
+    "row22_col0_confirmed_via_N_answer": "HABE ICH MICH WOHL GEIRRT... (weiss) -- live getestet",
+    "row21_col3_derived_not_directly_live_tested": "SIEHST DU, HATTE ICH DOCH RECHT! (weiss, J-Antwort-Pfad) -- Position rechnerisch aus denselben PETSCII-Cursorsteuercodes hergeleitet, die fuer den live getesteten N-Pfad bestaetigt wurden (3x Cursor-runter + 3x Cursor-rechts ab Zeile18/Spalte0 vs. 2x Cursor-runter fuer den N-Pfad, dessen resultierende Zeile20/Spalte0 live bestaetigt wurde -- dieselbe Steuercode-Arithmetik, nicht separat live verifiziert)"
+  },
+  "name_field_animation": {
+    "cursor_character": "Screencode $47, identisch zum Startmenue-Cursor (dieselbe Custom-IRQ-Zeichensatzrotation, siehe docs/original_start_menu_analysis.md Abschnitt 3)",
+    "blink_mechanism": "Zusaetzlich zur Zeichensatz-Rotation blinkt die Bildschirmzelle selbst zwischen Screencode $47 (Cursor) und $2D (Bindestrich, gelb) -- gesteuert durch eine manuelle BASIC-Zaehlschleife (ddd.prep.prg Zeile 1100/1110: Variable K zaehlt 1..13 pro GETU$-Schleifendurchlauf, bei K=6 wird der Cursor gezeichnet, bei K=13 der Bindestrich, K setzt sich danach zurueck).",
+    "blink_timing_measured": "Live per Echtzeit-Sampling (wiederholte vice.memory.read-Aufrufe auf die Feldzelle, siehe .claude/skills/vice-mcp Abschnitt 10 -- Watchpoint-basierte Zyklenzaehlung scheiterte an einem blockierenden nativen VICE-Monitor-Fenster): Cursor sichtbar (7 Schleifendurchlaeufe) im Mittel 0.489s, Bindestrich sichtbar (6 Schleifendurchlaeufe) im Mittel 0.402s, je aus 8 aufeinanderfolgenden Uebergaengen gemittelt. Kein fester Hardware-Takt (reine BASIC-Interpreterschleifengeschwindigkeit) -- Messung, nicht Konstante aus dem Code ablesbar.",
+    "post_confirm_auto_advance_seconds_measured": "~1.6s (FORI=0TO2E3:NEXT + FORI=49152TO49400:POKEI,0:NEXT in Zeile 1200, Echtzeit-gemessen nach der 'N'-Antwort bis zum sichtbaren Bildschirmwechsel zur Eigenschaftenvergabe)"
+  }
+}

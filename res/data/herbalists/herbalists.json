@@ -1,0 +1,60 @@
+{
+  "_comment": "Kraeuterfrauen (Ingredienzienhandel). Quelle: ddd.twn[d,f,g,h,i,j].prg Z. 275 (Tile 34 -> H=14), Z. 832 (Name), Z. 2100-2125 (Handel). Vollstaendige Herleitung: docs/ingredient_sources_analysis.md",
+  "npc_tile": 34,
+  "keyword": "KRAE",
+  "price_gold_per_purchase": 1,
+  "maximum_quantity": 99,
+  "offer_slots": [
+    {"letter": "A", "ingredient_id": 0, "quantity": 10},
+    {"letter": "B", "ingredient_id": 1, "quantity": 6},
+    {"letter": "C", "ingredient_id": 2, "quantity": 3},
+    {"letter": "D", "ingredient_id": null, "quantity": 1}
+  ],
+  "offer_slots_note": "A-C sind in allen Staedten gleich (Schwefel/Knoblauch/Ginseng). Slot D ist ortsabhaengig -- die Stadt biegt den Index in Z. 2108 hinter 'IFK>2THEN' um (siehe fourth_ingredient_id je Eintrag). Mengen 10/6/3/1 aus derselben Zeile.",
+  "herbalists": [
+    {
+      "id": "aughra_trisdic",
+      "city_id": "trisdic",
+      "display_name": "AUGHRA",
+      "fourth_ingredient_id": 3,
+      "source_reference": "ddd.twnd.prg Z. 832/2104"
+    },
+    {
+      "id": "chreola_gaht",
+      "city_id": "gaht",
+      "display_name": "CHREOLA",
+      "fourth_ingredient_id": 5,
+      "source_reference": "ddd.twnf.prg Z. 832/2104/2108 (K=5)"
+    },
+    {
+      "id": "fatma_ackbah",
+      "city_id": "ackbah",
+      "display_name": "FATMA",
+      "fourth_ingredient_id": 3,
+      "source_reference": "ddd.twng.prg Z. 832/2104"
+    },
+    {
+      "id": "orpha_damraskan",
+      "city_id": "damraskan",
+      "display_name": "ORPHA",
+      "fourth_ingredient_id": 4,
+      "source_reference": "ddd.twnh.prg Z. 832/2104/2108 (K=4)"
+    },
+    {
+      "id": "heben_muspel",
+      "city_id": "muspel",
+      "display_name": "HEBEN",
+      "fourth_ingredient_id": 3,
+      "source_reference": "ddd.twni.prg Z. 832/2104"
+    },
+    {
+      "id": "merril_mubrak",
+      "city_id": "mubrak",
+      "thanks_leading_blank_lines": 1,
+      "display_name": "MERRIL",
+      "fourth_ingredient_id": 3,
+      "source_reference": "ddd.twnj.prg Z. 832/2104"
+    }
+  ],
+  "negative_finding": "Worthal (ddd.twne.prg) hat KEINE Kraeuterfrau -- kein 'IFJ=34THENH=14' in der Datei. Bewusst nicht ergaenzt."
+}

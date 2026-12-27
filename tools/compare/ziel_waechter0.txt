@@ -1,0 +1,778 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set quest_item_state.amounts {"crystal_shard": 1, "dragon_claw": 1, "glass_flute": 1, "blasrohr": 1, "elbenbogen": 1, "eichendolch": 1}
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.attack 60
+set character.strength 16
+place 16 res://scenes/locations/skull_keep.tscn 1 9
+wait 60
+key W
+wait 60
+shot 0001_W
+key Space
+wait 60
+key Right
+wait 60
+key Space
+wait 40
+key Space
+wait 40
+shot 0002_zufall
+key Left
+wait 40
+key Space
+wait 40
+key Space
+wait 40
+key Right
+wait 40
+shot 0003_zufall
+key Left
+wait 60
+key Right
+wait 60
+key Space
+wait 40
+key Right
+wait 60
+shot 0004_zufall
+key Right
+wait 40
+key Right
+wait 60
+key Left
+wait 40
+key Right
+wait 40
+shot 0005_zufall
+key Space
+wait 60
+key Space
+wait 60
+key Right
+wait 40
+key Left
+wait 60
+shot 0006_zufall
+key Space
+wait 40
+key Right
+wait 40
+key Space
+wait 60
+key Right
+wait 40
+shot 0007_zufall
+key A
+wait 60
+shot 0008_A
+key Down
+wait 60
+shot 0009_Down
+key Left
+wait 12
+key Down
+wait 12
+key Z
+wait 60
+shot 0010_Z
+key Up
+wait 60
+shot 0011_Up
+set character.vitality 300
+key A
+wait 60
+shot 0012_A
+key Left
+wait 60
+shot 0013_Left
+key Right
+wait 60
+key Left
+wait 30
+key Z
+wait 60
+shot 0014_Z
+key Up
+wait 60
+shot 0015_Up
+set character.vitality 300
+key A
+wait 60
+shot 0016_A
+key Up
+wait 60
+shot 0017_Up
+key Right
+wait 12
+key Down
+wait 60
+key Z
+wait 60
+shot 0018_Z
+key Up
+wait 60
+shot 0019_Up
+set character.vitality 300
+key A
+wait 60
+shot 0020_A
+key Down
+wait 60
+shot 0021_Down
+key Right
+wait 60
+key Up
+wait 60
+key Z
+wait 60
+shot 0022_Z
+key Down
+wait 60
+shot 0023_Down
+set character.vitality 300
+key A
+wait 60
+shot 0024_A
+key Down
+wait 60
+shot 0025_Down
+key Left
+wait 12
+key Left
+wait 30
+key Z
+wait 60
+shot 0026_Z
+key Up
+wait 60
+shot 0027_Up
+set character.vitality 300
+key A
+wait 60
+shot 0028_A
+key Down
+wait 60
+shot 0029_Down
+key Right
+wait 60
+key Down
+wait 60
+key Z
+wait 60
+shot 0030_Z
+key Left
+wait 60
+shot 0031_Left
+set character.vitality 300
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.attack 60
+set character.strength 16
+place 16 res://scenes/locations/skull_keep.tscn 9 9
+wait 60
+key W
+wait 60
+shot 0032_W
+key Right
+wait 40
+key Right
+wait 60
+key Left
+wait 40
+key Space
+wait 40
+shot 0033_zufall
+key Space
+wait 60
+key Space
+wait 40
+key Space
+wait 40
+key Space
+wait 40
+shot 0034_zufall
+key Space
+wait 60
+key Right
+wait 40
+key Left
+wait 40
+key Space
+wait 40
+shot 0035_zufall
+key Left
+wait 60
+key Left
+wait 40
+key Space
+wait 40
+key Space
+wait 60
+shot 0036_zufall
+key Space
+wait 60
+key Right
+wait 40
+key Left
+wait 60
+key Right
+wait 60
+shot 0037_zufall
+key Right
+wait 40
+key Right
+wait 40
+key Right
+wait 60
+key Right
+wait 40
+shot 0038_zufall
+key A
+wait 60
+shot 0039_A
+key Up
+wait 60
+shot 0040_Up
+key Right
+wait 12
+key Up
+wait 12
+key Z
+wait 60
+shot 0041_Z
+key Left
+wait 60
+shot 0042_Left
+set character.vitality 300
+key A
+wait 60
+shot 0043_A
+key Left
+wait 60
+shot 0044_Left
+key Left
+wait 60
+key Up
+wait 12
+key Z
+wait 60
+shot 0045_Z
+key Up
+wait 60
+shot 0046_Up
+set character.vitality 300
+key A
+wait 60
+shot 0047_A
+key Up
+wait 60
+shot 0048_Up
+key Down
+wait 60
+key Left
+wait 60
+key Z
+wait 60
+shot 0049_Z
+key Left
+wait 60
+shot 0050_Left
+set character.vitality 300
+key A
+wait 60
+shot 0051_A
+key Down
+wait 60
+shot 0052_Down
+key Up
+wait 12
+key Right
+wait 12
+key Z
+wait 60
+shot 0053_Z
+key Up
+wait 60
+shot 0054_Up
+set character.vitality 300
+key A
+wait 60
+shot 0055_A
+key Right
+wait 60
+shot 0056_Right
+key Left
+wait 60
+key Up
+wait 60
+key Z
+wait 60
+shot 0057_Z
+key Down
+wait 60
+shot 0058_Down
+set character.vitality 300
+key A
+wait 60
+shot 0059_A
+key Up
+wait 60
+shot 0060_Up
+key Up
+wait 30
+key Up
+wait 30
+key Z
+wait 60
+shot 0061_Z
+key Down
+wait 60
+shot 0062_Down
+set character.vitality 300
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.attack 60
+set character.strength 16
+place 16 res://scenes/locations/skull_keep.tscn 7 9
+wait 60
+key W
+wait 60
+shot 0063_W
+key Right
+wait 60
+key Space
+wait 40
+key Left
+wait 60
+key Space
+wait 60
+shot 0064_zufall
+key Right
+wait 60
+key Left
+wait 40
+key Left
+wait 40
+key Right
+wait 60
+shot 0065_zufall
+key Left
+wait 40
+key Space
+wait 40
+key Left
+wait 60
+key Right
+wait 40
+shot 0066_zufall
+key Space
+wait 60
+key Right
+wait 40
+key Left
+wait 40
+key Space
+wait 60
+shot 0067_zufall
+key Right
+wait 40
+key Right
+wait 40
+key Right
+wait 60
+key Right
+wait 40
+shot 0068_zufall
+key Left
+wait 60
+key Space
+wait 60
+key Left
+wait 60
+key Left
+wait 60
+shot 0069_zufall
+key A
+wait 60
+shot 0070_A
+key Right
+wait 60
+shot 0071_Right
+key Down
+wait 12
+key Right
+wait 30
+key Z
+wait 60
+shot 0072_Z
+key Up
+wait 60
+shot 0073_Up
+set character.vitality 300
+key A
+wait 60
+shot 0074_A
+key Up
+wait 60
+shot 0075_Up
+key Down
+wait 12
+key Left
+wait 30
+key Z
+wait 60
+shot 0076_Z
+key Right
+wait 60
+shot 0077_Right
+set character.vitality 300
+key A
+wait 60
+shot 0078_A
+key Right
+wait 60
+shot 0079_Right
+key Down
+wait 30
+key Up
+wait 12
+key Z
+wait 60
+shot 0080_Z
+key Down
+wait 60
+shot 0081_Down
+set character.vitality 300
+key A
+wait 60
+shot 0082_A
+key Right
+wait 60
+shot 0083_Right
+key Down
+wait 60
+key Right
+wait 12
+key Z
+wait 60
+shot 0084_Z
+key Up
+wait 60
+shot 0085_Up
+set character.vitality 300
+key A
+wait 60
+shot 0086_A
+key Right
+wait 60
+shot 0087_Right
+key Up
+wait 12
+key Down
+wait 60
+key Z
+wait 60
+shot 0088_Z
+key Left
+wait 60
+shot 0089_Left
+set character.vitality 300
+key A
+wait 60
+shot 0090_A
+key Down
+wait 60
+shot 0091_Down
+key Up
+wait 12
+key Right
+wait 30
+key Z
+wait 60
+shot 0092_Z
+key Right
+wait 60
+shot 0093_Right
+set character.vitality 300
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.attack 60
+set character.strength 16
+place 16 res://scenes/locations/skull_keep.tscn 5 9
+wait 60
+key W
+wait 60
+shot 0094_W
+key Right
+wait 40
+key Left
+wait 60
+key Space
+wait 60
+key Left
+wait 40
+shot 0095_zufall
+key Right
+wait 60
+key Left
+wait 40
+key Space
+wait 60
+key Right
+wait 60
+shot 0096_zufall
+key Left
+wait 40
+key Space
+wait 40
+key Space
+wait 60
+key Space
+wait 40
+shot 0097_zufall
+key Space
+wait 40
+key Right
+wait 40
+key Space
+wait 60
+key Left
+wait 60
+shot 0098_zufall
+key Right
+wait 40
+key Right
+wait 40
+key Space
+wait 40
+key Left
+wait 60
+shot 0099_zufall
+key Space
+wait 40
+key Right
+wait 40
+key Left
+wait 60
+key Right
+wait 40
+shot 0100_zufall
+key A
+wait 60
+shot 0101_A
+key Down
+wait 60
+shot 0102_Down
+key Left
+wait 60
+key Left
+wait 60
+key Z
+wait 60
+shot 0103_Z
+key Down
+wait 60
+shot 0104_Down
+set character.vitality 300
+key A
+wait 60
+shot 0105_A
+key Up
+wait 60
+shot 0106_Up
+key Right
+wait 12
+key Down
+wait 12
+key Z
+wait 60
+shot 0107_Z
+key Left
+wait 60
+shot 0108_Left
+set character.vitality 300
+key A
+wait 60
+shot 0109_A
+key Right
+wait 60
+shot 0110_Right
+key Down
+wait 12
+key Right
+wait 30
+key Z
+wait 60
+shot 0111_Z
+key Right
+wait 60
+shot 0112_Right
+set character.vitality 300
+key A
+wait 60
+shot 0113_A
+key Down
+wait 60
+shot 0114_Down
+key Down
+wait 12
+key Right
+wait 12
+key Z
+wait 60
+shot 0115_Z
+key Left
+wait 60
+shot 0116_Left
+set character.vitality 300
+key A
+wait 60
+shot 0117_A
+key Right
+wait 60
+shot 0118_Right
+key Left
+wait 12
+key Left
+wait 12
+key Z
+wait 60
+shot 0119_Z
+key Right
+wait 60
+shot 0120_Right
+set character.vitality 300
+key A
+wait 60
+shot 0121_A
+key Down
+wait 60
+shot 0122_Down
+key Left
+wait 30
+key Up
+wait 60
+key Z
+wait 60
+shot 0123_Z
+key Left
+wait 60
+shot 0124_Left
+set character.vitality 300
+wait 60
+shot ende
+save 1

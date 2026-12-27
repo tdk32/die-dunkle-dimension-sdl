@@ -1,0 +1,190 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+scene res://scenes/map/world_map.tscn
+wait 40
+key Q
+wait 100
+shot 0001_Q
+key 3
+wait 100
+shot 0002_3
+key J
+wait 100
+shot 0003_J
+key Q
+wait 60
+shot 0004_Q
+key N
+wait 60
+shot 0005_N
+set player_map_position {"x": 84, "y": 57}
+scene res://scenes/map/world_map.tscn
+wait 40
+key Right
+wait 100
+shot 0006_Right
+key Q
+wait 100
+shot 0007_Q
+key 0
+wait 100
+shot 0008_0
+key J
+wait 100
+shot 0009_J
+key J
+wait 100
+shot 0010_J
+set player_map_position {"x": 86, "y": 57}
+scene res://scenes/map/world_map.tscn
+wait 40
+key Right
+wait 100
+shot 0011_Right
+key Q
+wait 100
+shot 0012_Q
+key 7
+wait 100
+shot 0013_7
+key J
+wait 100
+shot 0014_J
+key J
+wait 100
+shot 0015_J
+set character.gold 1
+scene res://scenes/boot/boot.tscn
+wait 60
+key Space
+wait 90
+shot 0016_Space
+key Space
+wait 90
+shot 0017_Space
+key L
+wait 150
+shot 0018_L
+key 3
+wait 150
+shot 0019_3
+key J
+wait 150
+shot 0020_J
+key Right
+wait 60
+shot 0021_Right
+key I
+wait 60
+shot 0022_I
+key Space
+wait 60
+shot 0023_Space
+set character.gold 1
+scene res://scenes/boot/boot.tscn
+wait 60
+key Space
+wait 90
+shot 0024_Space
+key Space
+wait 90
+shot 0025_Space
+key L
+wait 150
+shot 0026_L
+key 7
+wait 150
+shot 0027_7
+key J
+wait 150
+shot 0028_J
+key Right
+wait 60
+shot 0029_Right
+key I
+wait 60
+shot 0030_I
+key Space
+wait 60
+shot 0031_Space
+set character.gold 1
+scene res://scenes/boot/boot.tscn
+wait 60
+key Space
+wait 90
+shot 0032_Space
+key Space
+wait 90
+shot 0033_Space
+key L
+wait 150
+shot 0034_L
+key 5
+wait 150
+shot 0035_5
+key J
+wait 150
+shot 0036_J
+key Right
+wait 60
+shot 0037_Right
+key I
+wait 60
+shot 0038_I
+key Space
+wait 60
+shot 0039_Space
+set character.gold 1
+scene res://scenes/boot/boot.tscn
+wait 60
+key Space
+wait 90
+shot 0040_Space
+key Space
+wait 90
+shot 0041_Space
+key L
+wait 150
+shot 0042_L
+key 0
+wait 150
+shot 0043_0
+key J
+wait 150
+shot 0044_J
+key Right
+wait 60
+shot 0045_Right
+key I
+wait 60
+shot 0046_I
+key Space
+wait 60
+shot 0047_Space
+wait 60
+shot ende
+save 1

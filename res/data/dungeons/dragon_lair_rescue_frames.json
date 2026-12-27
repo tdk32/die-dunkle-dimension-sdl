@@ -1,0 +1,59 @@
+{
+  "generated_by": "tools/build_dragon_lair_rescue_frames.py",
+  "source": "ddd.twnn.prg Z. 5000-5021, 352, 6022-6144; ddd.chrn.prg",
+  "image": "res://assets/locations/dragon_lair/dragon_lair_rescue_frames.png",
+  "columns": 8,
+  "frame_size": 176,
+  "blocks": {
+    "start": [
+      0
+    ],
+    "free": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "fetch": [
+      19,
+      20,
+      21
+    ],
+    "return": [
+      22,
+      23,
+      24
+    ],
+    "depart": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "leave": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ]
+  }
+}

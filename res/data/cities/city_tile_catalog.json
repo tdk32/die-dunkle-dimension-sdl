@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "walkable_by_city": {
+    "trisdic": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "worthal": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      119,
+      120
+    ],
+    "gaht": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "ackbah": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "damraskan": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "muspel": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "mubrak": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "castle": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+    ]
+  },
+  "categories": {
+    "walkable": "aus BASIC-Bewegungsbedingung",
+    "blocked": "alles ausser Whitelist"
+  },
+  "east_blocked_by_city": {
+    "trisdic": [],
+    "worthal": [],
+    "gaht": [],
+    "ackbah": [],
+    "damraskan": [],
+    "muspel": [
+      6
+    ],
+    "mubrak": [
+      6
+    ],
+    "castle": []
+  }
+}

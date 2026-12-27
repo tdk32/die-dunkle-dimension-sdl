@@ -1,0 +1,22 @@
+{
+  "converter": "extract_g64_intro_assets.py",
+  "converter_version": "1.1.0",
+  "generated_at": "2026-12-26T18:34:09.523002+00:00",
+  "palette_profile": "dschwen",
+  "sources": {
+    "g64_ddd.dttl.prg": "bdf7369799ef73e2559436aff2e8ee5e972caffd8602d48fac76a3559be67e4c",
+    "g64_ddd.dchr.prg": "9ce3799a11a2e6d3c8d2c5aabf5461d1a333423692b4de0e97f41147b39e776e",
+    "g64_ddd.dtxt.prg": "f733681c7aa3434c0f710bbcd2d0ec686a885b510f435564376b88e26ecd6d7a",
+    "g64_ddd.dspr.prg": "30612c6d1a3ac3934d76849c1d89ed2523a197f2aa502cc0c65062397e832a2b",
+    "palette.json": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+  },
+  "outputs": {
+    "assets/intro/images/g64_title_picture_dttl.png": "602c5098bc202c9be16032b864cfd5f3578a7fcba75aefc21bf2860872e5318c",
+    "assets/intro/font/g64_intro_scroll_font.png": "c9e75905dd298882c7458b04509999cb6812ecd525d2353a2e0a109a5149fa7e",
+    "assets/intro/font/g64_intro_scroll_font.json": "a72a2ea2d03c3002fb900425f47f93c75a7433bf6fcac143e1f49d883bcd8268",
+    "data/intro/g64_title_picture_scroll_text.json": "93623405a3f6c716c68d9551e6dd923c2510c59917bc0c8541b5e8712b2ebd03",
+    "assets/intro/images/g64_sparkle_star_dspr.png": "1c2d6d043c754d0d3a0940e075fbb765e98da3a3a88dce789fcca1addc88f7ab",
+    "assets/intro/images/g64_sparkle_star_dspr.json": "8b25fd140a17fa57ecd05315b4fc0cc981b7b50f912fe9b31e1449acca6e239e"
+  },
+  "scroll_text_length": 1871
+}

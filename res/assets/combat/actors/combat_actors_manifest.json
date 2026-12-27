@@ -1,0 +1,392 @@
+{
+  "converter": {
+    "name": "extract_combat_actors.py",
+    "version": "1.0.0"
+  },
+  "palette_profile": "dschwen",
+  "palette_source": "reverse-engineering-dschwen/res/palette.json",
+  "palette_alternate_source": "reverse-engineering-dschwen/src/utils/palette.py",
+  "dschwen_rgb_palette": [
+    {
+      "index": 0,
+      "name": "black",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "name": "white",
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "index": 2,
+      "name": "red",
+      "rgb": [
+        104,
+        55,
+        43
+      ]
+    },
+    {
+      "index": 3,
+      "name": "cyan",
+      "rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "index": 4,
+      "name": "purple",
+      "rgb": [
+        111,
+        61,
+        134
+      ]
+    },
+    {
+      "index": 5,
+      "name": "green",
+      "rgb": [
+        88,
+        141,
+        67
+      ]
+    },
+    {
+      "index": 6,
+      "name": "blue",
+      "rgb": [
+        53,
+        40,
+        121
+      ]
+    },
+    {
+      "index": 7,
+      "name": "yellow",
+      "rgb": [
+        184,
+        199,
+        111
+      ]
+    },
+    {
+      "index": 8,
+      "name": "orange",
+      "rgb": [
+        111,
+        79,
+        37
+      ]
+    },
+    {
+      "index": 9,
+      "name": "brown",
+      "rgb": [
+        67,
+        57,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "light red",
+      "rgb": [
+        154,
+        103,
+        89
+      ]
+    },
+    {
+      "index": 11,
+      "name": "dark grey",
+      "rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "index": 12,
+      "name": "grey",
+      "rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "index": 13,
+      "name": "light green",
+      "rgb": [
+        154,
+        210,
+        132
+      ]
+    },
+    {
+      "index": 14,
+      "name": "light blue",
+      "rgb": [
+        108,
+        94,
+        181
+      ]
+    },
+    {
+      "index": 15,
+      "name": "light grey",
+      "rgb": [
+        149,
+        149,
+        149
+      ]
+    }
+  ],
+  "sources": {
+    "source/full/ddd.chra.prg": {
+      "sha256": "54b7f2c0fb3d6a724f00ba12b047c476872881a7a8d3f4186b4790726abfbce9",
+      "expected_size": 2050
+    },
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "expected_size": 2706
+    },
+    "reverse-engineering-dschwen/res/palette.json": {
+      "sha256": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+    },
+    "reverse-engineering-dschwen/src/utils/palette.py": {
+      "sha256": "46f4b7f6c95f8191640069639f033dc1cb6a05ab261502592bae0417d7c94b1a"
+    }
+  },
+  "analysis_source": "docs/combat_screen_analysis.md",
+  "prg_headers": {
+    "charset_header_bytes": 2,
+    "code_header_bytes": 2,
+    "code_load_address": "0xC540"
+  },
+  "tables": {
+    "foreground_color": "0xC800",
+    "top_left": "0xC900",
+    "top_right": "0xCA00",
+    "bottom_left": "0xCB00",
+    "bottom_right": "0xCC00"
+  },
+  "background_color_index": 0,
+  "character_order": [
+    "top_left",
+    "top_right",
+    "bottom_left",
+    "bottom_right"
+  ],
+  "tile_size": {
+    "width": 16,
+    "height": 16
+  },
+  "atlas_size": {
+    "width": 656,
+    "height": 16
+  },
+  "atlas_layout": {
+    "columns": 41,
+    "rows": 1,
+    "atlas_x_mapping": [
+      {
+        "atlas_x": 0,
+        "actor_id": "player_foot"
+      },
+      {
+        "atlas_x": 1,
+        "actor_id": "player_down"
+      },
+      {
+        "atlas_x": 2,
+        "actor_id": "monster_00"
+      },
+      {
+        "atlas_x": 3,
+        "actor_id": "monster_01"
+      },
+      {
+        "atlas_x": 4,
+        "actor_id": "monster_02"
+      },
+      {
+        "atlas_x": 5,
+        "actor_id": "monster_03"
+      },
+      {
+        "atlas_x": 6,
+        "actor_id": "monster_04"
+      },
+      {
+        "atlas_x": 7,
+        "actor_id": "monster_05"
+      },
+      {
+        "atlas_x": 8,
+        "actor_id": "monster_06"
+      },
+      {
+        "atlas_x": 9,
+        "actor_id": "monster_07"
+      },
+      {
+        "atlas_x": 10,
+        "actor_id": "monster_08"
+      },
+      {
+        "atlas_x": 11,
+        "actor_id": "monster_09"
+      },
+      {
+        "atlas_x": 12,
+        "actor_id": "monster_10"
+      },
+      {
+        "atlas_x": 13,
+        "actor_id": "monster_11"
+      },
+      {
+        "atlas_x": 14,
+        "actor_id": "monster_12"
+      },
+      {
+        "atlas_x": 15,
+        "actor_id": "monster_13"
+      },
+      {
+        "atlas_x": 16,
+        "actor_id": "monster_14"
+      },
+      {
+        "atlas_x": 17,
+        "actor_id": "monster_15"
+      },
+      {
+        "atlas_x": 18,
+        "actor_id": "monster_16"
+      },
+      {
+        "atlas_x": 19,
+        "actor_id": "monster_17"
+      },
+      {
+        "atlas_x": 20,
+        "actor_id": "monster_18"
+      },
+      {
+        "atlas_x": 21,
+        "actor_id": "monster_19"
+      },
+      {
+        "atlas_x": 22,
+        "actor_id": "monster_20"
+      },
+      {
+        "atlas_x": 23,
+        "actor_id": "monster_21"
+      },
+      {
+        "atlas_x": 24,
+        "actor_id": "monster_22"
+      },
+      {
+        "atlas_x": 25,
+        "actor_id": "monster_23"
+      },
+      {
+        "atlas_x": 26,
+        "actor_id": "monster_24"
+      },
+      {
+        "atlas_x": 27,
+        "actor_id": "monster_25"
+      },
+      {
+        "atlas_x": 28,
+        "actor_id": "monster_26"
+      },
+      {
+        "atlas_x": 29,
+        "actor_id": "monster_27"
+      },
+      {
+        "atlas_x": 30,
+        "actor_id": "monster_28"
+      },
+      {
+        "atlas_x": 31,
+        "actor_id": "monster_29"
+      },
+      {
+        "atlas_x": 32,
+        "actor_id": "monster_30"
+      },
+      {
+        "atlas_x": 33,
+        "actor_id": "monster_31"
+      },
+      {
+        "atlas_x": 34,
+        "actor_id": "monster_32"
+      },
+      {
+        "atlas_x": 35,
+        "actor_id": "monster_33"
+      },
+      {
+        "atlas_x": 36,
+        "actor_id": "monster_34"
+      },
+      {
+        "atlas_x": 37,
+        "actor_id": "monster_35"
+      },
+      {
+        "atlas_x": 38,
+        "actor_id": "monster_36"
+      },
+      {
+        "atlas_x": 39,
+        "actor_id": "monster_37"
+      },
+      {
+        "atlas_x": 40,
+        "actor_id": "unresolved_placeholder"
+      }
+    ]
+  },
+  "actor_count": 41,
+  "monster_table_count": 38,
+  "player_actor_count": 2,
+  "debug_placeholder_count": 1,
+  "atlas_sha256": "37a5d81f2b857b9d1fca1678776c1a9fc3895a9521699ff4b11271e976bebb73",
+  "validation": {
+    "actor_ids_unique": true,
+    "graphic_ids_unique": true,
+    "no_atlas_overlap": true,
+    "atlas_size_ok": true,
+    "tile_size_ok": true
+  },
+  "generated_files": [
+    "combat_actors_16x16.png",
+    "combat_actors.json",
+    "combat_actors_manifest.json",
+    "individual/<actor_id>.png"
+  ],
+  "originality_status": "Alle Nicht-Platzhalter-Grafiken aus original ddd.chra.prg/ddd.code.prg reproduziert. Ein Eintrag (Seeschlange) ist ein rein technisches Debugsymbol ohne Originalitaetsanspruch, siehe project_encounter_mapping in combat_actors.json.",
+  "known_uncertainties": [
+    "Seeschlange: der Mapping-Eintrag bleibt bewusst 'unresolved', aber NICHT mehr, weil die Sachfrage offen waere -- er dient dem Port als Fixture fuer 'Kampfgrafik unbekannt' (test_combat_assets.gd: der Loader muss den gekennzeichneten Debug-Platzhalter liefern, nie stillschweigend eine andere echte Monstergrafik). Die frueher hier genannten 'zwei Kandidaten (Tile 68 ZAUBERER, Tile 35 SEESCHLANGE)' gibt es seit 2026-08-15 (Nr. 66) nicht mehr: Tile 35 IST die Seeschlange, dreifach belegt -- DATA-Index 3 (Z. 592), TILES.md nach Herausrechnen seines Versatzes (dort fehlt Tile 35, alles danach ist um 1 verschoben; 35/38 Namen passen bei index+33), und ddd.prep.prg Z. 1450 POKE49168,35 mit POKE49178,1 (Bewegungsart Wasser) fuer den Startsee-Gegner. Tile 68 ist der ZAUBERER und hat mit ihr nichts zu tun; ein 'M$(36)='-Codebeleg wird nicht gebraucht. (2026-08-19: derselbe Stand steht jetzt auch im Mapping-Eintrag selbst -- er trug den widerlegten Zwei-Kandidaten-Text noch woertlich weiter.)",
+    "movement_type bleibt in DIESER Datei fuer die Monster-Actors 'unresolved' -- der Kampf-Bildschirm-Analyseumfang deckt ihn nicht ab (siehe docs/combat_screen_analysis.md Abschnitt 1). Das ist eine Aussage ueber dieses Asset, nicht ueber das Projekt: die Bewegungsart ist fuer alle 38 Eintraege belegt und steht in data/enemies/combat_enemy_stats.json (Originaltabelle 50938, Werte 0/1/2). Genau von dort liest CombatMapLoader._is_water_creature() sie ueber project_encounter_mapping.monster_index. (Praezisiert 2026-08-15, Nr. 64; vorher stand hier 'ist fuer alle 38 Monstertabellen-Eintraege ausser den 5 ... nicht belegt' -- der Katalog fuehrt sechs.)"
+  ]
+}

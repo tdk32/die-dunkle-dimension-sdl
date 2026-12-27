@@ -1,0 +1,528 @@
+{
+  "converter": {
+    "name": "extract_combat_tiles.py",
+    "version": "1.0.0"
+  },
+  "palette_profile": "dschwen",
+  "palette_source": "reverse-engineering-dschwen/res/palette.json",
+  "palette_alternate_source": "reverse-engineering-dschwen/src/utils/palette.py",
+  "dschwen_rgb_palette": [
+    {
+      "index": 0,
+      "name": "black",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "name": "white",
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "index": 2,
+      "name": "red",
+      "rgb": [
+        104,
+        55,
+        43
+      ]
+    },
+    {
+      "index": 3,
+      "name": "cyan",
+      "rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "index": 4,
+      "name": "purple",
+      "rgb": [
+        111,
+        61,
+        134
+      ]
+    },
+    {
+      "index": 5,
+      "name": "green",
+      "rgb": [
+        88,
+        141,
+        67
+      ]
+    },
+    {
+      "index": 6,
+      "name": "blue",
+      "rgb": [
+        53,
+        40,
+        121
+      ]
+    },
+    {
+      "index": 7,
+      "name": "yellow",
+      "rgb": [
+        184,
+        199,
+        111
+      ]
+    },
+    {
+      "index": 8,
+      "name": "orange",
+      "rgb": [
+        111,
+        79,
+        37
+      ]
+    },
+    {
+      "index": 9,
+      "name": "brown",
+      "rgb": [
+        67,
+        57,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "light red",
+      "rgb": [
+        154,
+        103,
+        89
+      ]
+    },
+    {
+      "index": 11,
+      "name": "dark grey",
+      "rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "index": 12,
+      "name": "grey",
+      "rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "index": 13,
+      "name": "light green",
+      "rgb": [
+        154,
+        210,
+        132
+      ]
+    },
+    {
+      "index": 14,
+      "name": "light blue",
+      "rgb": [
+        108,
+        94,
+        181
+      ]
+    },
+    {
+      "index": 15,
+      "name": "light grey",
+      "rgb": [
+        149,
+        149,
+        149
+      ]
+    }
+  ],
+  "sources": {
+    "source/full/ddd.chra.prg": {
+      "sha256": "54b7f2c0fb3d6a724f00ba12b047c476872881a7a8d3f4186b4790726abfbce9",
+      "expected_size": 2050
+    },
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "expected_size": 2706
+    },
+    "reverse-engineering-dschwen/res/palette.json": {
+      "sha256": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+    },
+    "reverse-engineering-dschwen/src/utils/palette.py": {
+      "sha256": "46f4b7f6c95f8191640069639f033dc1cb6a05ab261502592bae0417d7c94b1a"
+    }
+  },
+  "analysis_source": "docs/combat_screen_analysis.md",
+  "prg_headers": {
+    "charset_header_bytes": 2,
+    "code_header_bytes": 2,
+    "code_load_address": "0xC540"
+  },
+  "tables": {
+    "foreground_color": "0xC800",
+    "top_left": "0xC900",
+    "top_right": "0xCA00",
+    "bottom_left": "0xCB00",
+    "bottom_right": "0xCC00"
+  },
+  "background_color_index": 0,
+  "character_order": [
+    "top_left",
+    "top_right",
+    "bottom_left",
+    "bottom_right"
+  ],
+  "tile_size": {
+    "width": 16,
+    "height": 16
+  },
+  "atlas_size": {
+    "width": 576,
+    "height": 16
+  },
+  "atlas_layout": {
+    "columns": 36,
+    "rows": 1,
+    "atlas_x_mapping": [
+      {
+        "atlas_x": 0,
+        "original_tile_id": 0,
+        "foreground_color_index": 6,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 1,
+        "original_tile_id": 1,
+        "foreground_color_index": 14,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 2,
+        "original_tile_id": 2,
+        "foreground_color_index": 3,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 3,
+        "original_tile_id": 3,
+        "foreground_color_index": 5,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 4,
+        "original_tile_id": 4,
+        "foreground_color_index": 13,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 5,
+        "original_tile_id": 5,
+        "foreground_color_index": 5,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 6,
+        "original_tile_id": 6,
+        "foreground_color_index": 5,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 7,
+        "original_tile_id": 7,
+        "foreground_color_index": 7,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 8,
+        "original_tile_id": 8,
+        "foreground_color_index": 15,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 9,
+        "original_tile_id": 9,
+        "foreground_color_index": 8,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 10,
+        "original_tile_id": 10,
+        "foreground_color_index": 10,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 11,
+        "original_tile_id": 11,
+        "foreground_color_index": 8,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 12,
+        "original_tile_id": 12,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 13,
+        "original_tile_id": 13,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 14,
+        "original_tile_id": 14,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 15,
+        "original_tile_id": 15,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 16,
+        "original_tile_id": 16,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 17,
+        "original_tile_id": 17,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 18,
+        "original_tile_id": 18,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 19,
+        "original_tile_id": 19,
+        "foreground_color_index": 8,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 20,
+        "original_tile_id": 24,
+        "foreground_color_index": 15,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 21,
+        "original_tile_id": 25,
+        "foreground_color_index": 15,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 22,
+        "original_tile_id": 70,
+        "foreground_color_index": 5,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 23,
+        "original_tile_id": 21,
+        "foreground_color_index": 7,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 24,
+        "original_tile_id": 23,
+        "foreground_color_index": 10,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 25,
+        "original_tile_id": 22,
+        "foreground_color_index": 14,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 26,
+        "original_tile_id": 85,
+        "foreground_color_index": 8,
+        "marker_color_variant_of": null
+      },
+      {
+        "atlas_x": 27,
+        "original_tile_id": 21,
+        "foreground_color_index": 15,
+        "marker_color_variant_of": 21
+      },
+      {
+        "atlas_x": 28,
+        "original_tile_id": 21,
+        "foreground_color_index": 13,
+        "marker_color_variant_of": 21
+      },
+      {
+        "atlas_x": 29,
+        "original_tile_id": 21,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": 21
+      },
+      {
+        "atlas_x": 30,
+        "original_tile_id": 22,
+        "foreground_color_index": 4,
+        "marker_color_variant_of": 22
+      },
+      {
+        "atlas_x": 31,
+        "original_tile_id": 22,
+        "foreground_color_index": 10,
+        "marker_color_variant_of": 22
+      },
+      {
+        "atlas_x": 32,
+        "original_tile_id": 22,
+        "foreground_color_index": 13,
+        "marker_color_variant_of": 22
+      },
+      {
+        "atlas_x": 33,
+        "original_tile_id": 23,
+        "foreground_color_index": 13,
+        "marker_color_variant_of": 23
+      },
+      {
+        "atlas_x": 34,
+        "original_tile_id": 23,
+        "foreground_color_index": 7,
+        "marker_color_variant_of": 23
+      },
+      {
+        "atlas_x": 35,
+        "original_tile_id": 23,
+        "foreground_color_index": 1,
+        "marker_color_variant_of": 23
+      }
+    ]
+  },
+  "tile_count": 36,
+  "original_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    24,
+    25,
+    70,
+    21,
+    23,
+    22,
+    85,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23
+  ],
+  "original_ids_unique": true,
+  "marker_color_variant_count": 9,
+  "no_atlas_overlap": true,
+  "atlas_sha256": "8ad5a122b15890fec016520d6c4013f865c3aae60ae2da3634e9c79154132631",
+  "generated_files": [
+    "combat_tiles_16x16.png",
+    "combat_tiles.json",
+    "combat_tiles_manifest.json",
+    "individual/tile_<original_id>.png"
+  ],
+  "originality_status": "reproduced from original ddd.chra.prg/ddd.code.prg data, same tiles already used by the overworld extractor",
+  "known_uncertainties": [
+    "Fuellalgorithmus fuer Wald/Buschland/Sumpf/Sand/Huegel-Kampfkarten (Grundflaeche + POKE2,x:SYS5856-Zufallshindernisse) ist aus DDD-Quellcode.bas Z. 476-481 rekonstruiert und fuer Sumpf live per VICE-MCP im $0340-Kampfpuffer exakt bestaetigt (docs/combat_generic_terrain_pattern_analysis.md); die genaue Zufallsverteilungsfunktion von SYS5856 (Adressberechnung aus RND) ist nicht disassembliert, nur die resultierende Gleichverteilung angenommen."
+  ],
+  "water_lava_animation": {
+    "converter": {
+      "name": "extract_combat_water_lava_animation.py",
+      "version": "1.0.0"
+    },
+    "created_at_utc": "2026-09-05T12:24:03+00:00",
+    "analysis_document": "docs/water_animation_original_analysis.md",
+    "method": "Identischer, bereits fuer die Weltkarte verifizierter Algorithmus (tools/extract_water_lava_animation.py), angewendet auf denselben ddd.chra.prg-Zeichensatz -- Kampf-Tile 0/1/2/10 nutzen exakt dieselben Zeichen $41-$48 wie die gleichnamigen Weltkarten-Tiles. Zusaetzlich live per vice-mcp waehrend eines aktiven Bruecken-Kampfes bestaetigt (Zeichen-RAM fuer Zeichen 71 aendert sich zwischen zwei Messungen).",
+    "animated_characters_decimal": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "self_wrap_characters": [
+      69,
+      70,
+      71,
+      72
+    ],
+    "swap_pairs": [
+      [
+        65,
+        67
+      ],
+      [
+        66,
+        68
+      ]
+    ],
+    "per_character_cycle_length": {
+      "65": 16,
+      "66": 16,
+      "67": 16,
+      "68": 16,
+      "69": 8,
+      "70": 8,
+      "71": 8,
+      "72": 8
+    },
+    "per_tile_frame_count": {
+      "0": 16,
+      "1": 8,
+      "2": 8,
+      "10": 8
+    },
+    "frame_duration_seconds": 0.2,
+    "frame_duration_basis": "12 Original-IRQs bei angenommenen PAL-50Hz, identisch zur Weltkarten-Analyse.",
+    "row0_unchanged": true
+  }
+}

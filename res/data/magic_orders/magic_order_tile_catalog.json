@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "walkable_by_location": {
+    "white_circle": [
+      8,
+      11
+    ],
+    "black_tower": [
+      8,
+      11
+    ]
+  },
+  "categories": {
+    "walkable": "aus BASIC-Bewegungsbedingung (Tile 8/11)",
+    "blocked": "alles ausser Whitelist"
+  }
+}

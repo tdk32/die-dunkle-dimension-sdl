@@ -1,0 +1,125 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/boot/original_intro_controller.gd" id="1_intro"]
+[ext_resource type="Script" path="res://scripts/ui/ddd_bitmap_label.gd" id="2_label"]
+[ext_resource type="Script" path="res://scripts/boot/original_intro_scroller.gd" id="3_scroller"]
+[ext_resource type="Script" path="res://scripts/boot/original_intro_twinkle_star.gd" id="4_twinkle"]
+[ext_resource type="Script" path="res://scripts/boot/original_intro_sparkle_star.gd" id="5_sparkle"]
+[ext_resource type="Script" path="res://scripts/boot/original_intro_ring_logo.gd" id="6_rings"]
+
+[node name="OriginalIntro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_intro")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="PhaseLabel" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 80.0
+offset_right = -24.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_label")
+
+[node name="BackgroundGraphic" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_filter = 1
+
+[node name="OverlayGraphic" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+texture_filter = 1
+
+[node name="DelayedGraphic" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_filter = 1
+
+[node name="RingLogo" type="Control" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 72.0
+mouse_filter = 2
+script = ExtResource("6_rings")
+
+[node name="Scroller" type="Control" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 192.0
+offset_right = 320.0
+offset_bottom = 200.0
+script = ExtResource("3_scroller")
+
+[node name="TwinkleStar" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_twinkle")
+
+[node name="SparkleStar" type="Control" parent="."]
+visible = false
+clip_contents = true
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 200.0
+mouse_filter = 2
+script = ExtResource("5_sparkle")
+
+[node name="Stage2Timer" type="Timer" parent="."]
+one_shot = true
+
+[node name="OverlayRevealTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="OverlayCycleTimer" type="Timer" parent="."]
+
+[node name="DelayedCycleTimer" type="Timer" parent="."]
+
+[node name="AutoAdvanceTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="RevealGraphic" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+texture_filter = 1
+
+[node name="RevealStepTimer" type="Timer" parent="."]

@@ -1,0 +1,855 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set quest_item_state.amounts {"crystal_shard": 1, "dragon_claw": 1, "glass_flute": 1, "blasrohr": 1, "elbenbogen": 1, "eichendolch": 1}
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 200
+shot 0001_eingang
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 11
+set dungeon_runtime_state.col 5
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0002_feld11_5
+key E
+wait 70
+shot 0003_E
+key Up
+wait 70
+shot 0004_Up
+key Left
+wait 70
+shot 0005_Left
+key Up
+wait 70
+shot 0006_Up
+key Right
+wait 70
+shot 0007_Right
+key Up
+wait 70
+shot 0008_Up
+key S
+wait 70
+shot 0009_S
+key K
+wait 70
+shot 0010_K
+key J
+wait 70
+shot 0011_J
+key Z
+wait 60
+shot 0012_Z
+key A
+wait 60
+shot 0013_A
+key J
+wait 60
+shot 0014_J
+key J
+wait 60
+shot 0015_J
+key A
+wait 60
+shot 0016_A
+key A
+wait 60
+shot 0017_A
+key W
+wait 60
+shot 0018_W
+key F
+wait 60
+shot 0019_F
+key A
+wait 60
+shot 0020_A
+key R
+wait 60
+shot 0021_R
+key C
+wait 60
+shot 0022_C
+key A
+wait 60
+shot 0023_A
+key B
+wait 30
+shot 0024_B
+key K
+wait 3
+key R
+wait 3
+key A
+wait 3
+key L
+wait 3
+key Enter
+wait 300
+shot 0025_KRAL
+key A
+wait 60
+key Right
+wait 30
+key A
+wait 30
+key Left
+wait 30
+shot 0026_zufall
+key Left
+wait 12
+key Right
+wait 30
+key Right
+wait 12
+key A
+wait 12
+shot 0027_zufall
+key A
+wait 12
+key A
+wait 12
+key Left
+wait 60
+key Up
+wait 60
+shot 0028_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 9
+set dungeon_runtime_state.col 4
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0029_feld9_4
+key E
+wait 70
+shot 0030_E
+key Up
+wait 70
+shot 0031_Up
+key Left
+wait 70
+shot 0032_Left
+key Up
+wait 70
+shot 0033_Up
+key Right
+wait 70
+shot 0034_Right
+key Up
+wait 70
+shot 0035_Up
+key S
+wait 70
+shot 0036_S
+key K
+wait 70
+shot 0037_K
+key J
+wait 70
+shot 0038_J
+key Z
+wait 60
+shot 0039_Z
+key J
+wait 60
+shot 0040_J
+key J
+wait 60
+shot 0041_J
+key J
+wait 60
+shot 0042_J
+key A
+wait 60
+shot 0043_A
+key A
+wait 60
+shot 0044_A
+key W
+wait 60
+shot 0045_W
+key F
+wait 60
+shot 0046_F
+key A
+wait 60
+shot 0047_A
+key R
+wait 60
+shot 0048_R
+key C
+wait 60
+shot 0049_C
+key A
+wait 60
+shot 0050_A
+key B
+wait 30
+shot 0051_B
+key K
+wait 3
+key R
+wait 3
+key I
+wait 3
+key S
+wait 3
+key Enter
+wait 300
+shot 0052_KRIS
+key Down
+wait 30
+key Down
+wait 30
+key Down
+wait 12
+key Right
+wait 12
+shot 0053_zufall
+key A
+wait 12
+key Down
+wait 30
+key Down
+wait 12
+key A
+wait 30
+shot 0054_zufall
+key Up
+wait 60
+key Right
+wait 60
+key Down
+wait 30
+key Space
+wait 12
+shot 0055_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 11
+set dungeon_runtime_state.col 1
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0056_feld11_1
+key E
+wait 70
+shot 0057_E
+key Up
+wait 70
+shot 0058_Up
+key Left
+wait 70
+shot 0059_Left
+key Up
+wait 70
+shot 0060_Up
+key Right
+wait 70
+shot 0061_Right
+key Up
+wait 70
+shot 0062_Up
+key S
+wait 70
+shot 0063_S
+key K
+wait 70
+shot 0064_K
+key J
+wait 70
+shot 0065_J
+key Z
+wait 60
+shot 0066_Z
+key N
+wait 60
+shot 0067_N
+key J
+wait 60
+shot 0068_J
+key J
+wait 60
+shot 0069_J
+key A
+wait 60
+shot 0070_A
+key A
+wait 60
+shot 0071_A
+key W
+wait 60
+shot 0072_W
+key F
+wait 60
+shot 0073_F
+key A
+wait 60
+shot 0074_A
+key R
+wait 60
+shot 0075_R
+key C
+wait 60
+shot 0076_C
+key A
+wait 60
+shot 0077_A
+key B
+wait 30
+shot 0078_B
+key F
+wait 3
+key L
+wait 3
+key O
+wait 3
+key E
+wait 3
+key Enter
+wait 300
+shot 0079_FLOE
+key Left
+wait 12
+key Space
+wait 60
+key Left
+wait 30
+key Down
+wait 12
+shot 0080_zufall
+key A
+wait 12
+key Left
+wait 60
+key Up
+wait 60
+key Up
+wait 12
+shot 0081_zufall
+key Down
+wait 30
+key Up
+wait 60
+key Space
+wait 30
+key A
+wait 30
+shot 0082_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 1
+set dungeon_runtime_state.col 10
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0083_feld1_10
+key E
+wait 70
+shot 0084_E
+key Up
+wait 70
+shot 0085_Up
+key Left
+wait 70
+shot 0086_Left
+key Up
+wait 70
+shot 0087_Up
+key Right
+wait 70
+shot 0088_Right
+key Up
+wait 70
+shot 0089_Up
+key S
+wait 70
+shot 0090_S
+key K
+wait 70
+shot 0091_K
+key J
+wait 70
+shot 0092_J
+key Z
+wait 60
+shot 0093_Z
+key N
+wait 60
+shot 0094_N
+key J
+wait 60
+shot 0095_J
+key J
+wait 60
+shot 0096_J
+key A
+wait 60
+shot 0097_A
+key A
+wait 60
+shot 0098_A
+key W
+wait 60
+shot 0099_W
+key F
+wait 60
+shot 0100_F
+key A
+wait 60
+shot 0101_A
+key R
+wait 60
+shot 0102_R
+key C
+wait 60
+shot 0103_C
+key A
+wait 60
+shot 0104_A
+key B
+wait 30
+shot 0105_B
+key K
+wait 3
+key R
+wait 3
+key A
+wait 3
+key L
+wait 3
+key Enter
+wait 300
+shot 0106_KRAL
+key Up
+wait 30
+key Right
+wait 30
+key Down
+wait 30
+key Space
+wait 60
+shot 0107_zufall
+key Up
+wait 30
+key Right
+wait 12
+key Up
+wait 12
+key A
+wait 60
+shot 0108_zufall
+key Down
+wait 30
+key A
+wait 30
+key A
+wait 60
+key Left
+wait 30
+shot 0109_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 5
+set dungeon_runtime_state.col 10
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0110_feld5_10
+key E
+wait 70
+shot 0111_E
+key Up
+wait 70
+shot 0112_Up
+key Left
+wait 70
+shot 0113_Left
+key Up
+wait 70
+shot 0114_Up
+key Right
+wait 70
+shot 0115_Right
+key Up
+wait 70
+shot 0116_Up
+key S
+wait 70
+shot 0117_S
+key K
+wait 70
+shot 0118_K
+key J
+wait 70
+shot 0119_J
+key Z
+wait 60
+shot 0120_Z
+key K
+wait 60
+shot 0121_K
+key J
+wait 60
+shot 0122_J
+key J
+wait 60
+shot 0123_J
+key A
+wait 60
+shot 0124_A
+key A
+wait 60
+shot 0125_A
+key W
+wait 60
+shot 0126_W
+key F
+wait 60
+shot 0127_F
+key A
+wait 60
+shot 0128_A
+key R
+wait 60
+shot 0129_R
+key C
+wait 60
+shot 0130_C
+key A
+wait 60
+shot 0131_A
+key B
+wait 30
+shot 0132_B
+key F
+wait 3
+key L
+wait 3
+key O
+wait 3
+key E
+wait 3
+key Enter
+wait 300
+shot 0133_FLOE
+key Right
+wait 60
+key A
+wait 60
+key Up
+wait 60
+key Down
+wait 12
+shot 0134_zufall
+key A
+wait 12
+key Left
+wait 60
+key Space
+wait 30
+key Up
+wait 30
+shot 0135_zufall
+key Right
+wait 30
+key Up
+wait 12
+key A
+wait 12
+key Down
+wait 60
+shot 0136_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set dungeon_runtime_state.level_index 4
+set dungeon_runtime_state.row 7
+set dungeon_runtime_state.col 8
+set dungeon_runtime_state.light_source 1
+set dungeon_runtime_state.light_remaining 90
+set character.equipped_armor_id 6
+place 12 res://scenes/dungeon3d/schatzhoehle.tscn 0 0
+wait 120
+shot 0137_feld7_8
+key E
+wait 70
+shot 0138_E
+key Up
+wait 70
+shot 0139_Up
+key Left
+wait 70
+shot 0140_Left
+key Up
+wait 70
+shot 0141_Up
+key Right
+wait 70
+shot 0142_Right
+key Up
+wait 70
+shot 0143_Up
+key S
+wait 70
+shot 0144_S
+key K
+wait 70
+shot 0145_K
+key J
+wait 70
+shot 0146_J
+key Z
+wait 60
+shot 0147_Z
+key O
+wait 60
+shot 0148_O
+key J
+wait 60
+shot 0149_J
+key J
+wait 60
+shot 0150_J
+key A
+wait 60
+shot 0151_A
+key A
+wait 60
+shot 0152_A
+key W
+wait 60
+shot 0153_W
+key F
+wait 60
+shot 0154_F
+key A
+wait 60
+shot 0155_A
+key R
+wait 60
+shot 0156_R
+key C
+wait 60
+shot 0157_C
+key A
+wait 60
+shot 0158_A
+key B
+wait 30
+shot 0159_B
+key A
+wait 3
+key B
+wait 3
+key C
+wait 3
+key D
+wait 3
+key Enter
+wait 300
+shot 0160_ABCD
+key K
+wait 60
+key Right
+wait 12
+key K
+wait 12
+key Up
+wait 12
+shot 0161_zufall
+key Left
+wait 60
+key Down
+wait 12
+key Left
+wait 12
+key Space
+wait 60
+shot 0162_zufall
+key Right
+wait 12
+key Up
+wait 60
+key A
+wait 60
+key Down
+wait 12
+shot 0163_zufall
+wait 60
+shot ende
+save 1

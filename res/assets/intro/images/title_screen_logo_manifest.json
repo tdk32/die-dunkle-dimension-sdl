@@ -1,0 +1,31 @@
+{
+  "converter": {
+    "name": "extract_title_screen.py",
+    "version": "1.0.0"
+  },
+  "created_at_utc": "2026-07-21T22:20:24+00:00",
+  "palette_profile": "dschwen",
+  "cyan_color_index": 3,
+  "sources": {
+    "source/full/ddd.dmsk.prg": {
+      "sha256": "4c9b46a8c7d00fe753dd38d3ab8e07a9c4fd169a639b88a4eb2fdffa07fa5537"
+    },
+    "source/full/ddd.dcod.prg": {
+      "sha256": "1bc259ac24bd0f7c5085a7554da42942fe714d113b23303b7b768ca2385753ee"
+    },
+    "reverse-engineering-dschwen/res/palette.json": {
+      "sha256": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+    }
+  },
+  "dimensions": {
+    "columns": 40,
+    "rows": 25,
+    "width_px": 320,
+    "height_px": 200
+  },
+  "reconstruction_rules": "Screen RAM is read from ddd.dmsk.prg payload. Character bitmaps are read from ddd.dcod.prg payload, where character 5 is located at offset 0 (each character is 8 bytes). Characters are drawn using the standard C64 cyan color from dschwen palette.",
+  "generated_files": [
+    "title_screen_logo.png",
+    "title_screen_logo_manifest.json"
+  ]
+}

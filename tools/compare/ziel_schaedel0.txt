@@ -1,0 +1,391 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set quest_item_state.amounts {"crystal_shard": 1, "dragon_claw": 1, "glass_flute": 1, "blasrohr": 1, "elbenbogen": 1, "eichendolch": 1}
+place 16 res://scenes/locations/skull_keep.tscn 17 36
+wait 60
+shot 0001_start
+key Z
+wait 300
+shot 0002_Z
+key J
+wait 300
+shot 0003_J
+key Up
+wait 60
+shot 0004_Up
+key Up
+wait 60
+shot 0005_Up
+key K
+wait 60
+shot 0006_K
+key Up
+wait 60
+shot 0007_Up
+key R
+wait 60
+shot 0008_R
+key I
+wait 60
+shot 0009_I
+key Space
+wait 60
+shot 0010_Space
+key W
+wait 60
+shot 0011_W
+key F
+wait 60
+shot 0012_F
+key X
+wait 60
+shot 0013_X
+key Up
+wait 30
+key Down
+wait 12
+key Left
+wait 60
+key Up
+wait 30
+shot 0014_zufall
+key A
+wait 60
+shot 0015_A
+key Up
+wait 60
+shot 0016_Up
+key Z
+wait 60
+shot 0017_Z
+key Up
+wait 60
+shot 0018_Up
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 60
+key Up
+wait 12
+key Up
+wait 30
+key Right
+wait 12
+shot 0019_zufall
+key A
+wait 60
+shot 0020_A
+key Left
+wait 60
+shot 0021_Left
+key Z
+wait 60
+shot 0022_Z
+key Down
+wait 60
+shot 0023_Down
+set character.vitality 300
+set character.astral_energy 90
+key Down
+wait 12
+key Up
+wait 12
+key Up
+wait 12
+key Left
+wait 12
+shot 0024_zufall
+key A
+wait 60
+shot 0025_A
+key Right
+wait 60
+shot 0026_Right
+key Z
+wait 60
+shot 0027_Z
+key Left
+wait 60
+shot 0028_Left
+set character.vitality 300
+set character.astral_energy 90
+key Down
+wait 60
+key Up
+wait 60
+key Right
+wait 60
+key Left
+wait 60
+shot 0029_zufall
+key A
+wait 60
+shot 0030_A
+key Up
+wait 60
+shot 0031_Up
+key Z
+wait 60
+shot 0032_Z
+key Left
+wait 60
+shot 0033_Left
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 12
+key Down
+wait 30
+key Up
+wait 30
+key Up
+wait 60
+shot 0034_zufall
+key A
+wait 60
+shot 0035_A
+key Up
+wait 60
+shot 0036_Up
+key Z
+wait 60
+shot 0037_Z
+key Left
+wait 60
+shot 0038_Left
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 60
+key Up
+wait 12
+key Up
+wait 30
+key Down
+wait 12
+shot 0039_zufall
+key A
+wait 60
+shot 0040_A
+key Right
+wait 60
+shot 0041_Right
+key Z
+wait 60
+shot 0042_Z
+key Down
+wait 60
+shot 0043_Down
+set character.vitality 300
+set character.astral_energy 90
+key Right
+wait 30
+key Up
+wait 12
+key Right
+wait 60
+key Up
+wait 60
+shot 0044_zufall
+key A
+wait 60
+shot 0045_A
+key Up
+wait 60
+shot 0046_Up
+key Z
+wait 60
+shot 0047_Z
+key Up
+wait 60
+shot 0048_Up
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 30
+key Up
+wait 30
+key Down
+wait 30
+key Up
+wait 30
+shot 0049_zufall
+key A
+wait 60
+shot 0050_A
+key Left
+wait 60
+shot 0051_Left
+key Z
+wait 60
+shot 0052_Z
+key Down
+wait 60
+shot 0053_Down
+set character.vitality 300
+set character.astral_energy 90
+key Down
+wait 60
+key Up
+wait 12
+key Left
+wait 60
+key Up
+wait 60
+shot 0054_zufall
+key A
+wait 60
+shot 0055_A
+key Up
+wait 60
+shot 0056_Up
+key Z
+wait 60
+shot 0057_Z
+key Down
+wait 60
+shot 0058_Down
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 12
+key Up
+wait 60
+key Left
+wait 30
+key Left
+wait 12
+shot 0059_zufall
+key A
+wait 60
+shot 0060_A
+key Left
+wait 60
+shot 0061_Left
+key Z
+wait 60
+shot 0062_Z
+key Up
+wait 60
+shot 0063_Up
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 12
+key Right
+wait 30
+key Up
+wait 60
+key Right
+wait 12
+shot 0064_zufall
+key A
+wait 60
+shot 0065_A
+key Up
+wait 60
+shot 0066_Up
+key Z
+wait 60
+shot 0067_Z
+key Left
+wait 60
+shot 0068_Left
+set character.vitality 300
+set character.astral_energy 90
+key Up
+wait 30
+key Up
+wait 30
+key Up
+wait 60
+key Right
+wait 60
+shot 0069_zufall
+key A
+wait 60
+shot 0070_A
+key Down
+wait 60
+shot 0071_Down
+key Z
+wait 60
+shot 0072_Z
+key Right
+wait 60
+shot 0073_Right
+set character.vitality 300
+set character.astral_energy 90
+key Right
+wait 60
+key Up
+wait 60
+key Right
+wait 12
+key Left
+wait 60
+shot 0074_zufall
+key A
+wait 60
+shot 0075_A
+key Down
+wait 60
+shot 0076_Down
+key Z
+wait 60
+shot 0077_Z
+key Up
+wait 60
+shot 0078_Up
+set character.vitality 300
+set character.astral_energy 90
+key Right
+wait 12
+key Left
+wait 12
+key Up
+wait 60
+key Up
+wait 12
+shot 0079_zufall
+key A
+wait 60
+shot 0080_A
+key Right
+wait 60
+shot 0081_Right
+key Z
+wait 60
+shot 0082_Z
+key Down
+wait 60
+shot 0083_Down
+set character.vitality 300
+set character.astral_energy 90
+wait 60
+shot ende
+save 1

@@ -1,0 +1,645 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set travel_state.mode 1
+fight {"enemy_original_id": 28, "enemy_name": "ZOMBIE", "enemy_count": 4, "terrain_id": 8, "world_position": {"x": 65, "y": 68}, "player_level": 5, "travel_mode": 1, "world_monster_index": 28}
+wait 120
+shot 0001_ZOMBIE
+key W
+wait 60
+shot 0002_W
+key H
+wait 60
+shot 0003_H
+set character.astral_energy 90
+key Z
+wait 40
+shot 0004_Z
+key C
+wait 40
+shot 0005_C
+key Right
+wait 90
+shot 0006_Right
+key Up
+wait 90
+shot 0007_Up
+key A
+wait 90
+shot 0008_A
+key Up
+wait 90
+shot 0009_Up
+key Up
+wait 30
+key Right
+wait 12
+key Down
+wait 30
+key Right
+wait 60
+shot 0010_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0011_Z
+key B
+wait 40
+shot 0012_B
+key Right
+wait 90
+shot 0013_Right
+key Enter
+wait 90
+shot 0014_Enter
+key A
+wait 90
+shot 0015_A
+key Down
+wait 90
+shot 0016_Down
+key Right
+wait 12
+key Right
+wait 12
+key Up
+wait 12
+key Left
+wait 30
+shot 0017_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0018_Z
+key P
+wait 40
+shot 0019_P
+key Left
+wait 90
+shot 0020_Left
+key Enter
+wait 90
+shot 0021_Enter
+key A
+wait 90
+shot 0022_A
+key Left
+wait 90
+shot 0023_Left
+key Right
+wait 30
+key Up
+wait 12
+key Left
+wait 60
+key Up
+wait 12
+shot 0024_zufall
+key A
+wait 12
+key A
+wait 60
+key Down
+wait 12
+key A
+wait 30
+shot 0025_zufall
+key Right
+wait 12
+key Up
+wait 12
+key A
+wait 30
+key A
+wait 12
+shot 0026_zufall
+key Down
+wait 12
+key A
+wait 30
+key Down
+wait 30
+key Space
+wait 60
+shot 0027_zufall
+key A
+wait 12
+key Up
+wait 30
+key Down
+wait 30
+key Up
+wait 60
+shot 0028_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set travel_state.mode 1
+fight {"enemy_original_id": 29, "enemy_name": "SKELETT", "enemy_count": 1, "terrain_id": 9, "world_position": {"x": 65, "y": 68}, "player_level": 5, "travel_mode": 1, "world_monster_index": 29}
+wait 120
+shot 0029_SKELETT
+key W
+wait 60
+shot 0030_W
+key K
+wait 60
+shot 0031_K
+set character.astral_energy 90
+key Z
+wait 40
+shot 0032_Z
+key J
+wait 40
+shot 0033_J
+key Left
+wait 90
+shot 0034_Left
+key Enter
+wait 90
+shot 0035_Enter
+key A
+wait 90
+shot 0036_A
+key Right
+wait 90
+shot 0037_Right
+key Left
+wait 60
+key Left
+wait 60
+key Left
+wait 12
+key Right
+wait 12
+shot 0038_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0039_Z
+key K
+wait 40
+shot 0040_K
+key Down
+wait 90
+shot 0041_Down
+key Enter
+wait 90
+shot 0042_Enter
+key A
+wait 90
+shot 0043_A
+key Left
+wait 90
+shot 0044_Left
+key Down
+wait 60
+key Up
+wait 12
+key Right
+wait 60
+key Right
+wait 60
+shot 0045_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0046_Z
+key B
+wait 40
+shot 0047_B
+key Right
+wait 90
+shot 0048_Right
+key Enter
+wait 90
+shot 0049_Enter
+key A
+wait 90
+shot 0050_A
+key Up
+wait 90
+shot 0051_Up
+key Up
+wait 12
+key Down
+wait 30
+key Up
+wait 60
+key Right
+wait 60
+shot 0052_zufall
+key Left
+wait 60
+key A
+wait 60
+key A
+wait 60
+key A
+wait 12
+shot 0053_zufall
+key Right
+wait 12
+key A
+wait 60
+key Right
+wait 60
+key Space
+wait 12
+shot 0054_zufall
+key Down
+wait 60
+key Left
+wait 12
+key Left
+wait 12
+key A
+wait 12
+shot 0055_zufall
+key Down
+wait 12
+key Space
+wait 30
+key A
+wait 60
+key Up
+wait 30
+shot 0056_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set travel_state.mode 1
+fight {"enemy_original_id": 30, "enemy_name": "VAMPIR", "enemy_count": 2, "terrain_id": 6, "world_position": {"x": 65, "y": 68}, "player_level": 5, "travel_mode": 1, "world_monster_index": 30}
+wait 120
+shot 0057_VAMPIR
+key W
+wait 60
+shot 0058_W
+key C
+wait 60
+shot 0059_C
+set character.astral_energy 90
+key Z
+wait 40
+shot 0060_Z
+key K
+wait 40
+shot 0061_K
+key Up
+wait 90
+shot 0062_Up
+key Enter
+wait 90
+shot 0063_Enter
+key A
+wait 90
+shot 0064_A
+key Up
+wait 90
+shot 0065_Up
+key Right
+wait 60
+key Up
+wait 12
+key Right
+wait 60
+key Right
+wait 30
+shot 0066_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0067_Z
+key C
+wait 40
+shot 0068_C
+key Up
+wait 90
+shot 0069_Up
+key Up
+wait 90
+shot 0070_Up
+key A
+wait 90
+shot 0071_A
+key Right
+wait 90
+shot 0072_Right
+key Down
+wait 30
+key Right
+wait 60
+key Up
+wait 12
+key Right
+wait 12
+shot 0073_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0074_Z
+key E
+wait 40
+shot 0075_E
+key Up
+wait 90
+shot 0076_Up
+key Enter
+wait 90
+shot 0077_Enter
+key A
+wait 90
+shot 0078_A
+key Up
+wait 90
+shot 0079_Up
+key Up
+wait 60
+key Up
+wait 12
+key Down
+wait 12
+key Down
+wait 30
+shot 0080_zufall
+key Up
+wait 30
+key A
+wait 60
+key Right
+wait 30
+key A
+wait 60
+shot 0081_zufall
+key Left
+wait 12
+key Down
+wait 60
+key A
+wait 60
+key Left
+wait 60
+shot 0082_zufall
+key Space
+wait 12
+key Up
+wait 60
+key A
+wait 60
+key Right
+wait 30
+shot 0083_zufall
+key A
+wait 30
+key Up
+wait 60
+key Up
+wait 12
+key Up
+wait 12
+shot 0084_zufall
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set travel_state.mode 1
+fight {"enemy_original_id": 31, "enemy_name": "GHOUL", "enemy_count": 5, "terrain_id": 3, "world_position": {"x": 65, "y": 68}, "player_level": 5, "travel_mode": 1, "world_monster_index": 31}
+wait 120
+shot 0085_GHOUL
+key W
+wait 60
+shot 0086_W
+key N
+wait 60
+shot 0087_N
+set character.astral_energy 90
+key Z
+wait 40
+shot 0088_Z
+key J
+wait 40
+shot 0089_J
+key Left
+wait 90
+shot 0090_Left
+key Up
+wait 90
+shot 0091_Up
+key A
+wait 90
+shot 0092_A
+key Down
+wait 90
+shot 0093_Down
+key Right
+wait 60
+key Up
+wait 30
+key Left
+wait 60
+key Right
+wait 30
+shot 0094_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0095_Z
+key F
+wait 40
+shot 0096_F
+key Down
+wait 90
+shot 0097_Down
+key J
+wait 90
+shot 0098_J
+key A
+wait 90
+shot 0099_A
+key Left
+wait 90
+shot 0100_Left
+key Down
+wait 60
+key Right
+wait 30
+key Right
+wait 30
+key Left
+wait 60
+shot 0101_zufall
+set character.astral_energy 90
+key Z
+wait 40
+shot 0102_Z
+key K
+wait 40
+shot 0103_K
+key Left
+wait 90
+shot 0104_Left
+key Enter
+wait 90
+shot 0105_Enter
+key A
+wait 90
+shot 0106_A
+key Up
+wait 90
+shot 0107_Up
+key Left
+wait 60
+key Up
+wait 12
+key Left
+wait 60
+key Right
+wait 12
+shot 0108_zufall
+key Left
+wait 30
+key A
+wait 30
+key A
+wait 12
+key Space
+wait 30
+shot 0109_zufall
+key Up
+wait 60
+key Up
+wait 30
+key Up
+wait 30
+key Left
+wait 12
+shot 0110_zufall
+key A
+wait 12
+key Up
+wait 12
+key Space
+wait 60
+key Left
+wait 30
+shot 0111_zufall
+key Space
+wait 60
+key A
+wait 30
+key Down
+wait 60
+key Down
+wait 60
+shot 0112_zufall
+wait 60
+shot ende
+save 1

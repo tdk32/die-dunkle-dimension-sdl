@@ -1,0 +1,64 @@
+{
+  "converter": {
+    "name": "extract_start_menu_screen.py",
+    "version": "1.1.0"
+  },
+  "created_at_utc": "2026-08-25T16:42:12+00:00",
+  "palette_profile": "dschwen",
+  "sources": {
+    "source/full/ddd.chrb.prg": {
+      "sha256": "1dc54e5a7780e373b9bc572b2d56be68ed89facc32b8da7b61fd6166dc7a07a3",
+      "role": "rendered charset (animated range $41-$48 from the live capture)"
+    },
+    "reverse-engineering-dschwen/res/palette.json": {
+      "sha256": "43f41eb760cb26f64a1fd02b703864d3e9a7120af39a5080d158fccd0eed3a88"
+    },
+    "docs/assets/start_menu/screen_ram_g64.json": {
+      "sha256": "4d38ad968930f15d432201b4887abe968f304dd49cf3b82a4b27f1fed81aa442",
+      "role": "rendered screen (G64, Abweichung Nr. 186)"
+    },
+    "docs/assets/start_menu/color_ram_g64.json": {
+      "sha256": "dd94148a87e8892d50da9826c8ef31334f5376af90aeb5c4540ac9b1b8fbf46f",
+      "role": "rendered colours (G64)"
+    },
+    "docs/assets/start_menu/charset_0800_g64.json": {
+      "sha256": "f43936bd3d6f6d07525b9927be383026e6774b843bd1b4a28fe050029ef6707c",
+      "role": "animated range $41-$48"
+    },
+    "docs/assets/start_menu/screen_ram.json": {
+      "sha256": "e65d13f0880beead1ae005a2e84a721bf217a6077fd536a7455625cff8bdeb26",
+      "role": "Referenzauflage, Gegenprobe"
+    },
+    "docs/assets/start_menu/color_ram.json": {
+      "sha256": "a2b059da016bf33b99511142c70230e0540adfa4adc8e0848758bf0740478c75",
+      "role": "Referenzauflage, Gegenprobe"
+    },
+    "docs/assets/start_menu/charset_0800.json": {
+      "sha256": "6b0914b7f6c6ecc9660412f4133d55671a0ee63344689d0e742958981dece0dc",
+      "role": "Referenzauflage, Beleg fuer $FA-$FF"
+    }
+  },
+  "dimensions": {
+    "columns": 40,
+    "rows": 25,
+    "width_px": 320,
+    "height_px": 200
+  },
+  "cursor": {
+    "screencode": 71,
+    "cell_col": 30,
+    "cell_row": 21,
+    "pixel_x": 240,
+    "pixel_y": 168,
+    "color_index": 1,
+    "animation_frame_count": 8,
+    "animation_frame_duration_seconds": 0.2,
+    "animation_source": "docs/water_animation_original_analysis.md (identische Custom-IRQ-Routine, live per Watchpoint auf $0A38 bestaetigt, siehe docs/assets/start_menu/start_menu_screen_state.json)",
+    "animation_algorithm": "8-Byte-Zeilenarray pro Schritt um 1 nach rechts rotiert (neue Zeile0 = alte Zeile7)"
+  },
+  "generated_files": [
+    "start_menu_background.png",
+    "start_menu_cursor.png",
+    "start_menu_manifest.json"
+  ]
+}

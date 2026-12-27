@@ -1,0 +1,37 @@
+{
+  "_comment": "Originalbefund (docs/combat_loot_analysis.md Abschnitt 0/9): Kampfbeute besteht ausschliesslich aus Gold, gegnerspezifisch NICHT nach Einzelgegner, sondern nach Kategorie (0=Tier, 1=Monster) des ERSTEN Gegnerslots gestaffelt (DDD-Quellcode.bas Z. 70: PEEK(50900+M(0))). Deshalb genau zwei generische Tabellen (nicht 38 identische Eintraege je Gegner). item_rolls bleibt fuer beide Tabellen leer -- kein Original-Itemdrop nach Kampf belegt (Abschnitt 0). Testtabellen mit befuellten item_rolls liegen unter tests/fixtures/, nicht hier.",
+  "tables": [
+    {
+      "id": "loot_table_monster_default",
+      "enemy_id": -1,
+      "category": 1,
+      "encounter_type": "random",
+      "gold_rule": {
+        "type": "level_group_formula",
+        "eligible": true
+      },
+      "item_rolls": [],
+      "maximum_drops": 0,
+      "allow_duplicates": false,
+      "applies_on_victory_only": true,
+      "source_reference": "DDD-Quellcode.bas Z. 70 (PEEK(50900+M(0)) != 0 -> Gold wird gewuerfelt)",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "loot_table_animal_default",
+      "enemy_id": -1,
+      "category": 0,
+      "encounter_type": "random",
+      "gold_rule": {
+        "type": "none",
+        "eligible": false
+      },
+      "item_rolls": [],
+      "maximum_drops": 0,
+      "allow_duplicates": false,
+      "applies_on_victory_only": true,
+      "source_reference": "DDD-Quellcode.bas Z. 70 (PEEK(50900+M(0)) == 0 -> G bleibt 0); manuals/manual.md Z. 2981 (\"Tiere besitzen nichts.\")",
+      "confidence": "confirmed"
+    }
+  ]
+}

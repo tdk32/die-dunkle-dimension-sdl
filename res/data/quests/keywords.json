@@ -1,0 +1,4956 @@
+{
+  "keywords": [
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_abko",
+      "input_text": "ABKO",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ABKO",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=12ANDN$=\"ABKO\"ANDPEEK(49358)=.GOTO1115"
+        },
+        {
+          "line": 434,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=14ANDN$=\"ABKO\"ANDPEEK(49358)=.GOTO1154"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_ackb",
+      "input_text": "ACKB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ACKB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"ACKB\"GOTO3036"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_adep",
+      "input_text": "ADEP",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ADEP",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=6ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=16ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=11ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=9ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 425,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"ADEP\"GOTO3010"
+        },
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=9ANDN$=\"ADEP\"GOTO3010"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_alra",
+      "input_text": "ALRA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ALRA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 439,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"ALRA\"GOTO3050"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_arsc",
+      "input_text": "ARSC",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ARSC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO458"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO499"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_atta",
+      "input_text": "ATTA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ATTA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"ATTA\"GOTO1084"
+        },
+        {
+          "line": 417,
+          "path": "G64/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"ANGR\"GOTO1084 -- die spaetere Auflage; der Port nimmt dieses Wort an (Abweichung Nr. 171)"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_bann",
+      "input_text": "BANN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BANN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=6ANDN$=\"BANN\"GOTO2400"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_bard",
+      "input_text": "BARD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BARD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 434,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=16ANDN$=\"BARD\"GOTO2200"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_baye",
+      "input_text": "BAYE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BAYE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=6ANDN$=\"BAYE\"GOTO1300"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_berg",
+      "input_text": "BERG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BERG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=6ANDN$=\"BERG\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_beru",
+      "input_text": "BERU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BERU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"BERU\"GOTO456"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 410,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        },
+        {
+          "line": 414,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"BERU\"GOTO860"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_beso",
+      "input_text": "BESO",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BESO",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=13ANDN$=\"BESO\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_bett",
+      "input_text": "BETT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BETT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=7ANDN$=\"BETT\"ANDPEEK(49350)=.GOTO1120"
+        },
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=7ANDN$=\"BETT\"THENPRINT\"LER\\n\":GOSUB800:GOTO1125"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_biej",
+      "input_text": "BIEJ",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BIEJ",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 2016,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$<>\"BIEJ\"THENPRINT\"UNMÖGLICH, MEINE{13}\":SYS5681:PRINT\"MÄNNER HABEN DA{13} -- BIEJ ist die verlangte Koordinatenantwort der MUBR-Aufgabe des Koenigs"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_blas",
+      "input_text": "BLAS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BLAS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 449,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=3ANDN$=\"BLAS\"GOTO2200"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_blut",
+      "input_text": "BLUT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BLUT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 435,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9THENIFN$=\"SCHW\"ORN$=\"KNOB\"ORN$=\"GINS\"ORN$=\"BLUT\"GOTO3040"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_body",
+      "input_text": "BODY",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BODY",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=8ANDN$=\"BODY\"GOTO1150"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_boes",
+      "input_text": "BOES",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BOES",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"BOES\"GOTO470"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"GLEI\"ORN$=\"BOES\"GOTO3130"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEIC\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 432,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=1ANDN$=\"BOES\"GOTO2820"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"BOES\"GOTO2890"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"BOES\"GOTO2810"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_bomb",
+      "input_text": "BOMB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BOMB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=9ANDN$=\"BOMB\"GOTO2700"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_burg",
+      "input_text": "BURG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "BURG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 402,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=1ANDN$=\"BURG\"GOTO1001"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=2ANDN$=\"BURG\"GOTO1020"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_cama",
+      "input_text": "CAMA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "CAMA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"CAMA\"GOTO3035"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_char",
+      "input_text": "CHAR",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "CHAR",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=6ANDN$=\"CHAR\"GOTO1104"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_crou",
+      "input_text": "CROU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "CROU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 419,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8ANDN$=\"CROU\"GOTO4000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_denk",
+      "input_text": "DENK",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DENK",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 419,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=8ANDN$=\"DENK\"GOTO1300"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_dieb",
+      "input_text": "DIEB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DIEB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=6ANDN$=\"DIEB\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_dien",
+      "input_text": "DIEN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DIEN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 443,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.5ANDN$=\"DIEN\"GOTO860 -- die Referenzauflage; sie springt in den BERUF-Block und zeigt \"DIENF?\""
+        },
+        {
+          "line": 443,
+          "path": "G64/ddd.twnj.prg",
+          "statement": "IFH=8.5ANDN$=\"DIEN\"THENPRINT\"ER{13}\":GOTO1220 -- die spaetere Auflage; der Port nimmt diesen Weg (Abweichung Nr. 173.2)"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_dolc",
+      "input_text": "DOLC",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DOLC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 5340,
+          "path": "source/full/ddd.twnp.prg",
+          "statement": "IFN$=\"DOLC\"ORN$=\"EICH\"GOTO5370"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_domi",
+      "input_text": "DOMI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DOMI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 441,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=14ANDN$=\"DOMI\"GOTO1072"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_donn",
+      "input_text": "DONN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DONN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 429,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=16ANDN$=\"DONN\"GOTO3020"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=2ANDN$=\"DONN\"GOTO2000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_drac",
+      "input_text": "DRAC",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DRAC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 5340,
+          "path": "source/full/ddd.twnm.prg",
+          "statement": "IFN$=\"DRAC\"ORN$=\"KRAL\"GOTO5400"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_drui",
+      "input_text": "DRUI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "DRUI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"DRUI\"GOTO460"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10ANDN$=\"DRUI\"GOTO3100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_eich",
+      "input_text": "EICH",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "EICH",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 442,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.5ANDN$=\"EICH\"ANDPEEK(49349)=.GOTO1210"
+        },
+        {
+          "line": 5340,
+          "path": "source/full/ddd.twnp.prg",
+          "statement": "IFN$=\"DOLC\"ORN$=\"EICH\"GOTO5370"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_einh",
+      "input_text": "EINH",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "EINH",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=9ANDN$=\"EINH\"ANDPEEK(49157)=1GOTO1200"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_elbe",
+      "input_text": "ELBE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ELBE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=15ANDN$=\"ELBE\"GOTO1130"
+        },
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=3ANDN$=\"ELBE\"ANDPEEK(49264)=.GOTO1140"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_elit",
+      "input_text": "ELIT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ELIT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 446,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.8ANDN$=\"ELIT\"GOTO1310"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_entg",
+      "input_text": "ENTG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ENTG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"ENTG\"GOTO3020"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=4ANDN$=\"ENTG\"GOTO1032"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=3ANDN$=\"ENTG\"GOTO2100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_erze",
+      "input_text": "ERZE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ERZE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=6ANDN$=\"ERZE\"GOTO1110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_esse",
+      "input_text": "ESSE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ESSE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        },
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=5ANDN$=\"ESSE\"GOTO1040"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_fack",
+      "input_text": "FACK",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FACK",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=6ANDN$=\"FACK\"GOTO1130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_feue",
+      "input_text": "FEUE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FEUE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=9ANDN$=\"FEUE\"GOTO3020"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=4ANDN$=\"FEUE\"GOTO2200"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FEUE\"ORN$=\"FULG\"THENIFPEEK(49359)=.GOTO1030"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=3ANDN$=\"FEUE\"GOTO1110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_fick",
+      "input_text": "FICK",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FICK",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO458"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO499"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_flam",
+      "input_text": "FLAM",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FLAM",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=5ANDN$=\"FLAM\"GOTO2300"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": ["mubrak_beggar_01_floe_success"],
+      "grant_item_ids": ["glass_flute"],
+      "id": "kw_floe",
+      "input_text": "FLOE",
+      "length": 4,
+      "location_ids": ["mubrak"],
+      "normalized_text": "FLOE",
+      "npc_ids": ["mubrak_beggar_01"],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "repeat_block_flag",
+      "required_item_ids": [],
+      "set_flag_ids": ["original_49350_glass_flute_obtained"],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=7ANDN$=\"FLOE\"ANDPEEK(49350)=.GOTO1130"
+        },
+        {
+          "line": 5350,
+          "path": "source/full/ddd.twnm.prg",
+          "statement": "IFN$=\"FLOE\"ORN$=\"GLAS\"GOTO5500"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_frau",
+      "input_text": "FRAU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FRAU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=9ANDN$=\"FRAU\"GOTO1140"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_fulg",
+      "input_text": "FULG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FULG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 444,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.5ANDN$=\"FULG\"GOTO1220"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FEUE\"ORN$=\"FULG\"THENIFPEEK(49359)=.GOTO1030"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_furc",
+      "input_text": "FURC",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "FURC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 409,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=6ANDN$=\"FURC\"GOTO2400"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_geld",
+      "input_text": "GELD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GELD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 438,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.3ANDN$=\"GELD\"GOTO1187"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_geog",
+      "input_text": "GEOG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GEOG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=6ANDN$=\"GEOG\"GOTO1050"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gesu",
+      "input_text": "GESU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GESU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"GESU\"GOTO500"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        },
+        {
+          "line": 421,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"GESU\"THENPRINT\"NDHEIT?\\n\":GOTO840"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gewa",
+      "input_text": "GEWA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GEWA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 425,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=11ANDN$=\"GEWA\"GOTO3020"
+        },
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=8ANDN$=\"GEWA\"GOTO2600"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_ghor",
+      "input_text": "GHOR",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GHOR",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"GHOR\"GOTO3034"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gift",
+      "input_text": "GIFT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GIFT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 438,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"GIFT\"GOTO3044"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=9ANDN$=\"GIFT\"GOTO3020"
+        },
+        {
+          "line": 439,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=14ANDN$=\"GIFT\"GOTO1070"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=3ANDN$=\"GIFT\"GOTO2100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gins",
+      "input_text": "GINS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GINS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 435,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9THENIFN$=\"SCHW\"ORN$=\"KNOB\"ORN$=\"GINS\"ORN$=\"BLUT\"GOTO3040"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_glas",
+      "input_text": "GLAS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GLAS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 5350,
+          "path": "source/full/ddd.twnm.prg",
+          "statement": "IFN$=\"FLOE\"ORN$=\"GLAS\"GOTO5500"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_glei",
+      "input_text": "GLEI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GLEI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"GLEI\"GOTO476"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"GLEI\"ORN$=\"BOES\"GOTO3130"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEIC\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gold",
+      "input_text": "GOLD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GOLD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"GOLD\"GOTO1016"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_gott",
+      "input_text": "GOTT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GOTT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=3ANDN$=\"GOTT\"GOTO1022"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_guru",
+      "input_text": "GURU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "GURU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 410,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=6ANDN$=\"GURU\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_haus",
+      "input_text": "HAUS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HAUS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=9ANDN$=\"HAUS\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_heil",
+      "input_text": "HEIL",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HEIL",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"HEIL\"THENPRINT\"EN\\n\":GOSUB950:GOTO504"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        },
+        {
+          "line": 406,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=4ANDN$=\"HEIL\"GOTO1030"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_held",
+      "input_text": "HELD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HELD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 418,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=2ANDN$=\"HELD\"ANDPEEK(49272)=.GOTO1135"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_helf",
+      "input_text": "HELF",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HELF",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 418,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"HELF\"GOTO464"
+        },
+        {
+          "line": 439,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=10AND(N$=\"HELF\"ORN$=\"HILF\")GOTO1250"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 439,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10ANDN$=\"HELF\"GOTO3110"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=13ANDN$=\"HELF\"GOTO1060"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_henk",
+      "input_text": "HENK",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HENK",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 419,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=8ANDN$=\"HENK\"GOTO1090"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_hilf",
+      "input_text": "HILF",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HILF",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"HILF\"THENPRINT\"E\\n\":GOTO465"
+        },
+        {
+          "line": 439,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=10AND(N$=\"HELF\"ORN$=\"HILF\")GOTO1250"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_hofn",
+      "input_text": "HOFN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "HOFN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 442,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=16ANDN$=\"HOFN\"GOTO2100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_ingr",
+      "input_text": "INGR",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "INGR",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 427,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"INGR\"GOTO3011"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kanz",
+      "input_text": "KANZ",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KANZ",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 435,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=13ANDN$=\"KANZ\"GOTO1160"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kart",
+      "input_text": "KART",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KART",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=6ANDN$=\"KART\"GOTO1051"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kell",
+      "input_text": "KELL",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KELL",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=15ANDN$=\"KELL\"GOTO1140"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_klug",
+      "input_text": "KLUG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KLUG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 440,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=8ANDN$=\"KLUG\"GOTO1310"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_knob",
+      "input_text": "KNOB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KNOB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 435,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9THENIFN$=\"SCHW\"ORN$=\"KNOB\"ORN$=\"GINS\"ORN$=\"BLUT\"GOTO3040"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_koen",
+      "input_text": "KOEN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KOEN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=12ANDN$=\"KOEN\"GOTO1110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_koer",
+      "input_text": "KOER",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KOER",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 432,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=13ANDN$=\"KOER\"GOTO1050"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kohl",
+      "input_text": "KOHL",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KOHL",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 436,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=13ANDN$=\"KOHL\"GOTO1163"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kopf",
+      "input_text": "KOPF",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KOPF",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=15ANDN$=\"KOPF\"GOTO1150"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_krae",
+      "input_text": "KRAE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KRAE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        },
+        {
+          "line": 438,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        },
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        },
+        {
+          "line": 410,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        },
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=14ANDN$=\"KRAE\"GOTO2100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kral",
+      "input_text": "KRAL",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KRAL",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 5340,
+          "path": "source/full/ddd.twnm.prg",
+          "statement": "IFN$=\"DRAC\"ORN$=\"KRAL\"GOTO5400"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_krie",
+      "input_text": "KRIE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KRIE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 445,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.8ANDN$=\"KRIE\"GOTO1300"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_kris",
+      "input_text": "KRIS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "KRIS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"KRIS\"GOTO490"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"GLEI\"ORN$=\"BOES\"GOTO3130"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEIC\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_lamp",
+      "input_text": "LAMP",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LAMP",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 418,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=6ANDN$=\"LAMP\"GOTO1140"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_land",
+      "input_text": "LAND",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LAND",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=12ANDN$=\"LAND\"GOTO1111"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_lich",
+      "input_text": "LICH",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LICH",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=2ANDN$=\"LICH\"GOTO2000"
+        },
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=7ANDN$=\"LICH\"GOTO2500"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_lied",
+      "input_text": "LIED",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LIED",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 436,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=16ANDN$=\"LIED\"THENPRINT\"ER\\n\":GOTO2210"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_lind",
+      "input_text": "LIND",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LIND",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=14ANDN$=\"LIND\"ANDPEEK(49358)=.GOTO1152"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_lott",
+      "input_text": "LOTT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "LOTT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 432,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=14ANDN$=\"LOTT\"ANDPEEK(49358)=.GOTO1146"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_magd",
+      "input_text": "MAGD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MAGD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 438,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=15ANDN$=\"MAGD\"GOTO1240"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_magi",
+      "input_text": "MAGI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MAGI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=2ANDN$=\"MAGI\"ANDPEEK(49272)=.GOTO1130"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"MAGI\"THENPRINT\"E\\n\":GOTO1010"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"MAGI\"THENPRINT\"E\\n\":GOSUB800:GOTO1020"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_mann",
+      "input_text": "MANN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MANN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=15ANDN$=\"MANN\"GOTO1110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_meer",
+      "input_text": "MEER",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MEER",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=7THENIFN$=\"SCHI\"ORN$=\"WIND\"ORN$=\"UNTE\"ORN$=\"MEER\"GOTO1070"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_meis",
+      "input_text": "MEIS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MEIS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=1ANDN$=\"MEIS\"GOTO2800"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"MEIS\"GOTO2800"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_mubr",
+      "input_text": "MUBR",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "MUBR",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=11ANDN$=\"MUBR\"GOTO1135"
+        },
+        {
+          "line": 440,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=12ANDN$=\"MUBR\"GOTO2000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_name",
+      "input_text": "NAME",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "NAME",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO454"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        },
+        {
+          "line": 413,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"NAME\"THENPRINT\"?\\n\":GOTO820"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_opec",
+      "input_text": "OPEC",
+      "length": 4,
+      "location_ids": ["ackbah"],
+      "normalized_text": "OPEC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "G64/ddd.twng.prg",
+          "statement": "IFN$=\"OPEC\"GOTO1120 -- Referenzauflage: RAST, siehe kw_rast (Abweichung Nr. 171)"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_para",
+      "input_text": "PARA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PARA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 418,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"PARA\"GOTO1086"
+        },
+        {
+          "line": 418,
+          "path": "G64/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"VERT\"GOTO1086 -- die spaetere Auflage; der Port nimmt dieses Wort an (Abweichung Nr. 171)"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_peep",
+      "input_text": "PEEP",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PEEP",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=6ANDN$=\"PEEP\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_pfer",
+      "input_text": "PFER",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PFER",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=9ANDN$=\"PFER\"GOTO1200"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_piss",
+      "input_text": "PISS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PISS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO458"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO499"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_plei",
+      "input_text": "PLEI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PLEI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 435,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.1ANDN$=\"PLEI\"ANDPEEK(49354)=.GOTO1162"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_porn",
+      "input_text": "PORN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PORN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO458"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO499"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        },
+        {
+          "line": 415,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"FICK\"ORN$=\"PISS\"ORMID$(N$,2)=\"OTZ\"ORN$=\"ARSC\"ORN$=\"PORN\"GOTO449"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_prie",
+      "input_text": "PRIE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PRIE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=3ANDN$=\"PRIE\"GOTO1020"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_prin",
+      "input_text": "PRIN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PRIN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=15ANDN$=\"PRIN\"GOTO1120"
+        },
+        {
+          "line": 448,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.8THENIFN$=\"SHEI\"ORN$=\"PRIN\"GOTO1340"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_prop",
+      "input_text": "PROP",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PROP",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=7ANDN$=\"PROP\"GOTO1122"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_psst",
+      "input_text": "PSST",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "PSST",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 437,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=10ANDN$=\"PSST\"GOTO1230"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_rast",
+      "input_text": "RAST",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "RAST",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"RAST\"GOTO1120"
+        },
+        {
+          "line": 412,
+          "path": "G64/ddd.twng.prg",
+          "statement": "IFN$=\"OPEC\"GOTO1120 -- die spaetere Auflage, siehe kw_opec (Abweichung Nr. 171)"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_rege",
+      "input_text": "REGE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "REGE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        },
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=4ANDN$=\"REGE\"GOTO1038"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_reit",
+      "input_text": "REIT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "REIT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 408,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=3ANDN$=\"REIT\"ANDPEEK(7153)=18GOTO1120"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_ries",
+      "input_text": "RIES",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "RIES",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 447,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.8ANDN$=\"RIES\"GOTO1320"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_rues",
+      "input_text": "RUES",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "RUES",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=8ANDN$=\"RUES\"GOTO1120"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        },
+        {
+          "line": 404,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=2ANDN$=\"RUES\"GOTO2000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_saue",
+      "input_text": "SAUE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SAUE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=15ANDN$=\"SAUE\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_scha",
+      "input_text": "SCHA",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SCHA",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=2ANDN$=\"SCHA\"GOTO1010"
+        },
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=9ANDN$=\"SCHA\"GOTO1150"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_schi",
+      "input_text": "SCHI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SCHI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=9ANDN$=\"SCHI\"GOTO1172"
+        },
+        {
+          "line": 423,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=7THENIFN$=\"SCHI\"ORN$=\"WIND\"ORN$=\"UNTE\"ORN$=\"MEER\"GOTO1070"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=13ANDN$=\"SCHI\"GOTO1185"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_schm",
+      "input_text": "SCHM",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SCHM",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=7ANDN$=\"SCHM\"GOTO1050"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_schu",
+      "input_text": "SCHU",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SCHU",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=6ANDN$=\"SCHU\"GOTO3020"
+        },
+        {
+          "line": 407,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=4ANDN$=\"SCHU\"GOTO2200"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=1ANDN$=\"SCHU\"GOTO2810"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_schw",
+      "input_text": "SCHW",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SCHW",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"SCHW\"GOTO1070"
+        },
+        {
+          "line": 416,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=8ANDN$=\"SCHW\"GOTO1144"
+        },
+        {
+          "line": 435,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9THENIFN$=\"SCHW\"ORN$=\"KNOB\"ORN$=\"GINS\"ORN$=\"BLUT\"GOTO3040"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"SCHW\"THENPRINT\"ARZER ZIRK.\\n\":GOTO1000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_seem",
+      "input_text": "SEEM",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SEEM",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=6ANDN$=\"SEEM\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_sehe",
+      "input_text": "SEHE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SEHE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 419,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"SEHE\"GOTO467"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_shei",
+      "input_text": "SHEI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SHEI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 448,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.8THENIFN$=\"SHEI\"ORN$=\"PRIN\"GOTO1340"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_sher",
+      "input_text": "SHER",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SHER",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=11ANDN$=\"SHER\"GOTO1131"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_sing",
+      "input_text": "SING",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SING",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 437,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=16ANDN$=\"SING\"THENPRINT\"E\\n\":GOTO2210"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_spie",
+      "input_text": "SPIE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SPIE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 434,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.1ANDN$=\"SPIE\"GOTO1160"
+        },
+        {
+          "line": 436,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.2ANDN$=\"SPIE\"GOTO1180"
+        },
+        {
+          "line": 437,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8.3ANDN$=\"SPIE\"GOTO1185"
+        },
+        {
+          "line": 440,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=8ANDN$=\"SPIE\"GOTO4010"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_spli",
+      "input_text": "SPLI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "SPLI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 427,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"SPLI\"GOTO530"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 427,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"GLEI\"ORN$=\"BOES\"GOTO3130"
+        },
+        {
+          "line": 433,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEI\"GOTO3130"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10THENIFN$=\"KRIS\"ORN$=\"SPLI\"ORN$=\"BOES\"ORN$=\"GLEIC\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_stad",
+      "input_text": "STAD",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "STAD",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=1ANDN$=\"STAD\"GOTO1001"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_stal",
+      "input_text": "STAL",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "STAL",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 406,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=3ANDN$=\"STAL\"GOTO1100"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_tafe",
+      "input_text": "TAFE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TAFE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=6ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=7ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 425,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=16ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 428,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 432,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=11ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 429,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=9ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        },
+        {
+          "line": 426,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=9ANDN$=\"TAFE\"GOTO3030"
+        },
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10ANDN$=\"TAFE\"GOTO3120"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_thyr",
+      "input_text": "THYR",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "THYR",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 417,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=3ANDN$=\"THYR\"ANDPEEK(49264)=.GOTO1144"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_toch",
+      "input_text": "TOCH",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TOCH",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 425,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=12ANDN$=\"TOCH\"ANDPEEK(49358)=.GOTO1113"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=14ANDN$=\"TOCH\"ANDPEEK(49358)=.GOTO1144"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_tode",
+      "input_text": "TODE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TODE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 411,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=8ANDN$=\"TODE\"GOTO2600"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_tote",
+      "input_text": "TOTE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TOTE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 437,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"TOTE\"GOTO3043"
+        },
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=9ANDN$=\"TOTE\"GOTO2700"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_trai",
+      "input_text": "TRAI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TRAI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=7ANDN$=\"TRAI\"GOTO1072"
+        },
+        {
+          "line": 418,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=8ANDN$=\"TRAI\"GOTO1154"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_trin",
+      "input_text": "TRIN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "TRIN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 432,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=13ANDN$=\"TRIN\"GOTO1180"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_umst",
+      "input_text": "UMST",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "UMST",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        },
+        {
+          "line": 431,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=10THENIFN$=\"BOES\"ORN$=\"SPLI\"ORN$=\"KRIS\"ORN$=\"GLEI\"ORN$=\"UMST\"GOTO3130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_unsi",
+      "input_text": "UNSI",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "UNSI",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=13ANDN$=\"UNSI\"GOTO1110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_unte",
+      "input_text": "UNTE",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "UNTE",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=7THENIFN$=\"SCHI\"ORN$=\"WIND\"ORN$=\"UNTE\"ORN$=\"MEER\"GOTO1070"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_uten",
+      "input_text": "UTEN",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "UTEN",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 416,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=6ANDN$=\"UTEN\"GOTO1120"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_uyrp",
+      "input_text": "UYRP",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "UYRP",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 441,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=6ANDN$=\"UYRP\"GOTO3000"
+        },
+        {
+          "line": 418,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=9ANDN$=\"UYRP\"GOTO1210"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_verb",
+      "input_text": "VERB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "VERB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 428,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=11ANDN$=\"VERB\"GOTO1132"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_verg",
+      "input_text": "VERG",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "VERG",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=9ANDN$=\"VERG\"GOTO1130"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_verz",
+      "input_text": "VERZ",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "VERZ",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 430,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=14ANDN$=\"VERZ\"ANDPEEK(49358)=.GOTO1142"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_waec",
+      "input_text": "WAEC",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WAEC",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        },
+        {
+          "line": 401,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFH=1ANDN$=\"WAEC\"GOTO1000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_waff",
+      "input_text": "WAFF",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WAFF",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        },
+        {
+          "line": 405,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=3ANDN$=\"WAFF\"GOTO2040"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_weis",
+      "input_text": "WEIS",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WEIS",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 401,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"WEIS\"THENPRINT\"SER ZIRKEL\\n\":GOTO1000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_welt",
+      "input_text": "WELT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WELT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"WELT\"GOTO474                                    "
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_werf",
+      "input_text": "WERF",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WERF",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 419,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=9ANDN$=\"WERF\"GOTO1170"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_wied",
+      "input_text": "WIED",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WIED",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "IFN$=\"WIED\"GOTO450"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnb.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        },
+        {
+          "line": 420,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "IFN$=\"WIED\"THENPRINT\"ERSEHEN.\\n\":GOTO880"
+        },
+        {
+          "line": 910,
+          "path": "source/full/ddd.twno.prg",
+          "statement": "GETU$:IFU$=CHR$(13)ANDZ=0THENN$=\"WIED\":PRINTN$;:RETURN"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_wind",
+      "input_text": "WIND",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WIND",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 423,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=7THENIFN$=\"SCHI\"ORN$=\"WIND\"ORN$=\"UNTE\"ORN$=\"MEER\"GOTO1070"
+        },
+        {
+          "line": 434,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=13ANDN$=\"WIND\"GOTO1186"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_wirt",
+      "input_text": "WIRT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WIRT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 412,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=7ANDN$=\"WIRT\"GOTO1140"
+        },
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=7ANDN$=\"WIRT\"GOTO1200"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_witz",
+      "input_text": "WITZ",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WITZ",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 443,
+          "path": "source/full/ddd.twnc.prg",
+          "statement": "IFH=16ANDN$=\"WITZ\"GOTO2110"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_wund",
+      "input_text": "WUND",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "WUND",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 408,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFH=5ANDN$=\"WUND\"GOTO2300"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_zaub",
+      "input_text": "ZAUB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ZAUB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 422,
+          "path": "source/full/ddd.twnd.prg",
+          "statement": "IFH=6ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 423,
+          "path": "source/full/ddd.twne.prg",
+          "statement": "IFH=16ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 423,
+          "path": "source/full/ddd.twnf.prg",
+          "statement": "IFH=7ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 423,
+          "path": "source/full/ddd.twng.prg",
+          "statement": "IFH=11ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnh.prg",
+          "statement": "IFH=9ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 424,
+          "path": "source/full/ddd.twnj.prg",
+          "statement": "IFH=9ANDN$=\"ZAUB\"GOTO3000"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"ZAUB\"THENPRINT\"ERER\\n\":GOTO1000"
+        },
+        {
+          "line": 403,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"ZAUB\"THENPRINT\"ERER\\n\":GOTO1000"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_zeit",
+      "input_text": "ZEIT",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ZEIT",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 410,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFH=7ANDN$=\"ZEIT\"GOTO2500"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_zirb",
+      "input_text": "ZIRB",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ZIRB",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 436,
+          "path": "source/full/ddd.twni.prg",
+          "statement": "IFH=9ANDN$=\"ZIRB\"GOTO3042"
+        }
+      ]
+    },
+    {
+      "confidence": "medium",
+      "consume_item_ids": [],
+      "dialogue_rule_ids": [],
+      "grant_item_ids": [],
+      "id": "kw_zirk",
+      "input_text": "ZIRK",
+      "length": 4,
+      "location_ids": [],
+      "normalized_text": "ZIRK",
+      "npc_ids": [],
+      "prerequisite_flag_ids": [],
+      "repeat_policy": "unknown",
+      "required_item_ids": [],
+      "set_flag_ids": [],
+      "source_references": [
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnk.prg",
+          "statement": "IFN$=\"ZIRK\"THENPRINT\"EL\\n\":GOTO1000"
+        },
+        {
+          "line": 402,
+          "path": "source/full/ddd.twnl.prg",
+          "statement": "IFN$=\"ZIRK\"THENPRINT\"EL\\n\":GOTO1000"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

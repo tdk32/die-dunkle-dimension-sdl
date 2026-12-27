@@ -1,0 +1,45 @@
+{
+  "converter": {
+    "name": "extract_dungeon_monster_stats.py",
+    "version": "1.1.0"
+  },
+  "analysis_source": "docs/dungeon_monster_to_combat_entry_mapping.md",
+  "sources": {
+    "source/full/ddd.assm.prg": {
+      "sha256": "4acaf0461188ffac6681ffc3df7f696b8f36a952693e52af87ad9d6b6026e294",
+      "expected_size": 3330
+    }
+  },
+  "assm_load_address": "0xC100",
+  "assm_header_bytes": 2,
+  "tables": {
+    "graphic_id": 50420,
+    "color_index": 50452,
+    "flee_experience_penalty": 50596,
+    "experience_reward": 50596,
+    "vitality_max": 50628,
+    "attack_damage_base": 50660,
+    "armor": 50692,
+    "attack_stat": 50724,
+    "parry_stat": 50756,
+    "special_ability_id": 50788,
+    "xp_sign_positive": 50820
+  },
+  "runtime_pokes": {
+    "50840": 0
+  },
+  "monster_count": 32,
+  "indices_unique": true,
+  "names_unique": true,
+  "stats_sha256": "45ac10203cd847630acd439ef793c8c65f3ad6c79c95ce9a7e5fe9b337d176cc",
+  "generated_files": [
+    "dungeon_monster_stats.json",
+    "dungeon_monster_stats_manifest.json"
+  ],
+  "originality_status": "Alle Werte direkt aus ddd.assm.prg gelesen (unabhaengig gegen den rohen PRG-Bytestrom verifiziert), keine geschaetzten/erfundenen Zahlen. Namen aus der bereits bekannten M$(0..31)-DATA-Tabelle uebernommen (docs/original_3d_dungeon_movement_and_turn_order.md Abschnitt 8a), Reihenfolge durch unabhaengige Detokenisierung von ddd.twnm.prg erneut bestaetigt.",
+  "known_uncertainties": [
+    "GEKLAERT (nachgetragen 2026-08-20; stand hier als 'Grafikbloecke selbst (64 Byte je Monster, $C740+graphic_id*64) sind in diesem Werkzeug NICHT extrahiert -- nur der Index/Farbcode. Godot verwendet bis auf Weiteres den bestehenden unresolved_placeholder-Debug-Platzhalter'): die Grafiken sind laengst extrahiert und im Einsatz -- tools/extract_dungeon_monsters.py erzeugt assets/dungeon/monsters/dungeon_monsters_64x64.png (26 Grafiken, 8x8 Zeichen je Monster) plus die Einzelbilder unter individual/, DungeonMonsterGraphics liefert Ausschnitt und Farbe, Suite dungeon_monster_graphics prueft sie. Der Satz galt fuer DIESES Werkzeug (dungeon_monster_stats) und wurde als Aussage ueber den Port gelesen.",
+    "GEKLAERT (2026-08-15, Nr. 66; stand hier als 'special_ability_id-Werte 1 (Vergiftung) und 2 (Betaeubung) sind im Godot-Kampfsystem noch nicht an einen Wirkmechanismus angeschlossen'): beide Werte sind angeschlossen -- DungeonCombatState._apply_hit_side_effect() setzt Z. 2360-2430 originalgetreu um (Geschicklichkeitswurf FNR(20)<=GE wehrt ab, sonst Giftfaktor +1 bzw. Betaeubung FNR(6)+1). Betrifft 10 von 32 Monstern (Index 3/4/12/14/16/18/20/22/26/27). Seit 2026-08-15 durch vier Tests in test_dungeon_combat_state.gd abgedeckt; der Pfad war vorher gebaut, aber ungeprueft.",
+    "GEKLAERT (frueher als 'nicht entscheidbar' notiert): der Flucht-Erfahrungsabzug bei 50484 ist ein Original-Bug. Es standen nur 12 Byte bis zum ab 50496 geladenen Fremdblock zur Verfuegung; ab Monsterindex 12 liest das Original Zutaten-/Waffendaten als Erfahrungsabzug. Die Bytes sind deterministisch (assm.prg und code.prg sind im ueberlappenden Bereich byteidentisch) und live in VICE bei $C534 bestaetigt -- daher hier vollstaendig als flee_experience_penalty extrahiert und im Spiel 1:1 nachgebildet."
+  ]
+}

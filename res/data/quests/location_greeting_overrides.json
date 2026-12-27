@@ -1,0 +1,29 @@
+{
+  "overrides": [
+    {
+      "confidence": "high",
+      "ends_conversation": true,
+      "flag_id": "original_49352_mubrak_reported_to_king",
+      "location_id": "mubrak",
+      "messages": [
+        "DU HAST UNSERE",
+        "STADT AN DEN",
+        "KÖNIG VERRATEN,",
+        "UND DA WAGST DU",
+        "ES NOCH, DICH",
+        "HIER BLICKEN ZU",
+        "LASSEN?",
+        "VERSCHWINDE",
+        "BLOSS VON HIER,",
+        "BEVOR WIR DICH",
+        "ERSCHLAGEN"
+      ],
+      "messages_page_break_after": [
+        6
+      ],
+      "override_id": "mubrak_betrayed",
+      "source_reference": "source/full/ddd.twnj.prg lines 297, 1200-1205"
+    }
+  ],
+  "schema_version": 1
+}

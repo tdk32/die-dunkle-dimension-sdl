@@ -1,0 +1,98 @@
+{
+  "source_version": "Golden Disk 89-05",
+  "source_disk": "C:/Retro/ddd/disks/Die_dunkle_Dimension.d81",
+  "source_program": "ddd.twnp.prg / ddd.mapp.prg / ddd.chrm.prg / ddd.assm.prg",
+  "generation_tool": "vice-mcp live capture (mcp__vice__vice_display_screenshot + vice_memory_read), manual session 2026-08-01",
+  "states": [
+    {
+      "state_id": "KROLOC_ENTRANCE_VAULT1_LADDER",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_01_entrance_vault1.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "position": { "row": 11, "col": 8 },
+      "facing": "N",
+      "screen_ram_address": "$0400",
+      "color_ram_address": "$D800",
+      "charset_address": "shared with dungeon M (ddd.chrm)",
+      "sight_mask_0341_034f_hex": [
+        "00","00","00","00","01",
+        "00","01","01","01","00",
+        "00","01","01","01","00"
+      ],
+      "vic_registers": {
+        "$D020_border": "$0",
+        "$D021_background": "$0"
+      },
+      "sprite_addresses": [],
+      "generation_tool": "vice-mcp live capture, session 2026-08-01",
+      "checksum_sha256": "7af703e79d1d576a2fcfcb640453e17e5e2ffbcc9725de2b7c5022292edea5f6"
+    },
+    {
+      "state_id": "KROLOC_CORRIDOR_STRAIGHT",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_02_corridor_vault1.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "facing": "N",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_WALL_AHEAD",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_03_wall_ahead_poison.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "facing": "N",
+      "note": "gleichzeitig Vergiftungsstatus sichtbar",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_CROSSING_LADDER_DISTANT",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_04_crossing_gate_south.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "facing": "S",
+      "note": "urspruenglich als Gitter fehlinterpretiert, per Annaeherung als Leiter korrigiert",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_DARK_NO_LIGHT",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_05_dark_no_light.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "facing": "N",
+      "note": "Lichtquelle nach Ortswechsel zurueckgesetzt, Original-Meldung ES IST DUNKEL!",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_ENEMY_SPRITE_ORK",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_06_enemy_sprite_ork.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "facing": "S",
+      "note": "Zufallsbegegnung, sichtbarer Gegner-Sprite im Sichtfenster",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_REAL_FORK",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_09_real_fork.png",
+      "level": 0,
+      "level_display": "Gewoelbe 1",
+      "position": { "row": 11, "col": 10 },
+      "facing": "E",
+      "sight_mask_0341_034f_hex": [
+        "00","00","00","00","00",
+        "01","00","01","01","01",
+        "01","00","01","00","01"
+      ],
+      "note": "echte Gabelung, 3 offene Nachbarn (Sued/Ost/West)",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    },
+    {
+      "state_id": "KROLOC_TRAP_MAGIC_WIND",
+      "reference_image": "assets/dungeon3d/kroloc/reference/kroloc_state_10_trap_wind_extinguish.png",
+      "level": 0,
+      "facing": "N",
+      "note": "Falle 'magischer Wind' loescht Lichtquelle, ausgeloest im selben Zug wie eine Leiter-Abwaerts-Benutzung",
+      "generation_tool": "vice-mcp live capture, session 2026-08-02"
+    }
+  ]
+}

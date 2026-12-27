@@ -1,0 +1,48 @@
+{
+  "converter": "extract_skull_keep_map.py",
+  "converter_version": "1.0.0",
+  "source_paths": [
+    "source/full/ddd.mapq.prg",
+    "source/full/ddd.chrq.prg",
+    "source/full/ddd.twnq.prg",
+    "source/full/ddd.code.prg"
+  ],
+  "load_addresses": {
+    "map": "0x1800",
+    "charset": "0x0800",
+    "code": "0xc540"
+  },
+  "map_dimensions": {
+    "width": 35,
+    "height": 43
+  },
+  "area_id": 16,
+  "world_tile_id": 17,
+  "tile_count": 1505,
+  "npc_count": 0,
+  "trigger_count": 2,
+  "sha256": {
+    "source/full/ddd.mapq.prg": "614878fe348e54e9894e3f7905c9417f00be0997f846fc5e354d5419597a6e59",
+    "source/full/ddd.chrq.prg": "7d8db2af0aee4106b0cb966026455568a842315ac0ebf05571233cd2283fe087",
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.twnq.prg": "1fe54684902746fbb57f22d8ffea5ab8e182f938be0c772d04b28210b5a41e90"
+  },
+  "generated_files": [
+    "data/skull_keep/skull_keep.json",
+    "data/skull_keep/skull_keep_manifest.json",
+    "data/skull_keep/skull_keep_tiles.json",
+    "data/skull_keep/skull_keep_tiles_manifest.json",
+    "assets/generated/skull_keep/skull_keep_tiles.png",
+    "data/skull_keep/skull_keep_golem_growth.json",
+    "assets/generated/skull_keep/skull_keep_golem_growth.png"
+  ],
+  "confidence": {
+    "map_tiles": "high",
+    "collision": "high (Bewegungsbedingung J>11 OR J<10 steht woertlich in Z. 210/220/230/234)",
+    "npc_positions": "high (der Ort hat keine NPCs, Z. 240-241)",
+    "trigger_cells": "high"
+  },
+  "uncertainties": [
+    "Kartenformat 35x43 ist wie bei den Magierorden aus der Formatgleichheit mit den Staedten hergeleitet (docs/skull_keep_analysis.md Abschnitt 1)."
+  ]
+}

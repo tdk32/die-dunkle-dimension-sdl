@@ -1,0 +1,1029 @@
+{
+  "converter": {
+    "name": "extract_spell_learning_texts.py",
+    "version": "1.1.0"
+  },
+  "analysis_source": "docs/magic_orders_and_spell_learning_analysis.md",
+  "sources": {
+    "source/full/ddd.twnk.prg": {
+      "sha256": "99a005eca8d61b1b9b18b2370d1e7840b12a3ce3f514bd56484beecd746f6195",
+      "size": 14628
+    },
+    "source/full/ddd.twnl.prg": {
+      "sha256": "5490543a826b87156846daee9b0cbd66144ec2bc90ea28a78eaf28b4f0a67a1b",
+      "size": 15516
+    }
+  },
+  "placeholders": {
+    "gold": "Preis aus KS(H-2) (ddd.twnk.prg Z. 2020)",
+    "astral": "Astralkosten aus KP(H-2)/KA(H-2) (Z. 2050)"
+  },
+  "orders": {
+    "white_circle": {
+      "interest_question": {
+        "lines": [
+          "MÖCHTEST DU IHN",
+          "ERLERNEN? "
+        ]
+      },
+      "decline": {
+        "lines": [
+          "JEDER GUTE",
+          "ZAUBERER MUSS",
+          "IHN BEHERR-",
+          "SCHEN."
+        ]
+      },
+      "intelligence_denied": {
+        "lines": [
+          "DU BIST LEIDER",
+          "NICHT KLUG",
+          "GENUG, DAS SEHR",
+          "KOMPLIZIERTE",
+          "BESCHWÖRUNGS-",
+          "RITUAL ZU",
+          "BEGREIFEN."
+        ]
+      },
+      "price_question": {
+        "lines": [
+          "GIB MIR {gold} ",
+          "GOLDSTÜCKE, DANN",
+          "LEHRE ICH IHN",
+          "DICH, JA? "
+        ]
+      },
+      "insufficient_gold": {
+        "lines": [
+          "DU HAST NICHT",
+          "GENUG GOLD!"
+        ]
+      },
+      "thanks": {
+        "lines": [
+          "DANKE, ALSO DER",
+          "SPRUCH GEHT SO:"
+        ],
+        "page_break_after": [
+          1
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2004-2030"
+    },
+    "black_tower": {
+      "interest_question": {
+        "lines": [
+          "MÖCHTEST DU IHN",
+          "ERLERNEN? "
+        ]
+      },
+      "decline": {
+        "lines": [
+          "JEDER GUTE",
+          "ZAUBERER MUSS",
+          "IHN BEHERR-",
+          "SCHEN."
+        ]
+      },
+      "intelligence_denied": {
+        "lines": [
+          "DU BIST LEIDER",
+          "NICHT KLUG",
+          "GENUG, DAS SEHR",
+          "KOMPLIZIERTE",
+          "BESCHWÖRUNGS-",
+          "RITUAL ZU",
+          "BEGREIFEN."
+        ]
+      },
+      "price_question": {
+        "lines": [
+          "GIB MIR {gold} ",
+          "GOLDSTÜCKE, DANN",
+          "LEHRE ICH IHN",
+          "DICH, JA? "
+        ]
+      },
+      "insufficient_gold": {
+        "lines": [
+          "DU HAST NICHT",
+          "GENUG GOLD!"
+        ]
+      },
+      "thanks": {
+        "lines": [
+          "DANKE, ALSO DER",
+          "SPRUCH GEHT SO:"
+        ],
+        "page_break_after": [
+          1
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2004-2030"
+    }
+  },
+  "spells": {
+    "1": {
+      "spell_id": 1,
+      "role_number": 2,
+      "topic": {
+        "lines": [
+          "DIES IST EIN",
+          "RECHT EINFACHER",
+          "SPRUCH, DEN MAN",
+          "ALS ANFÄNGER",
+          "ERLERNT. ER",
+          "ERSETZT EINE",
+          "FACKEL WENN ES",
+          "DUNKEL IST."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DU BENÖTIGST NUR",
+          "SCHWEFEL UND",
+          "ZIRBELKRAUT.",
+          "WIRF ES IN DIE",
+          "LUFT, KONZEN-",
+          "TRIERE DICH AUF",
+          "HELLIGKEIT UND",
+          "SPRICH DIE MA-",
+          "GISCHEN WORTE.",
+          "WENN ES KLAPPT,",
+          "ERSCHEINT ÜBER",
+          "DEINEM KOPF EINE",
+          "KUGEL AUS KALTEM",
+          "LICHT, DIE HELL",
+          "IST WIE EINE",
+          "FACKEL, ABER",
+          "NICHT QUALMT",
+          "ODER HEISS IST."
+        ],
+        "page_break_after": [
+          8
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2000ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "MAGISCH. LICHT",
+      "intelligence_requirement": 8,
+      "astral_cost": 2,
+      "gold_cost": 50
+    },
+    "2": {
+      "spell_id": 2,
+      "role_number": 3,
+      "topic": {
+        "lines": [
+          "ES GIBT VIELE",
+          "ARTEN VON GIFTEN",
+          "UND VIELE MÖG-",
+          "LICHKEITEN, VER-",
+          "GIFTET ZU WER-",
+          "DEN. ZUM GLÜCK",
+          "ENTFERNT DIESER",
+          "ZAUBER ALLE",
+          "STOFFE, DIE",
+          "NICHT IN DEN",
+          "KÖRPER GEHÖREN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "FÜR DIESEN",
+          "SPRUCH IST EINE",
+          "MISCHUNG AUS",
+          "GINSENG UND",
+          "BLUTFLECHTE",
+          "ERFORDERLICH,",
+          "DIE AUF DIE",
+          "HAUT GERIEBEN",
+          "WIRD WÄHREND MAN",
+          "DIE ZAUBERFORMEL",
+          "SPRICHT.",
+          "GELINGT ES, SO",
+          "LEUCHTET KURZ",
+          "DIE HAUT AUF,",
+          "UND DIE VERGIF-",
+          "TUNG IST AUS-",
+          "KURIERT."
+        ],
+        "page_break_after": [
+          10
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE",
+          "UND 2 WEITERE",
+          "FÜR JEDEN GRAD",
+          "DER VERGIF-",
+          "TUNG"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2100ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "ENTGIFTUNG",
+      "intelligence_requirement": 9,
+      "astral_cost": 5,
+      "gold_cost": 100
+    },
+    "3": {
+      "spell_id": 3,
+      "role_number": 4,
+      "topic": {
+        "lines": [
+          "GEGEN DIE HIEBE",
+          "STARKER GEGNER",
+          "GENÜGEN SCHILD",
+          "UND RÜSTUNG OFT-",
+          "MALS NICHT. DIE-",
+          "SER ZAUBER VER-",
+          "DOPPELT DEINEN",
+          "SCHUTZ - LEIDER",
+          "NICHT GEGEN",
+          "MAGIE - FÜR",
+          "ZWÖLF KAMPFZÜGE."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "MAN MISCHT",
+          "NUR SCHWEFEL,",
+          "GINSENG UND",
+          "BLUTFLECHTE,",
+          "STREUT ES AUF",
+          "DIE RÜSTUNG UND",
+          "RUFT DIE ZAUBER-",
+          "FORMEL.",
+          "WENN'S KLAPPT,",
+          "LEUCHTET EIN 'S'",
+          "AUF, SOLANGE DER",
+          "ZAUBER WIRKT.",
+          "LEIDER KANN ER",
+          "NICHT GEMEINSAM",
+          "MIT DEM LICHT-",
+          "SCHILDZAUBER",
+          "BENUTZT WERDEN."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2200ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "SCHUTZSCHILD",
+      "intelligence_requirement": 9,
+      "astral_cost": 10,
+      "gold_cost": 100
+    },
+    "4": {
+      "spell_id": 4,
+      "role_number": 5,
+      "topic": {
+        "lines": [
+          "WENN MAN SCHWER",
+          "VERLETZT IST UND",
+          "DEM TOD ENTGEHEN",
+          "WILL UND GENUG",
+          "ASTRALENERGIE",
+          "HAT, KANN DIESER",
+          "ZAUBER ASTRAL-",
+          "ENERGIE IN",
+          "LEBENSENERGIE",
+          "UMWANDELN UND",
+          "WUNDEN HEILEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DIE HEILENDEN",
+          "ESSENZEN VON",
+          "KNOBLAUCH,",
+          "GINSENG UND",
+          "BLUTFLECHTE",
+          "ZUSAMMEN MIT DEN",
+          "MAGISCHEN WORTEN",
+          "HEILEN ALLE",
+          "WUNDEN."
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE",
+          "UND DIE HÖHE DER",
+          "UMWANDLUNG"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2300ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "WUNDERHEILUNG",
+      "intelligence_requirement": 10,
+      "astral_cost": 10,
+      "gold_cost": 150
+    },
+    "5": {
+      "spell_id": 5,
+      "role_number": 6,
+      "topic": {
+        "lines": [
+          "MANCH MÄCHTIGER",
+          "MAGIER KANN",
+          "UNDURCHDRINGLI-",
+          "CHE ENERGIE-",
+          "FELDER ERZEUGEN,",
+          "Z.B. WIE UNSER",
+          "MEISTER. DIESER",
+          "ZAUBER KANN",
+          "SOLCHE BARRIEREN",
+          "ZERSCHMETTERN",
+          "UND AUFLÖSEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DER SPRUCH IST",
+          "SCHWIERIG. MAN",
+          "BRAUCHT BLUT-",
+          "FLECHTE, TOTEN-",
+          "BLUME UND DIE",
+          "SELTENE ALRAUNE-",
+          "WURZEL. SPRICH",
+          "DIE FORMEL UND",
+          "WIRF ALLES IN",
+          "DAS FELD.",
+          "SIND DIE MÄCHTE",
+          "GNÄDIG, WIRD",
+          "SICH DAS FELD",
+          "LANGSAM AUFLÖ-",
+          "SEN."
+        ],
+        "page_break_after": [
+          9
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2400ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "BANNBRECHER",
+      "intelligence_requirement": 10,
+      "astral_cost": 30,
+      "gold_cost": 300
+    },
+    "6": {
+      "spell_id": 6,
+      "role_number": 7,
+      "topic": {
+        "lines": [
+          "IST MAN MIT",
+          "FEINDLICHER",
+          "MAGIE KONFRON-",
+          "TIERT, KANN",
+          "MAN SICH MIT",
+          "DIESEM ZAUBER",
+          "VOR JEDWEDER",
+          "MAGIE FÜR",
+          "ZWÖLF KAMPFZÜGE",
+          "SEHR WIRKSAM",
+          "SCHÜTZEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DIE KOMBINATION",
+          "VON SCHWEFEL,",
+          "ZIRBELKRAUT",
+          "UND BLUTFLECHTE",
+          "MIT DER ZAUBER-",
+          "FORMEL ÜBER DICH",
+          "GESTREUT, GIBT",
+          "DIR SCHUTZ.",
+          "WENN'S GELINGT,",
+          "LEUCHTET EIN 'L'",
+          "AUF, SOLANGE DER",
+          "ZAUBER WIRKT.",
+          "LEIDER KANN ER",
+          "NICHT GEMEINSAM",
+          "MIT DEM SCHUTZ-",
+          "SCHILDZAUBER",
+          "BENUTZT WERDEN."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2500ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "LICHTSCHILD",
+      "intelligence_requirement": 11,
+      "astral_cost": 15,
+      "gold_cost": 150
+    },
+    "7": {
+      "spell_id": 7,
+      "role_number": 8,
+      "topic": {
+        "lines": [
+          "DIESER SCHWERE",
+          "ZAUBERSPRUCH",
+          "ERHÖHT DEINE",
+          "NATÜRLICHE BEWE-",
+          "GUNGSGESCHWIN-",
+          "DIGKEIT, UND",
+          "DU KANNST DICH",
+          "IM KAMPF FÜR",
+          "12 ZÜGE DOPPELT",
+          "SO SCHNELL",
+          "BEWEGEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "MISCHE KNOB-",
+          "LAUCH, BLUT-",
+          "FLECHTE UND",
+          "TOTENBLUME,",
+          "REIBE ES AUF",
+          "ARME UND BEINE",
+          "UND RUFE DIE",
+          "ZAUBERFORMEL.",
+          "KLAPPT ALLES,",
+          "LEUCHTET EIN 'G'",
+          "AUF, SOLANGE DER",
+          "ZAUBER WIRKT."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2600ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "GEWANDHEIT",
+      "intelligence_requirement": 12,
+      "astral_cost": 20,
+      "gold_cost": 200
+    },
+    "8": {
+      "spell_id": 8,
+      "role_number": 9,
+      "topic": {
+        "lines": [
+          "UNTOTE SIND",
+          "IN ALLEN IHREN",
+          "ERSCHEINUNGS-",
+          "FORMEN GEFÄHRLI-",
+          "CHE GEGNER. ABER",
+          "DAS LICHT DER",
+          "SONNE ZERSTÖRT",
+          "SIE. DA HIER",
+          "NIEMALS DIE",
+          "SONNE SCHEINT,",
+          "HILFT DIE MAGIE."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "EINE MIT DEN",
+          "MAGISCHEN WORTEN",
+          "IN DIE LUFT GE-",
+          "WORFENE MIXTUR",
+          "AUS KNOBLAUCH,",
+          "TOTENBLUME UND",
+          "DER SELTENEN",
+          "ALRAUNEWURZEL",
+          "IST NOTWENDIG ZU",
+          "DIESEM ZAUBER.",
+          "ERHÖREN DICH DIE",
+          "GUTEN MÄCHTE, SO",
+          "WIRD FÜR EINEN",
+          "MOMENT DIE WOL-",
+          "KENDECKE ÜBER",
+          "DIR AUFREISSEN,",
+          "UND DIE SONNE",
+          "VERNICHTET ALLE",
+          "UNTOTEN UND",
+          "STEINTROLLE."
+        ],
+        "page_break_after": [
+          9
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE"
+        ]
+      },
+      "source_reference": "source/full/ddd.twnk.prg lines 2700ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "white_circle",
+      "spell_name": "TOTENBANN",
+      "intelligence_requirement": 13,
+      "astral_cost": 20,
+      "gold_cost": 250
+    },
+    "9": {
+      "spell_id": 9,
+      "role_number": 2,
+      "topic": {
+        "lines": [
+          "DIES IST EIN",
+          "ANFÄNGER-SPRUCH.",
+          "ER FEUERT EIN",
+          "MAGISCHES GE-",
+          "SCHOSS MIT EINEM",
+          "EINDRUCKSVOLLEN",
+          "BLAUEN BLITZ AUF",
+          "DEINEN GEGNER."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DU BENÖTIGST NUR",
+          "SCHWEFEL UND",
+          "GINSENG. KON-",
+          "ZENTRIERE DICH",
+          "KURZ, RUFE DIE",
+          "MAGISCHEN WORTE",
+          "UND WIRF ES",
+          "DEINEM GEGNER",
+          "ENTGEGEN.",
+          "WENN ES KLAPPT,",
+          "HEULT EIN BLAUER",
+          "BLITZ IN DEN",
+          "KÖRPER DES GE-",
+          "TROFFENEN UND",
+          "VERWUNDET IHN."
+        ],
+        "page_break_after": [
+          8
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2000ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "DONNERKEIL",
+      "intelligence_requirement": 8,
+      "astral_cost": 5,
+      "gold_cost": 100
+    },
+    "10": {
+      "spell_id": 10,
+      "role_number": 3,
+      "topic": {
+        "lines": [
+          "BEVOR ICH IHN",
+          "ERKLÄRE, MUSS",
+          "ICH DARAUF HIN-",
+          "WEISEN, DASS DIE",
+          "ANWENDUNG DIESES",
+          "ZAUBERS VOM",
+          "KÖNIG VERBOTEN",
+          "WURDE. DIESER",
+          "FLUCH VERGIFTET",
+          "DEN VON IHM",
+          "GETROFFENEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "FÜR DIESEN",
+          "SPRUCH IST EINE",
+          "MISCHUNG AUS",
+          "SCHWEFEL, ZIR-",
+          "BELKRAUT UND DEM",
+          "VERBOTENEN GIFT",
+          "DER NACHT ERFOR-",
+          "DERLICH. WIRF",
+          "ES DEINEM GEGNER",
+          "MIT DER FORMEL",
+          "ENTGEGEN.",
+          "GELINGT ES, SO",
+          "IST DEIN GEGNER",
+          "VERGIFTET UND",
+          "HAT EINEN LANG-",
+          "SAMEN UND QUAL-",
+          "VOLLEN TOD."
+        ],
+        "page_break_after": [
+          10
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2100ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "GIFT UND GALLE",
+      "intelligence_requirement": 10,
+      "astral_cost": 7,
+      "gold_cost": 200
+    },
+    "11": {
+      "spell_id": 11,
+      "role_number": 4,
+      "topic": {
+        "lines": [
+          "DU KENNST BE-",
+          "STIMMT SCHON DEN",
+          "DONNERKEIL. EIN",
+          "FEUERBALL IST",
+          "NOCH EINDRUCKS-",
+          "VOLLER UND VOR",
+          "ALLEM EIN WIRK-",
+          "SAMERER KAMPF-",
+          "ZAUBER, DESSEN",
+          "KRAFT KEINE",
+          "WAFFE ERREICHT."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "MAN MISCHT NUR",
+          "SCHWEFEL UND",
+          "BLUTFLECHTE,",
+          "RUFT DIE MAGI-",
+          "SCHEN WORTE UND",
+          "SCHLEUDERT ES",
+          "DEM GEGNER ENT-",
+          "GEGEN.",
+          "WENN'S KLAPPT,",
+          "FAUCHT EIN GE-",
+          "WALTIGER FEUER-",
+          "BALL AUF DEN",
+          "GEGNER ZU, UND",
+          "DIE MAGISCHEN",
+          "FLAMMEN VER-",
+          "BRENNEN IHN."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2200ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "FEUERBALL",
+      "intelligence_requirement": 10,
+      "astral_cost": 10,
+      "gold_cost": 150
+    },
+    "12": {
+      "spell_id": 12,
+      "role_number": 5,
+      "topic": {
+        "lines": [
+          "DIES IST EIN",
+          "KAMPFZAUBER. DIE",
+          "WUCHT ENTSPRICHT",
+          "ZWAR NUR DER DES",
+          "DONNERKEILS,",
+          "ABER ER KANN",
+          "NÜTZLICHER SEIN",
+          "ALS EIN FEUER-",
+          "BALL. DIE FLAM-",
+          "MEN GEHEN DURCH",
+          "ALLES HINDURCH."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DAS FEUERBALL-",
+          "REZEPT MIT ETWAS",
+          "KNOBLAUCH MIXEN,",
+          "DIE ZAUBERFORMEL",
+          "RUFEN UND ES DEM",
+          "GEGNER ENTGEGEN-",
+          "WERFEN, ERZEUGT",
+          "EINEN FLAMMEN-",
+          "SCHWALL, DER",
+          "DURCH ALLES",
+          "HINDURCHGEHT."
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2300ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "FLAMMENSPUR",
+      "intelligence_requirement": 12,
+      "astral_cost": 20,
+      "gold_cost": 200
+    },
+    "13": {
+      "spell_id": 13,
+      "role_number": 6,
+      "topic": {
+        "lines": [
+          "MANCHMAL KOEN-",
+          "NEN ANGRIFFE VON",
+          "TIEREN SEHR LÄS-",
+          "TIG SEIN. DIESER",
+          "FLUCH WECKT DEN",
+          "NATÜRLICHEN",
+          "FLUCHTINSTINKT",
+          "UND LÄSST ALLE",
+          "HÖHER ENTWICKEL-",
+          "TEN TIERE IN",
+          "PANIK FLIEHEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DER SPRUCH IST",
+          "SCHWIERIG. MAN",
+          "BRAUCHT GINSENG,",
+          "BLUTFLECHTE UND",
+          "TOTENBLUME.",
+          "SPRICH DIE FOR-",
+          "MEL UND WIRF AL-",
+          "LES IN DIE LUFT.",
+          "SIND DIE MÄCHTE",
+          "GNÄDIG, WERDEN",
+          "ALLE HÖHER ENT-",
+          "WICKELTEN TIERE",
+          "FLIEHEN. ATTAK-",
+          "KIERE SIE NICHT",
+          "WEITER, ES WÄRE",
+          "IHR TOD.",
+          "LEIDER FUNKTIO-",
+          "NIERT ES BEI",
+          "PRIMITIVEN TIE-",
+          "REN, WIE SCHLAN-",
+          "GEN, SPINNEN UND",
+          "KRAKEN NICHT."
+        ],
+        "page_break_after": [
+          7,
+          15
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2400ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "FURCHTFLUCH",
+      "intelligence_requirement": 7,
+      "astral_cost": 15,
+      "gold_cost": 200,
+      "edition_note": "G64 twnl Z. 50001 DATA...FURCHTFLUCH,7,15,200 -- die Referenzauflage schreibt 11,15,250. Klugheitsschwelle und Goldpreis sinken, die Astralkosten bleiben. Uebernommen am 2026-08-23 (Abweichung Nr. 173); das Handbuch nennt fuer die Zauber keine Zahlen, die erste Ausnahme der Projektregel kann also nicht greifen."
+    },
+    "14": {
+      "spell_id": 14,
+      "role_number": 7,
+      "topic": {
+        "lines": [
+          "DIESER SPRUCH",
+          "IST SEHR SCHWER.",
+          "MANCHMAL MÖCHTE",
+          "MAN NICHT NUR",
+          "SCHNELLER SEIN",
+          "ALS SEIN GEGNER,",
+          "SONDERN IHM AUCH",
+          "JEDE AKTIONSMÖG-",
+          "LICHKEIT NEHMEN,",
+          "OHNE JEDEN EIN-",
+          "ZELN ZU LÄHMEN."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "DIE KOMBINATION",
+          "VON ZIRBELKRAUT,",
+          "BLUTFLECHTE UND",
+          "TOTENBLUME MIT",
+          "DER ZAUBERFORMEL",
+          "ÜBER DICH GE-",
+          "STREUT, KANN DIE",
+          "ZEIT ANHALTEN.",
+          "WENN'S GELINGT,",
+          "LEUCHTET EIN 'Z'",
+          "AUF, SOLANGE DER",
+          "ZAUBER WIRKT.",
+          "FÜR ZWÖLF KAMPF-",
+          "ZÜGE KANNST DANN",
+          "NUR DU ETWAS",
+          "MACHEN."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2500ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "ZEITGEFRIER",
+      "intelligence_requirement": 13,
+      "astral_cost": 25,
+      "gold_cost": 250
+    },
+    "15": {
+      "spell_id": 15,
+      "role_number": 8,
+      "topic": {
+        "lines": [
+          "DIESER SCHWERE",
+          "ZAUBERSPRUCH",
+          "ERZEUGT EINEN",
+          "FURCHTBAREN",
+          "BLITZ, DER VOR",
+          "DEINEN FÜSSEN",
+          "EINSCHLÄGT. WENN",
+          "EIN GEGNER DORT",
+          "STEHT, TRIFFT",
+          "IHN EINE UNHEIM-",
+          "LICHE WUCHT."
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "MISCHE SCHWEFEL,",
+          "TOTENBLUME UND",
+          "DIE SELTENE",
+          "ALRAUNEWURZEL.",
+          "SCHLEUDERE ES",
+          "VOR DICH HIN",
+          "UND RUFE DIE",
+          "ZAUBERFORMEL.",
+          "KLAPPT ALLES,",
+          "ENTSTEHT EINE",
+          "VERNICHTUNGS-",
+          "KRAFT, DIE ZWAR",
+          "GERINGE REICH-",
+          "WEITE HAT, ABER",
+          "FAST DOPPELT SO",
+          "STARK IST WIE",
+          "EIN FEUERBALL."
+        ],
+        "page_break_after": [
+          7
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2600ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "TODESBLITZ",
+      "intelligence_requirement": 14,
+      "astral_cost": 20,
+      "gold_cost": 300
+    },
+    "16": {
+      "spell_id": 16,
+      "role_number": 9,
+      "topic": {
+        "lines": [
+          "BEVOR ICH IHN",
+          "ERKLÄRE, MUSS",
+          "ICH DARAUF HIN-",
+          "WEISEN, DASS DIE",
+          "ANWENDUNG DIESES",
+          "ZAUBERS VOM",
+          "KÖNIG VERBOTEN",
+          "WURDE. DIESER",
+          "SPRUCH ERZEUGT",
+          "EINE STARKE",
+          "DETONATION.",
+          "DIE EXPLOSIONS-",
+          "KRAFT KOSTET",
+          "JEDEN ANWESENDEN",
+          "20 PUNKTE LE-",
+          "BENSENERGIE.",
+          "DICH ABER AUCH!"
+        ],
+        "page_break_after": [
+          10
+        ]
+      },
+      "recipe": {
+        "lines": [
+          "EINE MIT DEN",
+          "MAGISCHEN WORTEN",
+          "IN DIE LUFT GE-",
+          "WORFENE MIXTUR",
+          "AUS KNOBLAUCH,",
+          "GIFT DER NACHT",
+          "UND DER SELTENEN",
+          "ALRAUNEWURZEL",
+          "IST NOTWENDIG ZU",
+          "DIESEM ZAUBER.",
+          "ERHÖREN DICH DIE",
+          "BÖSEN MÄCHTE, SO",
+          "VERNICHTET EIN",
+          "FEUERSTURM DIE",
+          "SCHWACHEN UND",
+          "SCHWÄCHT DIE",
+          "STARKEN - ABER",
+          "AUCH DICH."
+        ],
+        "page_break_after": [
+          9
+        ]
+      },
+      "astral_note": {
+        "lines": [
+          "DIE BESCHWÖRUNG",
+          "KOSTET DICH {astral} ",
+          "ASTRALPUNKTE."
+        ]
+      },
+      "source_reference": "source/full/ddd.twnl.prg lines 2700ff (Thema), 2031ff (Rezept), 2050-2090 (Astralkosten)",
+      "confidence": "confirmed",
+      "magic_order_id": "black_tower",
+      "spell_name": "MAG. BOMBE",
+      "intelligence_requirement": 15,
+      "astral_cost": 25,
+      "gold_cost": 400
+    }
+  }
+}

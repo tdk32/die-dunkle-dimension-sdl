@@ -1,0 +1,186 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.vitality 5
+place 1 res://scenes/locations/druid_cottage.tscn 0 0
+wait 120
+shot 0001_start
+key N
+wait 3
+key A
+wait 3
+key M
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0002_NAME
+key Space
+wait 100
+shot 0003_Space
+key J
+wait 100
+shot 0004_J
+key B
+wait 3
+key E
+wait 3
+key R
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0005_BERU
+key Space
+wait 100
+shot 0006_Space
+key J
+wait 100
+shot 0007_J
+key D
+wait 3
+key R
+wait 3
+key U
+wait 3
+key I
+wait 3
+key Enter
+wait 200
+shot 0008_DRUI
+key Space
+wait 100
+shot 0009_Space
+key J
+wait 100
+shot 0010_J
+key H
+wait 3
+key I
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0011_HILF
+key Space
+wait 100
+shot 0012_Space
+key J
+wait 100
+shot 0013_J
+key H
+wait 3
+key E
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0014_HELF
+key Space
+wait 100
+shot 0015_Space
+key J
+wait 100
+shot 0016_J
+key S
+wait 3
+key E
+wait 3
+key H
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0017_SEHE
+key Space
+wait 100
+shot 0018_Space
+key J
+wait 100
+shot 0019_J
+key G
+wait 3
+key E
+wait 3
+key S
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0020_GESU
+key Space
+wait 100
+shot 0021_Space
+key J
+wait 100
+shot 0022_J
+key G
+wait 3
+key O
+wait 3
+key L
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0023_GOLD
+key Space
+wait 100
+shot 0024_Space
+key J
+wait 100
+shot 0025_J
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0026_WIED
+key Space
+wait 100
+shot 0027_Space
+key J
+wait 100
+shot 0028_J
+wait 60
+shot ende
+save 1

@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "source": "ddd.twno.prg Z. 280-297, 400-449, 800-999, 1000-1128 und 2000-2434 (detokenisiert), siehe docs/fire_castle_analysis.md Abschnitt 3/11",
+  "format_note": "Alle Texte stehen als Original-PRINT-Zeilen (max. 16 Zeichen, inklusive der handgesetzten Trennstriche und Tippfehler des Originals). Jede aeussere Liste in *_pages/pages ist eine Seite: zwischen zwei Seiten wartet das Original per GOSUB960 auf einen Tastendruck. Das Zeichen \" ist das Original-Anfuehrungszeichen (das Original druckt PETSCII '%'; dessen Bitmap ist in ddd.chro.prg identisch mit der des Anfuehrungszeichens, byteweise geprueft).",
+
+  "speaker_prefix": "DER ",
+  "speaker_suffix": "SAGT:",
+  "speaker_names": {
+    "guard": "WÄCHTER",
+    "castellan": "FEUERTEUFEL",
+    "stable_hand": "FEUERTEUFEL",
+    "fire_demon": "FEUERDÄMON"
+  },
+
+  "self_intro_chance": 0.5,
+  "self_intro_keyword": "NAME",
+  "abort_chance": 0.05,
+  "abort_echo": " ",
+  "farewell_keyword": "WIED",
+  "farewell_lines": ["ER WENDET SICH", "AB."],
+
+  "default_echo": " ",
+  "default_pages": [["DAZU KANN", "ICH DIR NICHTS", "SAGEN.\""]],
+
+  "insult_echo": " ",
+  "insult_keywords": ["FICK", "PISS", "ARSC", "PORN"],
+  "insult_suffix_match": "OTZ",
+  "insult_pages": [["DU BIST EIN", "ALTES FERKEL!\""]],
+
+  "topics": [
+    {
+      "id": "waec_guard",
+      "keyword": "WAEC",
+      "echo": "HTER",
+      "roles": ["guard"],
+      "source": "Z. 401/1000",
+      "pages": [["ICH BEWACHE DIE", "BURG.\""]]
+    },
+    {
+      "id": "burg_guard",
+      "keyword": "BURG",
+      "echo": " ",
+      "roles": ["guard"],
+      "source": "Z. 402/1001-1006",
+      "pages": [
+        ["DAS HIER IST", "DIE BURG DES", "MÄCHTIGEN", "FEUERDÄMONS", "FULGAR."],
+        ["STEHST DU IN", "SEINEM DIENST?"]
+      ],
+      "ask": {
+        "yes_pages": [["DANN GEH RASCH", "ZU IHM UND ER-", "STATTE BERICHT.\""]],
+        "no_pages": [["MELDE DICH BEIM", "BURGVERWALTER.\""]]
+      }
+    },
+    {
+      "id": "gold_all",
+      "keyword": "GOLD",
+      "echo": " ",
+      "roles": ["guard", "castellan", "stable_hand"],
+      "source": "Z. 403/1016",
+      "pages": [["JA, GOLD HÄTTE", "ICH AUCH GERN!\""]]
+    },
+    {
+      "id": "burg_castellan",
+      "keyword": "BURG",
+      "echo": " ",
+      "roles": ["castellan"],
+      "source": "Z. 404/1020-1022",
+      "pages": [["DIES IST DIE", "BURG DES", "FEUERDÄMONS", "FULGAR.\""]]
+    },
+    {
+      "id": "feue_stable_hand",
+      "keyword": "FEUE",
+      "echo": "RECHSEN",
+      "roles": ["stable_hand"],
+      "source": "G64 Z. 405/1110 -- die spätere Auflage zieht diese Zeile VOR die rollenlose: der Stallknecht spricht damit von Anfang an über seine Feuerechsen. In der Referenzauflage steht sie als Z. 407 dahinter und ist erst nach Krolocs Tod erreichbar (Abweichung Nr. 173).",
+      "pages": [["WIR ZÜCHTEN SIE", "ALS REITTIERE.\""]]
+    },
+    {
+      "id": "feue_lecture",
+      "keyword": "FEUE",
+      "echo": " ",
+      "roles": ["guard", "castellan", "stable_hand"],
+      "requires": "kroloc_alive",
+      "source": "Z. 1030-1075; in der G64 steht diese Zeile als 407 HINTER der Stallknechtzeile und greift damit nur noch bei Wache und Kastellan. In der Referenzauflage war sie Z. 405 und fing auch den Stallknecht ab, solange Kroloc lebt (Abweichung Nr. 173).",
+      "pages": [
+        ["FULGAR MAG", "WOHL BEI DEN", "MENSCHEN EINEN", "SCHLECHTEN RUF", "HABEN, VOR ALLEM", "WEGEN DER IN", "LETZTER ZEIT", "MARAUDIERENDEN", "FEUERECHSEN."],
+        ["ABER LASS MICH", "DIR FOLGENDES", "ERKLÄREN."],
+        ["FULGAR WIRD", "ZWAR FEUERDÄMON", "GENANNT, ABER", "DAS IST EIGENT-", "LICH NICHT GANZ", "RICHTIG. ER IST", "EIN ELEMENTAR-", "WESEN, NÄMLICH", "DAS DES FEUERS."],
+        ["WIR, SEINE DIE-", "NER, DIE FEUER-", "TEUFEL, SIND IN", "WIRKLICHKEIT", "AUCH ELEMENTAR-", "GEISTER, ABER", "NIEDERER STUFE."],
+        ["ZU DEN MENSCHEN", "HAT FULGAR EIN", "EHER NEUTRALES", "VERHÄLTNIS, DAS", "HEISST, ER KÜM-", "MERT SICH NICHT", "UM SIE, SONDERN", "GEHT SEINEN", "INTERESSEN NACH,", "DIE DEN MENSCHEN", "NICHT SCHADEN."],
+        ["DIE FEUERECHSEN", "WERDEN VON DEM", "ERZDÄMON, DER", "DEN KRISTALL", "ZERSTÖRT HAT,", "GEGEN DIE MEN-", "SCHEN GEHETZT.", "DIES ÄRGERT FUL-", "GAR, DA WIR HOHE", "VERLUSTE AN DEN", "ECHSEN HABEN."],
+        ["ABER FULGAR", "STÖRT DAS BÖSE", "SONST NICHT", "WEITER, UND ER", "GEHT NICHT DA-", "GEGEN VOR. ER", "HAT AUCH ANDERE", "PROBLEME. DES-", "HALB HAT ER NACH", "DIR GESCHICKT."],
+        ["DU BIST DER", "ERSTE MENSCH,", "DEM ER ELAUBT,", "SEINE BURG ZU", "BETRETEN."],
+        ["ER HAT EINEN", "AUFTRAG FÜR", "DICH, FÜR DESSEN", "ERLEDIGUNG ER", "DICH BESTIMMT", "MIT ETWAS BE-", "LOHNT, WAS DIR", "IM KAMPF GEGEN", "DAS BÖSE HILFT.", "FULGAR IST SEHR", "GROSSZÜGIG."],
+        ["UND NUN GEH ZU", "IHM. ER ERWAR-", "TET DICH SCHON.\""]
+      ]
+    },
+    {
+      "id": "fulg_lecture",
+      "keyword": "FULG",
+      "echo": " ",
+      "roles": ["guard", "castellan", "stable_hand"],
+      "requires": "kroloc_alive",
+      "source": "Z. 405 -- gleicher Sprung wie FEUE",
+      "same_pages_as": "feue_lecture"
+    },
+    {
+      "id": "stal_stable_hand",
+      "keyword": "STAL",
+      "echo": "LKNECHT",
+      "roles": ["stable_hand"],
+      "source": "Z. 406/1100-1102",
+      "pages": [["ICH KÜMMERE", "MICH UM DIE", "FEUERECHSEN.\""]]
+    },
+    {
+      "id": "reit_stable_hand",
+      "keyword": "REIT",
+      "echo": "TIERE",
+      "roles": ["stable_hand"],
+      "requires": "fire_lizard_present",
+      "source": "Z. 408/1120-1128 -- endet ueber Z. 897 mit dem Abschied",
+      "ends_conversation": true,
+      "pages": [
+        ["JA, NORMALER-", "WEISE SIND SIE", "SEHR ZAHM UND", "GEHORSAM. FULGAR", "REITET IMMER DAS", "ALBINO IN DER", "MITTLEREN BOX."],
+        ["ENTSCHULDIGE", "MICH, ICH HABE", "VIEL ZU TUN.\""]
+      ]
+    },
+    {
+      "id": "name_guard",
+      "keyword": "NAME",
+      "echo": "?",
+      "roles": ["guard"],
+      "source": "Z. 413/820-839",
+      "pages": [["ICH BIN EIN", "WÄCHTER.\""]]
+    },
+    {
+      "id": "name_castellan",
+      "keyword": "NAME",
+      "echo": "?",
+      "roles": ["castellan"],
+      "source": "Z. 413/820-821/839",
+      "pages": [["ICH BIN ", "F'GOR.\""]]
+    },
+    {
+      "id": "name_stable_hand",
+      "keyword": "NAME",
+      "echo": "?",
+      "roles": ["stable_hand"],
+      "source": "Z. 413/820-822/839",
+      "pages": [["ICH BIN ", "N'LAR.\""]]
+    },
+    {
+      "id": "beru_guard",
+      "keyword": "BERU",
+      "echo": "F?",
+      "roles": ["guard"],
+      "source": "Z. 414/860 -- H=1 springt auf die Selbstvorstellung (Z. 820)",
+      "same_pages_as": "name_guard"
+    },
+    {
+      "id": "beru_castellan",
+      "keyword": "BERU",
+      "echo": "F?",
+      "roles": ["castellan"],
+      "source": "Z. 414/862/879",
+      "pages": [["ICH BIN DER", "BURGVERWALTER.\""]]
+    },
+    {
+      "id": "beru_stable_hand",
+      "keyword": "BERU",
+      "echo": "F?",
+      "roles": ["stable_hand"],
+      "source": "Z. 414/863/879",
+      "pages": [["ICH BIN DER", "STALLKNECHT.\""]]
+    },
+    {
+      "id": "gesu_guard",
+      "keyword": "GESU",
+      "echo": "NDHEIT?",
+      "roles": ["guard"],
+      "source": "Z. 421/840/859",
+      "pages": [["AUSGEZEICHNET,", "DANKE.\""]]
+    },
+    {
+      "id": "gesu_fire_devils",
+      "keyword": "GESU",
+      "echo": "NDHEIT?",
+      "roles": ["castellan", "stable_hand"],
+      "source": "Z. 421/841/859",
+      "pages": [["GANZ GUT.\""]]
+    },
+    {
+      "id": "wied_guard",
+      "keyword": "WIED",
+      "echo": "ERSEHEN.",
+      "roles": ["guard"],
+      "source": "Z. 420/880/897",
+      "ends_conversation": true,
+      "pages": [["ICH MUSS WEITER", "WACHE SCHIEBEN.\""]]
+    },
+    {
+      "id": "wied_fire_devils",
+      "keyword": "WIED",
+      "echo": "ERSEHEN.",
+      "roles": ["castellan", "stable_hand"],
+      "source": "Z. 420/881/897",
+      "ends_conversation": true,
+      "pages": [["FEUER ERHELLE", "DEINEN WEG.\""]]
+    }
+  ],
+
+  "fulgar": {
+    "source": "Z. 297/2000-2434 -- FULGAR erreicht NIE die Schluesselwortabfrage; sein Auftritt ist eine lineare, verzweigte Szene, die immer im Abschied (Z. 897-898) endet.",
+    "name_placeholder": "{name}",
+    "greeting_pages": [["SEI WILLKOMMEN,", "{name}!"]],
+    "entry": {
+      "kroloc_alive": "quest_intro",
+      "reward_pending": "reward_congrats",
+      "reward_done_lizard_home": "feel_at_home",
+      "reward_done_lizard_taken": "lizard_lecture"
+    },
+    "scenes": {
+      "quest_intro": {
+        "source": "Z. 2010-2020",
+        "pages": [
+          ["ICH HABE SCHON", "VIEL VON DIR GE-", "HÖRT UND DICH", "BEREITS ERWAR-", "TET."],
+          ["UND NICHT NUR", "ERWARTET, SON-", "SOGAR NACH DIR", "GESCHICKT. HAST", "DU MEINEN DIENER", "T'KUL IN MUBRAK", "GETROFFEN?"]
+        ],
+        "ask": {"yes": "tkul_met", "no": "tkul_not_met"}
+      },
+      "tkul_not_met": {
+        "source": "Z. 2022-2030",
+        "pages": [["HM, NICHT WEITER", "SCHLIMM, ABER", "DU MUSST IHN", "NOCH AUFSUCHEN,", "FALLS DU MEINEN", "AUFTRAG AN-", "NIMMST. ER HAT", "EINEN EICHEN-", "DOLCH, DEN DU", "BRAUCHST. LASS", "DIR IHN GEBEN.\""]],
+        "next": "quest_briefing"
+      },
+      "tkul_met": {
+        "source": "G64/ddd.twno.prg Z. 2040-2045 (Abweichung Nr. 215). Die Referenzauflage laesst in Z. 2042 das Wort \"FÜR\" aus (\"EINEN AUFTRAG / DICH HABE. DAZU\") und kennt keinen Seitenumbruch; die G64 ergaenzt beides und formuliert Z. 2043/2044 um (\"DAZU BENÖTIGST / DU ABER DEN\" statt \"BRAUCHST DU ABER / DEN\"). Nach der Projektregel gilt die G64.",
+        "pages": [["GUT, DANN WEISST", "DU JA, DASS ICH", "EINEN AUFTRAG", "FÜR DICH HABE."], ["DAZU BENÖTIGST", "DU ABER DEN", "EICHENDOLCH.", "HAT T'KUL IHN", "DIR GEGEBEN?"]],
+        "page_break_blank_lines": {"1": 1},
+        "page_break_blank_lines_source": "G64/ddd.twno.prg Z. 2042 endet auf `GOSUB960`, Z. 2043 beginnt mit `SYS5681:PRINT\"DAZU BENÖTIGST\"` -- eine eigene Leerzeile hinter dem Seitenumbruch (Abweichung Nr. 270). Eine von zwei solchen Stellen in twno, die andere ist Z. 2212 (scene.header, im Code).",
+        "ask": {"yes": "dagger_given", "no": "dagger_missing"}
+      },
+      "dagger_given": {
+        "source": "Z. 2046",
+        "pages": [["GUT."]],
+        "next": "quest_briefing"
+      },
+      "dagger_missing": {
+        "source": "Z. 2050-2062",
+        "pages": [
+          ["DIESER BLÖDE", "IDIOT. ICH HABE", "IHM EXTRA GE-", "SAGT, ER SOLL", "IHN DIR GEBEN,", "ABER DER TROTTEL", "HATTE WOHL", "NUR DIE SPIEL-", "HÖLLE IM KOPF."],
+          ["GEH' NOCH EINMAL", "ZU IHM UND", "VERLANGE DEN", "EICHENDOLCH."]
+        ],
+        "next": "quest_briefing"
+      },
+      "quest_briefing": {
+        "source": "Z. 2100-2154",
+        "pages": [
+          ["MEIN AUFTRAG FÜR", "DICH LAUTET:", "GEH IN DIE BURG", "DES VAMPIRGRAFEN", "KROLOC, DIE IN-", "MITTEN DER TO-", "DESSÜMPFE LIEGT,", "UND TÖTE DEN", "GRAFEN KROLOC."],
+          ["ICH BIN MIT", "DIESEM VAMPIR-", "FÜRSTEN BIS ZUM", "TOD VERFEINDET.", "WENN DU IHN TÖ-", "TEST, WÄRE DAS", "AUCH EIN VORTEIL", "FÜR DIE MEN-", "SCHEN."],
+          ["ICH KÖNNTE IHN", "MIT ETWAS", "AUFWAND AUCH", "SELBST TÖTEN,", "ABER ALS EIN", "WESEN DES FEUERS", "SIND MIR DIESE", "EKELHAFTEN", "SÜMPFE EINFACH", "ZU NASS."],
+          ["DIE BURG DES", "GRAFEN IST EIN", "DREISTÖCKIGES,", "HALBZERFALLENES", "GEWIRR VON GÄN-", "GEN, DAS VON", "FALLEN UND DEN", "SCHERGEN DES", "GRAFEN WIMMELT."],
+          ["DER GRAF BEWOHNT", "EINE ART GRUFT", "OBERHALB DES", "DRITTEN STOCKS.", "ER BEHERRSCHT", "DIE SCHWARZE", "KUNST UND KANN", "NUR MIT DEM", "EICHENDOLCH", "VERNICHTET", "WERDEN."],
+          ["DER DOLCH IST", "AUS DEM HOLZ", "SEINES SARGES", "UND WIRKT NUR", "GEGEN KROLOC.", "NIMMST DU DEN", "AUFTRAG AN?"]
+        ],
+        "ask": {"yes": "quest_accepted", "no": "quest_declined"}
+      },
+      "quest_accepted": {
+        "source": "Z. 2158",
+        "pages": [["MEIN SEGEN BE-", "GLEITET DICH.\""]],
+        "end": true
+      },
+      "quest_declined": {
+        "source": "Z. 2156",
+        "pages": [["DU ELENDER", "FEIGLING.\""]],
+        "end": true
+      },
+
+      "reward_congrats": {
+        "source": "Z. 2202-2208",
+        "pages": [
+          ["HERZLICHEN", "GLÜCKWUNSCH,", "DU HAST KROLOC", "VERNICHTET!"],
+          ["ZUM DANK MÖCHTE", "ICH DIR ETWAS", "GANZ BESONDERES", "SCHENKEN.\""]
+        ],
+        "next": "reward_ring_handover"
+      },
+      "reward_ring_handover": {
+        "source": "Z. 2208-2212 -- Erzaehlertext in Gelb, kein Sprechertext",
+        "role": "narrator",
+        "pages": [["ER ZIEHT SICH", "EINEN RING VON", "SEINEM FINGER", "UND REICHT IHN", "DIR."]],
+        "next": "reward_ring_explained"
+      },
+      "reward_ring_explained": {
+        "source": "Z. 2212-2226 -- GOSUB800 setzt hier eine neue Sprecherkopfzeile; POKE49348,1 (Z. 2222) faellt in die zweite Seite",
+        "header": true,
+        "effects": ["grant_fire_ring"],
+        "pages": [
+          ["DIES IST EIN", "FEUERRING. ER", "ERLAUBT SEINEM", "TRÄGER, FLÜSSIGE", "LAVA SICHER ZU", "DURCHQUEREN."],
+          ["DU BIST DER ERS-", "TE MENSCH, DER", "SO EINEN RING", "BEKOMMT. LEIDER", "SCHÜTZT ER NUR", "VOR LAVA, NICHT", "VOR SONSTIGEM", "FEUER."],
+          ["GENÜGT ER DIR", "ALS BELOHNUNG?"]
+        ],
+        "ask": {"yes": "reward_ring_accepted", "no": "reward_gold_offer"}
+      },
+      "reward_ring_accepted": {
+        "source": "Z. 2228",
+        "pages": [["NUTZE IHN GUT.\""]],
+        "end": true
+      },
+      "reward_gold_offer": {
+        "source": "Z. 2230-2236",
+        "pages": [["DU BIST DREIST,", "ABER ICH BIN", "GROSSZÜGIG.", "DU SOLLST AUCH", "MATERIELL BE-", "LOHNT WERDEN.", "GENÜGEN DIR 500", "GOLDSTÜCKE?"]],
+        "ask": {"yes": "reward_gold_granted", "no": "reward_gold_refused"}
+      },
+      "reward_gold_granted": {
+        "source": "Z. 2238 -- `Z=-500:GOSUB9004`, also exakt +500 Gold",
+        "effects": ["grant_500_gold"],
+        "pages": [["", "BITTE SEHR.\""]],
+        "end": true
+      },
+      "reward_gold_refused": {
+        "source": "Z. 2240-2242 -- wer weiter feilscht, bekommt gar nichts",
+        "pages": [["JETZT REICHT ES!", "DU BIST VIEL ZU", "UNVERSCHÄMT!", "NUN BEKOMMST DU", "GAR KEIN GOLD.\""]],
+        "end": true
+      },
+
+      "feel_at_home": {
+        "source": "Z. 2300",
+        "pages": [["FÜHL' DICH IN", "MEINER BURG WIE", "ZU HAUSE.\""]],
+        "end": true
+      },
+      "lizard_lecture": {
+        "source": "Z. 2400-2434",
+        "pages": [
+          ["ICH BIN ETWAS", "SAUER AUF DICH,", "WEIL DU OHNE ZU", "FRAGEN, MEINE", "FEUERECHSE GE-", "NOMMEN HAST."],
+          ["ABER SCHÖN, ICH", "LEIHE SIE DIR,", "SOLANGE, WIE DU", "DAS BÖSE BE-", "KÄMPFST, DA ICH", "WEGEN DER BEEIN-", "FLUSSUNG MEINER", "ECHSEN GROLL", "GEGEN DAS BÖSE", "HEGE."],
+          ["ICH BEKOMME MEIN", "REITTIER JA AUF", "ALLE FÄLLE WIE-", "DER."],
+          ["WENN DAS", "BÖSE DICH ZER-", "QUETSCHT HAT,", "FINDET SIE SCHON", "WIEDER ZURÜCK.\""]
+        ],
+        "end": true
+      }
+    }
+  }
+}

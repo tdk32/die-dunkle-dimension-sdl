@@ -1,0 +1,767 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0001_K
+key Up
+wait 90
+shot 0002_Up
+key N
+wait 3
+key A
+wait 3
+key M
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0003_NAME
+key Space
+wait 150
+shot 0004_Space
+key J
+wait 150
+shot 0005_J
+key Space
+wait 150
+shot 0006_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0007_K
+key Up
+wait 90
+shot 0008_Up
+key N
+wait 3
+key A
+wait 3
+key M
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0009_NAME
+key Space
+wait 150
+shot 0010_Space
+key N
+wait 150
+shot 0011_N
+key Space
+wait 150
+shot 0012_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0013_K
+key Up
+wait 90
+shot 0014_Up
+key B
+wait 3
+key E
+wait 3
+key R
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0015_BERU
+key Space
+wait 150
+shot 0016_Space
+key J
+wait 150
+shot 0017_J
+key Space
+wait 150
+shot 0018_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0019_K
+key Up
+wait 90
+shot 0020_Up
+key B
+wait 3
+key E
+wait 3
+key R
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0021_BERU
+key Space
+wait 150
+shot 0022_Space
+key N
+wait 150
+shot 0023_N
+key Space
+wait 150
+shot 0024_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0025_K
+key Up
+wait 90
+shot 0026_Up
+key D
+wait 3
+key R
+wait 3
+key U
+wait 3
+key I
+wait 3
+key Enter
+wait 200
+shot 0027_DRUI
+key Space
+wait 150
+shot 0028_Space
+key J
+wait 150
+shot 0029_J
+key Space
+wait 150
+shot 0030_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0031_K
+key Up
+wait 90
+shot 0032_Up
+key D
+wait 3
+key R
+wait 3
+key U
+wait 3
+key I
+wait 3
+key Enter
+wait 200
+shot 0033_DRUI
+key Space
+wait 150
+shot 0034_Space
+key N
+wait 150
+shot 0035_N
+key Space
+wait 150
+shot 0036_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0037_K
+key Up
+wait 90
+shot 0038_Up
+key H
+wait 3
+key I
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0039_HILF
+key Space
+wait 150
+shot 0040_Space
+key J
+wait 150
+shot 0041_J
+key Space
+wait 150
+shot 0042_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0043_K
+key Up
+wait 90
+shot 0044_Up
+key H
+wait 3
+key I
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0045_HILF
+key Space
+wait 150
+shot 0046_Space
+key N
+wait 150
+shot 0047_N
+key Space
+wait 150
+shot 0048_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0049_K
+key Up
+wait 90
+shot 0050_Up
+key H
+wait 3
+key E
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0051_HELF
+key Space
+wait 150
+shot 0052_Space
+key J
+wait 150
+shot 0053_J
+key Space
+wait 150
+shot 0054_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0055_K
+key Up
+wait 90
+shot 0056_Up
+key H
+wait 3
+key E
+wait 3
+key L
+wait 3
+key F
+wait 3
+key Enter
+wait 200
+shot 0057_HELF
+key Space
+wait 150
+shot 0058_Space
+key N
+wait 150
+shot 0059_N
+key Space
+wait 150
+shot 0060_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0061_K
+key Up
+wait 90
+shot 0062_Up
+key S
+wait 3
+key E
+wait 3
+key H
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0063_SEHE
+key Space
+wait 150
+shot 0064_Space
+key J
+wait 150
+shot 0065_J
+key Space
+wait 150
+shot 0066_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0067_K
+key Up
+wait 90
+shot 0068_Up
+key S
+wait 3
+key E
+wait 3
+key H
+wait 3
+key E
+wait 3
+key Enter
+wait 200
+shot 0069_SEHE
+key Space
+wait 150
+shot 0070_Space
+key N
+wait 150
+shot 0071_N
+key Space
+wait 150
+shot 0072_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0073_K
+key Up
+wait 90
+shot 0074_Up
+key G
+wait 3
+key E
+wait 3
+key S
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0075_GESU
+key Space
+wait 150
+shot 0076_Space
+key J
+wait 150
+shot 0077_J
+key Space
+wait 150
+shot 0078_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0079_K
+key Up
+wait 90
+shot 0080_Up
+key G
+wait 3
+key E
+wait 3
+key S
+wait 3
+key U
+wait 3
+key Enter
+wait 200
+shot 0081_GESU
+key Space
+wait 150
+shot 0082_Space
+key N
+wait 150
+shot 0083_N
+key Space
+wait 150
+shot 0084_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0085_K
+key Up
+wait 90
+shot 0086_Up
+key G
+wait 3
+key O
+wait 3
+key L
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0087_GOLD
+key Space
+wait 150
+shot 0088_Space
+key J
+wait 150
+shot 0089_J
+key Space
+wait 150
+shot 0090_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0091_K
+key Up
+wait 90
+shot 0092_Up
+key G
+wait 3
+key O
+wait 3
+key L
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0093_GOLD
+key Space
+wait 150
+shot 0094_Space
+key N
+wait 150
+shot 0095_N
+key Space
+wait 150
+shot 0096_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0097_K
+key Up
+wait 90
+shot 0098_Up
+key H
+wait 3
+key E
+wait 3
+key I
+wait 3
+key L
+wait 3
+key Enter
+wait 200
+shot 0099_HEIL
+key Space
+wait 150
+shot 0100_Space
+key J
+wait 150
+shot 0101_J
+key Space
+wait 150
+shot 0102_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0103_K
+key Up
+wait 90
+shot 0104_Up
+key H
+wait 3
+key E
+wait 3
+key I
+wait 3
+key L
+wait 3
+key Enter
+wait 200
+shot 0105_HEIL
+key Space
+wait 150
+shot 0106_Space
+key N
+wait 150
+shot 0107_N
+key Space
+wait 150
+shot 0108_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0109_K
+key Up
+wait 90
+shot 0110_Up
+key M
+wait 3
+key A
+wait 3
+key G
+wait 3
+key I
+wait 3
+key Enter
+wait 200
+shot 0111_MAGI
+key Space
+wait 150
+shot 0112_Space
+key J
+wait 150
+shot 0113_J
+key Space
+wait 150
+shot 0114_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0115_K
+key Up
+wait 90
+shot 0116_Up
+key M
+wait 3
+key A
+wait 3
+key G
+wait 3
+key I
+wait 3
+key Enter
+wait 200
+shot 0117_MAGI
+key Space
+wait 150
+shot 0118_Space
+key N
+wait 150
+shot 0119_N
+key Space
+wait 150
+shot 0120_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0121_K
+key Up
+wait 90
+shot 0122_Up
+key A
+wait 3
+key B
+wait 3
+key C
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0123_ABCD
+key Space
+wait 150
+shot 0124_Space
+key J
+wait 150
+shot 0125_J
+key Space
+wait 150
+shot 0126_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0127_K
+key Up
+wait 90
+shot 0128_Up
+key A
+wait 3
+key B
+wait 3
+key C
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0129_ABCD
+key Space
+wait 150
+shot 0130_Space
+key N
+wait 150
+shot 0131_N
+key Space
+wait 150
+shot 0132_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0133_K
+key Up
+wait 90
+shot 0134_Up
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0135_WIED
+key Space
+wait 150
+shot 0136_Space
+key J
+wait 150
+shot 0137_J
+key Space
+wait 150
+shot 0138_Space
+set character.vitality 5
+set character.poison_level 2
+place 1 res://scenes/locations/druid_cottage.tscn 5 5
+wait 60
+key K
+wait 90
+shot 0139_K
+key Up
+wait 90
+shot 0140_Up
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0141_WIED
+key Space
+wait 150
+shot 0142_Space
+key N
+wait 150
+shot 0143_N
+key Space
+wait 150
+shot 0144_Space
+key K
+wait 60
+shot 0145_K
+key Space
+wait 60
+shot 0146_Space
+key K
+wait 60
+shot 0147_K
+key Left
+wait 60
+shot 0148_Left
+key Up
+wait 60
+shot 0149_Up
+key B
+wait 60
+shot 0150_B
+wait 60
+shot ende
+save 1

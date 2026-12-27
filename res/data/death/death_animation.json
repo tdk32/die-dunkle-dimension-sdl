@@ -1,0 +1,52 @@
+{
+  "converter": "extract_death_animation.py",
+  "converter_version": "1.0.0",
+  "source_hashes": {
+    "source/full/ddd.twnr.prg": "e1c62624c5d58de97bdd8f3d12b7042ab4e302f0c6e8a6d6d4ceb3dd6113d228",
+    "source/full/ddd.chrb.prg": "1dc54e5a7780e373b9bc572b2d56be68ed89facc32b8da7b61fd6166dc7a07a3"
+  },
+  "notes": "Sprite 0 (Block 13 = $0340) bleibt weg: Farbe 0 hinter dem Hintergrund (POKEV+27,1) auf schwarzem Grund ist unsichtbar.",
+  "sprites": {
+    "soul": {
+      "path": "res://assets/generated/death/death_soul.png",
+      "source_reference": "ddd.twnr.prg Z. 4012-4014 (Block 11 aus ddd.chrb Zeichen 157-160), Z. 4022",
+      "colour_index": 15,
+      "screen_x": 88,
+      "screen_y": 162,
+      "rise_steps": 84
+    },
+    "bar": {
+      "path": "res://assets/generated/death/death_bar.png",
+      "source_reference": "ddd.twnr.prg Z. 4016-4018 (Block 14), POKEV+29,4 doppelt breit",
+      "colour_index": 0,
+      "screen_x": 81,
+      "screen_y": 100
+    }
+  },
+  "skull": {
+    "source_reference": "ddd.twnr.prg Z. 3021 (ein), Z. 50 (aus)",
+    "fade_in_colours": [
+      11,
+      12,
+      15,
+      1
+    ],
+    "fade_out_colours": [
+      15,
+      12,
+      11,
+      0
+    ],
+    "fade_in_lead_seconds": 0.42167,
+    "fade_in_step_seconds": 0.07033,
+    "fade_out_lead_seconds": 0.01317,
+    "fade_out_step_seconds": 0.09333
+  },
+  "tail": {
+    "source_reference": "ddd.twnr.prg Z. 60 SYS5681 x3, FORI=0TO2E3",
+    "scrolls": 3,
+    "scroll_step_seconds": 0.02317,
+    "seconds": 2.17333
+  },
+  "measurement": "am Original gemessen 2026-12-23 (D81, twnr ueber konj Index 17): Spriteregister, Farb-RAM und Jiffy-Uhr alle 40 ms; Abweichung Nr. 338"
+}

@@ -1,0 +1,259 @@
+{
+  "converter": "extract_death_screen_music.py",
+  "converter_version": "2.1.0",
+  "source_path": "source/full/ddd.twnr.prg",
+  "sha256": "e1c62624c5d58de97bdd8f3d12b7042ab4e302f0c6e8a6d6d4ceb3dd6113d228",
+  "pal_clock_hz": 985248.0,
+  "sid_accumulator": 16777216.0,
+  "tremolo": {
+    "cycle_jiffies": 6.881,
+    "cycle_seconds": 0.11468,
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7
+    ],
+    "steps_coda": [
+      6,
+      8,
+      10,
+      12,
+      15,
+      13,
+      11,
+      9,
+      7
+    ],
+    "coda_cycle_jiffies": 5.407,
+    "coda_cycle_seconds": 0.09012,
+    "source_reference": "ddd.twnr.prg Z. 3006 bzw. Z. 3044/3045",
+    "measurement": "im geladenen twnr gemessen, je zwei Laeufe innerhalb 0,04 %; siehe docs/death_screen_music_analysis.md Abschnitt 6.2"
+  },
+  "timing": {
+    "verse": {
+      "lead_seconds": 0.01967,
+      "lead_bass_seconds": 0.05817,
+      "gap_seconds": 0.04908
+    },
+    "verse_detuned": {
+      "lead_seconds": 0.01983,
+      "lead_bass_seconds": 0.0595,
+      "gap_seconds": 0.11837
+    },
+    "verse_final": {
+      "lead_seconds": 0.01967,
+      "lead_bass_seconds": 0.05767,
+      "gap_seconds": 0.04848
+    },
+    "coda": {
+      "lead_seconds": 0.01383,
+      "gap_seconds": 0.0505
+    },
+    "part_gap_seconds": [
+      0.43467,
+      0.09067,
+      0.09983
+    ],
+    "measurement": "am Original gemessen, Ton fuer Ton: POKE-Haken mit Jiffy-Uhr und CIA-Zeitgeber, zwei Laeufe, Hakenkosten herausgerechnet; Abweichung Nr. 337 und Nr. 346"
+  },
+  "envelopes": {
+    "melody": {
+      "attack_decay": 90,
+      "sustain_release": 170,
+      "control": 33
+    },
+    "bass": {
+      "attack_decay": 10,
+      "sustain_release": 90,
+      "control": 33
+    }
+  },
+  "sequence": [
+    {
+      "part": "verse",
+      "detuned": false,
+      "source_reference": "Z. 3002-3008"
+    },
+    {
+      "part": "verse",
+      "detuned": true,
+      "source_reference": "Z. 3022-3028"
+    },
+    {
+      "part": "coda",
+      "repeats": 2,
+      "pass_gap_seconds": 0.06733,
+      "source_reference": "Z. 3040-3046 (FORL=0TO1)"
+    },
+    {
+      "part": "verse",
+      "detuned": false,
+      "final_note_cycles": 20,
+      "timing": "verse_final",
+      "cycle_seconds": 0.11342,
+      "source_reference": "Z. 3046 GOTO3001, mit TN(10)=20"
+    }
+  ],
+  "verse": [
+    {
+      "melody_register": 2146,
+      "bass_register": 1072,
+      "tremolo_cycles": 8,
+      "melody_hz": 126.025,
+      "bass_hz": 62.954,
+      "seconds": 0.9175,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2146,
+      "bass_register": 851,
+      "tremolo_cycles": 5,
+      "melody_hz": 126.025,
+      "bass_hz": 49.975,
+      "seconds": 0.5734,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2146,
+      "bass_register": 0,
+      "tremolo_cycles": 2,
+      "melody_hz": 126.025,
+      "bass_hz": 0.0,
+      "seconds": 0.2294,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2146,
+      "bass_register": 1072,
+      "tremolo_cycles": 8,
+      "melody_hz": 126.025,
+      "bass_hz": 62.954,
+      "seconds": 0.9175,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2551,
+      "bass_register": 851,
+      "tremolo_cycles": 5,
+      "melody_hz": 149.808,
+      "bass_hz": 49.975,
+      "seconds": 0.5734,
+      "melody_register_repeat": 2984.315,
+      "melody_hz_repeat": 175.255
+    },
+    {
+      "melody_register": 2408,
+      "bass_register": 0,
+      "tremolo_cycles": 2,
+      "melody_hz": 141.411,
+      "bass_hz": 0.0,
+      "seconds": 0.2294,
+      "melody_register_repeat": 2813.777,
+      "melody_hz_repeat": 165.24
+    },
+    {
+      "melody_register": 2408,
+      "bass_register": 1072,
+      "tremolo_cycles": 5,
+      "melody_hz": 141.411,
+      "bass_hz": 62.954,
+      "seconds": 0.5734,
+      "melody_register_repeat": 2813.777,
+      "melody_hz_repeat": 165.24
+    },
+    {
+      "melody_register": 2146,
+      "bass_register": 0,
+      "tremolo_cycles": 2,
+      "melody_hz": 126.025,
+      "bass_hz": 0.0,
+      "seconds": 0.2294,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2146,
+      "bass_register": 851,
+      "tremolo_cycles": 5,
+      "melody_hz": 126.025,
+      "bass_hz": 49.975,
+      "seconds": 0.5734,
+      "melody_register_repeat": 2501.856,
+      "melody_hz_repeat": 146.922
+    },
+    {
+      "melody_register": 2025,
+      "bass_register": 0,
+      "tremolo_cycles": 2,
+      "melody_hz": 118.919,
+      "bass_hz": 0.0,
+      "seconds": 0.2294,
+      "melody_register_repeat": 2358.053,
+      "melody_hz_repeat": 138.477
+    },
+    {
+      "melody_register": 2145,
+      "bass_register": 1072,
+      "tremolo_cycles": 12,
+      "melody_hz": 125.966,
+      "bass_hz": 62.954,
+      "seconds": 1.3762,
+      "melody_register_repeat": 2500.667,
+      "melody_hz_repeat": 146.853
+    }
+  ],
+  "coda": [
+    {
+      "melody_register": 5001,
+      "tremolo_cycles": 10,
+      "melody_hz": 293.686,
+      "seconds": 0.9012
+    },
+    {
+      "melody_register": 4455,
+      "tremolo_cycles": 4,
+      "melody_hz": 261.621,
+      "seconds": 0.3605
+    },
+    {
+      "melody_register": 3969,
+      "tremolo_cycles": 10,
+      "melody_hz": 233.081,
+      "seconds": 0.9012
+    },
+    {
+      "melody_register": 3746,
+      "tremolo_cycles": 3,
+      "melody_hz": 219.985,
+      "seconds": 0.2703
+    },
+    {
+      "melody_register": 3746,
+      "tremolo_cycles": 15,
+      "melody_hz": 219.985,
+      "seconds": 1.3518
+    }
+  ],
+  "unused_coda_bass_registers": [
+    1114,
+    1250,
+    1575,
+    1487,
+    1487
+  ]
+}

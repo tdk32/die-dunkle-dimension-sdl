@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://djrhvi8bcoc6r"]
+
+[ext_resource type="Script" path="res://scripts/combat/combat_field_controller.gd" id="1_058h8"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_qsysc"]
+
+[node name="CombatField" type="Node2D"]
+script = ExtResource("1_058h8")
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_qsysc")]
+
+[node name="CombatMapLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+
+[node name="CombatActorLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+z_index = 10
+
+[node name="CombatEffectLayer" type="TileMapLayer" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+z_index = 11

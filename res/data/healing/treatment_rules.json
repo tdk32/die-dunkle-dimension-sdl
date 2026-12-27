@@ -1,0 +1,180 @@
+{
+  "rules": [
+    {
+      "rule_id": "vitality_hypochondrius",
+      "healer_id": "hypochondrius",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnc.prg Z. 1038-1039 (Z=80-4*(CH-SU):IFZ<10THENZ=10; POKE49230/49231 = PEEK49232/49233)",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_hypochondrius",
+      "healer_id": "hypochondrius",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnc.prg Z. 1032-1033 (Z=4*PEEK(49245)-CH:IFZ<2THENZ=2; POKE49245,0)",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_simulantus",
+      "healer_id": "simulantus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnd.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_simulantus",
+      "healer_id": "simulantus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnd.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_appendicus",
+      "healer_id": "appendicus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twne.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_appendicus",
+      "healer_id": "appendicus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twne.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_apothekus",
+      "healer_id": "apothekus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnf.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_apothekus",
+      "healer_id": "apothekus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnf.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_infarktus",
+      "healer_id": "infarktus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twng.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_infarktus",
+      "healer_id": "infarktus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twng.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_exitus",
+      "healer_id": "exitus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnh.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_exitus",
+      "healer_id": "exitus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnh.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_virus",
+      "healer_id": "virus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twni.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_virus",
+      "healer_id": "virus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twni.prg Z. 1032-1033",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "vitality_krummfus",
+      "healer_id": "krummfus",
+      "treatment_type": "vitality",
+      "target_field": "vitality",
+      "effect_rule": { "mode": "full_restore" },
+      "cost_rule": { "mode": "vitality_scaled", "base_cost": 80, "charisma_multiplier": 4, "minimum_gold_cost": 10 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnj.prg Z. 1038-1039",
+      "confidence": "high"
+    },
+    {
+      "rule_id": "poison_krummfus",
+      "healer_id": "krummfus",
+      "treatment_type": "poison",
+      "target_field": "poison_level",
+      "effect_rule": { "mode": "set_zero" },
+      "cost_rule": { "mode": "poison_scaled", "poison_multiplier": 4, "minimum_gold_cost": 2 },
+      "confirmation_required": true,
+      "source_reference": "ddd.twnj.prg Z. 1032-1033",
+      "confidence": "high"
+    }
+  ]
+}

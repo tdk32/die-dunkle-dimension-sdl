@@ -1,0 +1,187 @@
+{
+  "quests": [
+	{
+	  "completion_conditions": [
+		{
+		  "flag_id": "original_49352_mubrak_reported_to_king",
+		  "value": true
+		}
+	  ],
+	  "confidence": "high",
+	  "display_name": "Mubrak dem Koenig melden",
+	  "quest_id": "king_mubrak_location_reward",
+	  "repeat_policy": "repeat_dialogue_no_reward",
+	  "rewards": [
+		{
+		  "gold": 2000
+		}
+	  ],
+	  "source_reference": "source/full/ddd.twnc.prg lines 440, 2000-2030; reverse-engineering-dschwen/FLAGS.md line 215",
+	  "start_conditions": [],
+	  "steps": [
+		{
+		  "completion_flag_id": "original_49352_mubrak_reported_to_king",
+		  "consume_items": [],
+		  "grant_items": [],
+		  "keyword_id": "kw_mubr",
+		  "location_id": "castle",
+		  "map_mutations": [],
+		  "next_step_ids": [],
+		  "npc_id": "castle_king_01",
+		  "prerequisite_flags": [],
+		  "required_items": [],
+		  "reward": {
+			"gold": 2000
+		  },
+		  "set_flags": [
+            "original_49352_mubrak_reported_to_king"
+		  ],
+		  "step_id": "report_mubrak_coordinates"
+		}
+	  ]
+	},
+	{
+	  "completion_conditions": [
+		{
+		  "flag_id": "original_49260_blasrohr_obtained",
+		  "value": true
+		}
+	  ],
+	  "confidence": "high",
+	  "display_name": "Blasrohr vom Waffenschmied",
+	  "quest_id": "mubrak_blasrohr_purchase",
+	  "repeat_policy": "repeat_dialogue_no_reward",
+	  "rewards": [],
+	  "source_reference": "source/full/ddd.twnj.prg lines 449, 2200-2230; reverse-engineering-dschwen/FLAGS.md line 107",
+	  "start_conditions": [],
+	  "steps": [
+		{
+		  "completion_flag_id": "original_49260_blasrohr_obtained",
+		  "consume_items": [],
+		  "grant_items": [
+            "blasrohr"
+		  ],
+		  "keyword_id": "kw_blas",
+		  "location_id": "mubrak",
+		  "map_mutations": [],
+		  "next_step_ids": [],
+		  "npc_id": "mubrak_weaponsmith_01",
+		  "prerequisite_flags": [],
+		  "required_items": [],
+		  "reward": {},
+		  "set_flags": [
+            "original_49260_blasrohr_obtained"
+		  ],
+		  "step_id": "buy_blasrohr"
+		}
+	  ]
+	},
+	{
+	  "completion_conditions": [
+		{
+		  "flag_id": "original_49272_magic_armor_obtained",
+		  "value": true
+		}
+	  ],
+	  "confidence": "high",
+	  "display_name": "Ruestungsquiz beim Ruestungsmacher",
+	  "quest_id": "damraskan_magic_armor_quiz",
+	  "repeat_policy": "no_repeat_generic_fallback",
+	  "rewards": [],
+	  "source_reference": "source/full/ddd.twnh.prg lines 418, 1135-1180; reverse-engineering-dschwen/FLAGS.md line 123; data/enemies/combat_enemy_stats.json (TROLL/BALROG/DRACHE experience_reward Kreuzverifikation)",
+	  "start_conditions": [],
+	  "steps": [
+		{
+		  "completion_flag_id": "original_49272_magic_armor_obtained",
+		  "consume_items": [],
+		  "grant_items": [],
+		  "keyword_id": "kw_held",
+		  "location_id": "damraskan",
+		  "map_mutations": [],
+		  "next_step_ids": [],
+		  "npc_id": "damraskan_armorer_01",
+		  "prerequisite_flags": [],
+		  "required_items": [],
+		  "reward": {},
+		  "set_flags": [
+            "original_49272_magic_armor_obtained"
+		  ],
+		  "step_id": "answer_experience_quiz"
+		}
+	  ]
+	},
+	{
+	  "completion_conditions": [
+		{
+		  "flag_id": "original_49264_elbenbogen_obtained",
+		  "value": true
+		}
+	  ],
+	  "confidence": "high",
+	  "display_name": "Elbenbogen vom Waffenschmied",
+	  "quest_id": "gaht_elbenbogen_purchase",
+	  "repeat_policy": "no_repeat_generic_fallback",
+	  "rewards": [],
+	  "source_reference": "source/full/ddd.twnf.prg lines 417, 1144-1153; reverse-engineering-dschwen/FLAGS.md line 111",
+	  "start_conditions": [],
+	  "steps": [
+		{
+		  "completion_flag_id": "original_49264_elbenbogen_obtained",
+		  "consume_items": [],
+		  "grant_items": [
+            "elbenbogen"
+		  ],
+		  "keyword_id": "kw_thyr",
+		  "location_id": "gaht",
+		  "map_mutations": [],
+		  "next_step_ids": [],
+		  "npc_id": "gaht_weaponsmith_01",
+		  "prerequisite_flags": [],
+		  "required_items": [],
+		  "reward": {},
+		  "set_flags": [
+            "original_49264_elbenbogen_obtained"
+		  ],
+		  "step_id": "buy_elbenbogen"
+		}
+	  ]
+	},
+	{
+	  "completion_conditions": [
+		{
+		  "flag_id": "original_49349_eichendolch_obtained",
+		  "value": true
+		}
+	  ],
+	  "confidence": "high",
+	  "display_name": "Eichendolch vom Feuerteufel",
+	  "quest_id": "mubrak_eichendolch_gift",
+	  "repeat_policy": "no_repeat_generic_fallback",
+	  "rewards": [],
+	  "source_reference": "source/full/ddd.twnj.prg lines 442, 1210-1212; reverse-engineering-dschwen/FLAGS.md line 212",
+	  "start_conditions": [],
+	  "steps": [
+		{
+		  "completion_flag_id": "original_49349_eichendolch_obtained",
+		  "consume_items": [],
+		  "grant_items": [
+            "eichendolch"
+		  ],
+		  "keyword_id": "kw_eich",
+		  "location_id": "mubrak",
+		  "map_mutations": [],
+		  "next_step_ids": [],
+		  "npc_id": "mubrak_fire_devil_01",
+		  "prerequisite_flags": [],
+		  "required_items": [],
+		  "reward": {},
+		  "set_flags": [
+            "original_49349_eichendolch_obtained"
+		  ],
+		  "step_id": "give_eichendolch"
+		}
+	  ]
+	}
+  ],
+  "schema_version": 1
+}

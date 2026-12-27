@@ -1,0 +1,266 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/character/character_creation_controller.gd" id="1_ccc01"]
+[ext_resource type="Texture2D" path="res://assets/character/name_entry_header.png" id="2_header"]
+[ext_resource type="Script" path="res://scripts/character/character_name_field_view.gd" id="3_field"]
+[ext_resource type="Script" path="res://scripts/ui/ddd_bitmap_label.gd" id="4_font"]
+[ext_resource type="Script" path="res://scripts/boot/start_menu_cursor.gd" id="5_cursor"]
+[ext_resource type="Texture2D" path="res://assets/boot/start_menu/start_menu_cursor.png" id="6_cursor_tex"]
+[ext_resource type="Script" path="res://scripts/character/attribute_values_view.gd" id="7_attrvalues"]
+
+[node name="CharacterCreation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ccc01")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Header" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 48.0
+texture = ExtResource("2_header")
+
+[node name="ParagraphLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 64.0
+offset_right = 296.0
+offset_bottom = 88.0
+script = ExtResource("4_font")
+font_color = Color(0.439216, 0.643137, 0.698039, 1)
+text = "ERSTELLEN WIR ZUNÄCHST EINEN NEUEN
+SPIELERCHARAKTER. BITTE GIB DEINEN
+        SPIELERNAMEN EIN:"
+
+[node name="NameFieldView" type="Control" parent="."]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 104.0
+offset_right = 240.0
+offset_bottom = 112.0
+script = ExtResource("3_field")
+
+[node name="GenderQuestionLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 128.0
+offset_right = 296.0
+offset_bottom = 144.0
+script = ExtResource("4_font")
+text = ""
+
+[node name="GenderResultLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 160.0
+offset_right = 320.0
+offset_bottom = 184.0
+script = ExtResource("4_font")
+max_columns = 40
+text = ""
+
+[node name="AttributeIntroLabel" type="Control" parent="."]
+layout_mode = 0
+offset_right = 320.0
+offset_top = 0.0
+offset_bottom = 48.0
+script = ExtResource("4_font")
+font_color = Color(0.439216, 0.643137, 0.698039, 1)
+max_columns = 40
+text = ""
+
+[node name="AttributeValuesHeaderLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 64.0
+offset_right = 320.0
+offset_bottom = 72.0
+script = ExtResource("4_font")
+text = "DEINE EIGENSCHAFTSWERTE:"
+
+[node name="AttributeValuesView" type="Control" parent="."]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 200.0
+script = ExtResource("7_attrvalues")
+
+[node name="StrengthLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 80.0
+offset_right = 152.0
+offset_bottom = 88.0
+script = ExtResource("4_font")
+font_color = Color(0.603922, 0.403922, 0.34902, 1)
+text = "STÄRKE: 5"
+
+[node name="DexterityLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 80.0
+offset_right = 280.0
+offset_bottom = 88.0
+script = ExtResource("4_font")
+font_color = Color(0.721569, 0.780392, 0.435294, 1)
+text = "GESCHICKL.: 5"
+
+[node name="IntelligenceLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 96.0
+offset_right = 152.0
+offset_bottom = 104.0
+script = ExtResource("4_font")
+font_color = Color(0.603922, 0.823529, 0.517647, 1)
+text = "KLUGHEIT: 5"
+
+[node name="CharismaLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 96.0
+offset_right = 280.0
+offset_bottom = 104.0
+script = ExtResource("4_font")
+font_color = Color(0.439216, 0.643137, 0.698039, 1)
+text = "CHARISMA: 5"
+
+[node name="AttackLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 112.0
+offset_right = 168.0
+offset_bottom = 120.0
+script = ExtResource("4_font")
+font_color = Color(0.435294, 0.239216, 0.52549, 1)
+text = ""
+
+[node name="DefenseLabel" type="Control" parent="AttributeValuesView"]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 112.0
+offset_right = 280.0
+offset_bottom = 120.0
+script = ExtResource("4_font")
+font_color = Color(0.435294, 0.309804, 0.145098, 1)
+text = ""
+
+[node name="PrimaryStatPromptLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 320.0
+offset_bottom = 144.0
+script = ExtResource("4_font")
+font_color = Color(0.721569, 0.780392, 0.435294, 1)
+text = "  GIB BITTE DEN ERSTEN BUCHSTABEN DER
+EIGENSCHAFT EIN, DIE BEI DIR PERSÖNLICH
+ BESONDERS AUSGEPRÄGT IST. (S/G/K/C)"
+
+[node name="PrimaryStatPromptHighlightLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 320.0
+offset_bottom = 144.0
+script = ExtResource("4_font")
+text = "
+
+                            S G K C"
+
+[node name="ChosenStatResultLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 320.0
+offset_bottom = 136.0
+script = ExtResource("4_font")
+font_color = Color(0.603922, 0.403922, 0.34902, 1)
+max_columns = 40
+text = ""
+
+[node name="DifficultyPromptLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 144.0
+offset_right = 320.0
+offset_bottom = 192.0
+script = ExtResource("4_font")
+font_color = Color(0.721569, 0.780392, 0.435294, 1)
+text = " SO, NUN WERDE ICH NOCH ZUFÄLLIG EINIGE
+ EIGENSCHAFTSPUNKTE VERTEILEN. IHRE AN-
+  ZAHL HÄNGT VON DEM VON DIR GEWÄHLTEN
+ SCHWIERIGKEITSGRAD AB. WILLST DU ES IN
+   UNSERER WELT LEICHT, MITTEL ODER
+   SCHWER HABEN?"
+
+[node name="DifficultyPromptHighlightLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 144.0
+offset_right = 320.0
+offset_bottom = 192.0
+script = ExtResource("4_font")
+text = "
+
+
+
+                L       M
+   S"
+
+[node name="CombatFocusPromptLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 320.0
+offset_bottom = 136.0
+script = ExtResource("4_font")
+font_color = Color(0.603922, 0.823529, 0.517647, 1)
+text = "  KANNST DU BESSER ANGREIFEN ODER DICH
+  BESSER VERTEIDIGEN?"
+
+[node name="CombatFocusPromptHighlightLabel" type="Control" parent="."]
+layout_mode = 0
+offset_top = 120.0
+offset_right = 320.0
+offset_bottom = 136.0
+script = ExtResource("4_font")
+text = "                   A
+         V"
+
+[node name="FinalTextLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 128.0
+offset_right = 320.0
+offset_bottom = 160.0
+script = ExtResource("4_font")
+font_color = Color(0.345098, 0.552941, 0.262745, 1)
+text = "DIESE EIGENSCHAFTEN KANNST DU IM LAUFE
+DER ZEIT STEIGERN, JEDOCH NICHT ÜBER
+18 HINAUS, DA DIES NEUNZIG PROZENT
+VON PERFEKT IST..."
+
+[node name="FinalConfirmLabel" type="Control" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 176.0
+offset_right = 320.0
+offset_bottom = 184.0
+script = ExtResource("4_font")
+font_color = Color(0.721569, 0.780392, 0.435294, 1)
+max_columns = 40
+text = ""
+
+[node name="PromptCursor" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("5_cursor")
+frame_texture = ExtResource("6_cursor_tex")

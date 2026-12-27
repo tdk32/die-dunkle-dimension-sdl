@@ -1,0 +1,46 @@
+# Baut und prueft das Spiel auf allen drei Systemen; die Pakete haengen an jedem Lauf. Ein Tag wie v1.0 legt sie als Entwurf unter Releases ab.
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-22.04, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      # Umgebungen, die SDL unter Linux zur Laufzeit nutzt; ohne diese Pakete liesse es sie beim Bau weg
+      - if: runner.os == 'Linux'
+        run: >-
+          sudo apt-get update && sudo apt-get install -y ninja-build libasound2-dev libpulse-dev libpipewire-0.3-dev libx11-dev libxext-dev
+          libxrandr-dev libxcursor-dev libxfixes-dev libxi-dev libxss-dev libxtst-dev libxkbcommon-dev libwayland-dev libdecor-0-dev libegl1-mesa-dev
+          libgles2-mesa-dev libdrm-dev libgbm-dev libdbus-1-dev libudev-dev
+      - run: cmake -S . -B build/ci -DCMAKE_BUILD_TYPE=Release -DDDD_DEBUG_INFO=OFF
+      - run: cmake --build build/ci --config Release --parallel
+      - run: ctest --test-dir build/ci -C Release -j 4 --output-on-failure
+        env: { SDL_VIDEO_DRIVER: dummy }
+      - run: cpack -C Release
+        working-directory: build/ci
+      - uses: actions/upload-artifact@v7
+        with:
+          name: die-dunkle-dimension-${{ runner.os }}
+          path: build/ci/*.zip
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { path: pakete, merge-multiple: true }
+      - run: gh release create "$GITHUB_REF_NAME" pakete/*.zip --draft --notes-file docs/release.md --title "Die Dunkle Dimension $GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+        env: { GH_TOKEN: "${{ github.token }}" }

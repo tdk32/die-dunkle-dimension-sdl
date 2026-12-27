@@ -1,0 +1,100 @@
+{
+  "healers": [
+    {
+      "id": "hypochondrius",
+      "display_name": "Hypochondrius",
+      "title": "Heiler",
+      "city_id": "castle",
+      "npc_id": "castle_healer_01",
+      "treatment_rule_ids": ["vitality_hypochondrius", "poison_hypochondrius"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twnc.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Hypochondrius), Z. 1030-1039 (Dialog); Sonderformel BERU: 'HEILEN IST MEIN BERUF.'",
+      "confidence": "high"
+    },
+    {
+      "id": "simulantus",
+      "display_name": "Simulantus",
+      "title": "Heiler",
+      "city_id": "trisdic",
+      "npc_id": "trisdic_healer_01",
+      "treatment_rule_ids": ["vitality_simulantus", "poison_simulantus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twnd.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Simulantus), Z. 1030-1039 (Dialog)",
+      "confidence": "high"
+    },
+    {
+      "id": "appendicus",
+      "display_name": "Appendicus",
+      "title": "Heiler",
+      "city_id": "worthal",
+      "npc_id": "worthal_healer_01",
+      "treatment_rule_ids": ["vitality_appendicus", "poison_appendicus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twne.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Appendicus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 184 ('APPENDICUS Heller Worthal', vermutlich Druckfehler 'Heller'->'Heiler'); Sonderformel BERU: 'ICH BIN DER HEILER DIESER STADT.'",
+      "confidence": "high"
+    },
+    {
+      "id": "apothekus",
+      "display_name": "Apothekus",
+      "title": "Heiler",
+      "city_id": "gaht",
+      "npc_id": "gaht_healer_01",
+      "treatment_rule_ids": ["vitality_apothekus", "poison_apothekus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twnf.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Apothekus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 183",
+      "confidence": "high"
+    },
+    {
+      "id": "infarktus",
+      "display_name": "Infarktus",
+      "title": "Heiler",
+      "city_id": "ackbah",
+      "npc_id": "ackbah_healer_01",
+      "treatment_rule_ids": ["vitality_infarktus", "poison_infarktus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twng.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Infarktus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 244",
+      "confidence": "high"
+    },
+    {
+      "id": "exitus",
+      "display_name": "Exitus",
+      "title": "Heiler",
+      "city_id": "damraskan",
+      "npc_id": "damraskan_healer_01",
+      "treatment_rule_ids": ["vitality_exitus", "poison_exitus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twnh.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Exitus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 215",
+      "confidence": "high"
+    },
+    {
+      "id": "virus",
+      "display_name": "Virus",
+      "title": "Heiler",
+      "city_id": "muspel",
+      "npc_id": "muspel_healer_01",
+      "treatment_rule_ids": ["vitality_virus", "poison_virus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twni.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Virus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 300",
+      "confidence": "high"
+    },
+    {
+      "id": "krummfus",
+      "display_name": "Krummfus",
+      "title": "Heiler",
+      "city_id": "mubrak",
+      "npc_id": "mubrak_healer_01",
+      "treatment_rule_ids": ["vitality_krummfus", "poison_krummfus"],
+      "keyword": "HEIL",
+      "dialogue_keys": ["HEIL", "ENTG", "REGE", "BERU"],
+      "source_reference": "ddd.twnj.prg Z. 262 (Rolle H=4, Tile J=110), Z. 823 (Name Krummfus), Z. 1030-1039 (Dialog); manuals/solution.md Z. 253",
+      "confidence": "high"
+    }
+  ]
+}

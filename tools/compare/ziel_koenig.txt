@@ -1,0 +1,906 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0001_K
+key Up
+wait 90
+shot 0002_Up
+key K
+wait 3
+key O
+wait 3
+key E
+wait 3
+key N
+wait 3
+key Enter
+wait 150
+shot 0003_KOEN
+key Space
+wait 100
+shot 0004_Space
+key Space
+wait 100
+shot 0005_Space
+key J
+wait 100
+shot 0006_J
+key Space
+wait 100
+shot 0007_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0008_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0009_K
+key Up
+wait 90
+shot 0010_Up
+key L
+wait 3
+key A
+wait 3
+key N
+wait 3
+key D
+wait 3
+key Enter
+wait 150
+shot 0011_LAND
+key Space
+wait 100
+shot 0012_Space
+key Space
+wait 100
+shot 0013_Space
+key J
+wait 100
+shot 0014_J
+key Space
+wait 100
+shot 0015_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0016_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0017_K
+key Up
+wait 90
+shot 0018_Up
+key T
+wait 3
+key O
+wait 3
+key C
+wait 3
+key H
+wait 3
+key Enter
+wait 150
+shot 0019_TOCH
+key Space
+wait 100
+shot 0020_Space
+key Space
+wait 100
+shot 0021_Space
+key J
+wait 100
+shot 0022_J
+key Space
+wait 100
+shot 0023_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0024_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0025_K
+key Up
+wait 90
+shot 0026_Up
+key A
+wait 3
+key B
+wait 3
+key K
+wait 3
+key O
+wait 3
+key Enter
+wait 150
+shot 0027_ABKO
+key Space
+wait 100
+shot 0028_Space
+key Space
+wait 100
+shot 0029_Space
+key J
+wait 100
+shot 0030_J
+key Space
+wait 100
+shot 0031_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0032_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0033_K
+key Up
+wait 90
+shot 0034_Up
+key G
+wait 3
+key E
+wait 3
+key S
+wait 3
+key U
+wait 3
+key Enter
+wait 150
+shot 0035_GESU
+key Space
+wait 100
+shot 0036_Space
+key Space
+wait 100
+shot 0037_Space
+key J
+wait 100
+shot 0038_J
+key Space
+wait 100
+shot 0039_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0040_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0041_K
+key Up
+wait 90
+shot 0042_Up
+key G
+wait 3
+key O
+wait 3
+key L
+wait 3
+key D
+wait 3
+key Enter
+wait 150
+shot 0043_GOLD
+key Space
+wait 100
+shot 0044_Space
+key Space
+wait 100
+shot 0045_Space
+key J
+wait 100
+shot 0046_J
+key Space
+wait 100
+shot 0047_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0048_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0049_K
+key Up
+wait 90
+shot 0050_Up
+key N
+wait 3
+key A
+wait 3
+key M
+wait 3
+key E
+wait 3
+key Enter
+wait 150
+shot 0051_NAME
+key Space
+wait 100
+shot 0052_Space
+key Space
+wait 100
+shot 0053_Space
+key J
+wait 100
+shot 0054_J
+key Space
+wait 100
+shot 0055_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0056_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0057_K
+key Up
+wait 90
+shot 0058_Up
+key A
+wait 3
+key B
+wait 3
+key C
+wait 3
+key D
+wait 3
+key Enter
+wait 150
+shot 0059_ABCD
+key Space
+wait 100
+shot 0060_Space
+key Space
+wait 100
+shot 0061_Space
+key J
+wait 100
+shot 0062_J
+key Space
+wait 100
+shot 0063_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0064_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0065_K
+key Up
+wait 90
+shot 0066_Up
+key M
+wait 3
+key U
+wait 3
+key B
+wait 3
+key R
+wait 3
+key Enter
+wait 150
+shot 0067_MUBR
+key J
+wait 100
+shot 0068_J
+key A
+wait 100
+shot 0069_A
+key B
+wait 100
+shot 0070_B
+key C
+wait 100
+shot 0071_C
+key D
+wait 100
+shot 0072_D
+key Space
+wait 100
+shot 0073_Space
+key Space
+wait 100
+shot 0074_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0075_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0076_K
+key Up
+wait 90
+shot 0077_Up
+key M
+wait 3
+key U
+wait 3
+key B
+wait 3
+key R
+wait 3
+key Enter
+wait 150
+shot 0078_MUBR
+key J
+wait 100
+shot 0079_J
+key G
+wait 100
+shot 0080_G
+key H
+wait 100
+shot 0081_H
+key I
+wait 100
+shot 0082_I
+key J
+wait 100
+shot 0083_J
+key Space
+wait 100
+shot 0084_Space
+key Space
+wait 100
+shot 0085_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0086_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0087_K
+key Up
+wait 90
+shot 0088_Up
+key M
+wait 3
+key U
+wait 3
+key B
+wait 3
+key R
+wait 3
+key Enter
+wait 150
+shot 0089_MUBR
+key J
+wait 100
+shot 0090_J
+key E
+wait 100
+shot 0091_E
+key F
+wait 100
+shot 0092_F
+key G
+wait 100
+shot 0093_G
+key H
+wait 100
+shot 0094_H
+key Space
+wait 100
+shot 0095_Space
+key Space
+wait 100
+shot 0096_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0097_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0098_K
+key Up
+wait 90
+shot 0099_Up
+key M
+wait 3
+key U
+wait 3
+key B
+wait 3
+key R
+wait 3
+key Enter
+wait 150
+shot 0100_MUBR
+key N
+wait 100
+shot 0101_N
+key Space
+wait 100
+shot 0102_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0103_WIED
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set character.experience 60000
+place 2 res://scenes/cities/castle.tscn 16 3
+wait 20
+key K
+wait 90
+shot 0104_K
+key Up
+wait 90
+shot 0105_Up
+key K
+wait 3
+key O
+wait 3
+key E
+wait 3
+key N
+wait 3
+key Enter
+wait 150
+shot 0106_KOEN
+key Space
+wait 100
+shot 0107_Space
+key Space
+wait 100
+shot 0108_Space
+key Space
+wait 100
+shot 0109_Space
+key W
+wait 3
+key I
+wait 3
+key E
+wait 3
+key D
+wait 3
+key Enter
+wait 60
+shot 0110_WIED
+wait 60
+shot ende
+save 1

@@ -1,0 +1,64 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/death/death_scene_controller.gd" id="1_death"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ingame_screen.tscn" id="2_ingame"]
+[ext_resource type="Script" path="res://scripts/ui/ddd_bitmap_label.gd" id="3_font"]
+[ext_resource type="Texture2D" path="res://assets/death/death_skull_map_image.png" id="4_skull"]
+
+[node name="DeathScene" type="Node2D"]
+script = ExtResource("1_death")
+
+[node name="IngameScreen" parent="." instance=ExtResource("2_ingame")]
+
+[node name="BoxLabel" type="Control" parent="IngameScreen/ContentRoot/MessageArea"]
+offset_top = 8.0
+offset_right = 128.0
+offset_bottom = 48.0
+mouse_filter = 2
+script = ExtResource("3_font")
+max_columns = 16
+
+[node name="TurnsLabel" type="Control" parent="IngameScreen/ContentRoot/MessageArea"]
+offset_top = 56.0
+offset_right = 128.0
+offset_bottom = 72.0
+mouse_filter = 2
+script = ExtResource("3_font")
+max_columns = 16
+
+[node name="CauseHeaderLabel" type="Control" parent="IngameScreen/ContentRoot/MessageArea"]
+offset_top = 80.0
+offset_right = 128.0
+offset_bottom = 88.0
+mouse_filter = 2
+script = ExtResource("3_font")
+max_columns = 16
+
+[node name="CauseLabel" type="Control" parent="IngameScreen/ContentRoot/MessageArea"]
+offset_top = 88.0
+offset_right = 128.0
+offset_bottom = 104.0
+mouse_filter = 2
+script = ExtResource("3_font")
+max_columns = 16
+
+[node name="CauseOverflowLabel" type="Control" parent="IngameScreen/ContentRoot/StatusLine"]
+offset_right = 128.0
+offset_bottom = 8.0
+mouse_filter = 2
+script = ExtResource("3_font")
+max_columns = 16
+
+[node name="SkullImage" type="Sprite2D" parent="IngameScreen/ContentRoot/GameViewportContainer"]
+visible = false
+position = Vector2(8, 8)
+centered = false
+texture = ExtResource("4_skull")
+
+[node name="SkullMessageLabel" type="Control" parent="IngameScreen/ContentRoot/MessageArea"]
+visible = false
+offset_top = 56.0
+offset_right = 128.0
+offset_bottom = 64.0
+mouse_filter = 2
+script = ExtResource("3_font")

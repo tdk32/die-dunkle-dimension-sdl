@@ -1,0 +1,1500 @@
+{
+  "trisdic_armorer": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twnd.prg Buchstabe 'B' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twnd.prg Buchstabe 'C' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twnd.prg Buchstabe 'D' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twnd.prg Buchstabe 'E' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twnd.prg Buchstabe 'F' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twnd.prg Buchstabe 'H' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twnd.prg Buchstabe 'I' fuer trisdic_armorer; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "trisdic_weaponsmith": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twnd.prg Buchstabe 'B' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twnd.prg Buchstabe 'C' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twnd.prg Buchstabe 'D' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twnd.prg Buchstabe 'E' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twnd.prg Buchstabe 'F' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twnd.prg Buchstabe 'G' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twnd.prg Buchstabe 'H' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twnd.prg Buchstabe 'I' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twnd.prg Buchstabe 'J' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twnd.prg Buchstabe 'K' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twnd.prg Buchstabe 'L' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twnd.prg Buchstabe 'M' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twnd.prg Buchstabe 'O' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twnd.prg Buchstabe 'P' fuer trisdic_weaponsmith; Katalogname ddd.twnd.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "worthal_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twne.prg Buchstabe 'B' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twne.prg Buchstabe 'C' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twne.prg Buchstabe 'D' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twne.prg Buchstabe 'E' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twne.prg Buchstabe 'F' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twne.prg Buchstabe 'H' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twne.prg Buchstabe 'I' fuer worthal_armorer_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "worthal_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twne.prg Buchstabe 'B' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twne.prg Buchstabe 'C' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twne.prg Buchstabe 'D' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twne.prg Buchstabe 'E' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twne.prg Buchstabe 'F' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twne.prg Buchstabe 'G' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twne.prg Buchstabe 'H' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twne.prg Buchstabe 'I' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twne.prg Buchstabe 'J' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twne.prg Buchstabe 'K' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twne.prg Buchstabe 'L' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twne.prg Buchstabe 'M' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twne.prg Buchstabe 'O' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twne.prg Buchstabe 'P' fuer worthal_weaponsmith_01; Katalogname ddd.twne.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "gaht_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twnf.prg Buchstabe 'B' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twnf.prg Buchstabe 'C' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twnf.prg Buchstabe 'D' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twnf.prg Buchstabe 'E' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twnf.prg Buchstabe 'F' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twnf.prg Buchstabe 'H' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twnf.prg Buchstabe 'I' fuer gaht_armorer_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "gaht_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twnf.prg Buchstabe 'B' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twnf.prg Buchstabe 'C' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twnf.prg Buchstabe 'D' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twnf.prg Buchstabe 'E' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twnf.prg Buchstabe 'F' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twnf.prg Buchstabe 'G' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twnf.prg Buchstabe 'H' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twnf.prg Buchstabe 'I' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twnf.prg Buchstabe 'J' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twnf.prg Buchstabe 'K' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twnf.prg Buchstabe 'L' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twnf.prg Buchstabe 'M' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twnf.prg Buchstabe 'O' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twnf.prg Buchstabe 'P' fuer gaht_weaponsmith_01; Katalogname ddd.twnf.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "ackbah_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twng.prg Buchstabe 'B' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twng.prg Buchstabe 'C' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twng.prg Buchstabe 'D' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twng.prg Buchstabe 'E' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twng.prg Buchstabe 'F' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twng.prg Buchstabe 'H' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twng.prg Buchstabe 'I' fuer ackbah_armorer_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "ackbah_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twng.prg Buchstabe 'B' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twng.prg Buchstabe 'C' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twng.prg Buchstabe 'D' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twng.prg Buchstabe 'E' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twng.prg Buchstabe 'F' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twng.prg Buchstabe 'G' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twng.prg Buchstabe 'H' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twng.prg Buchstabe 'I' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twng.prg Buchstabe 'J' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twng.prg Buchstabe 'K' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twng.prg Buchstabe 'L' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twng.prg Buchstabe 'M' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twng.prg Buchstabe 'O' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twng.prg Buchstabe 'P' fuer ackbah_weaponsmith_01; Katalogname ddd.twng.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "damraskan_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twnh.prg Buchstabe 'B' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twnh.prg Buchstabe 'C' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twnh.prg Buchstabe 'D' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twnh.prg Buchstabe 'E' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twnh.prg Buchstabe 'F' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twnh.prg Buchstabe 'H' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twnh.prg Buchstabe 'I' fuer damraskan_armorer_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "damraskan_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twnh.prg Buchstabe 'B' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twnh.prg Buchstabe 'C' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twnh.prg Buchstabe 'D' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twnh.prg Buchstabe 'E' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twnh.prg Buchstabe 'F' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twnh.prg Buchstabe 'G' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twnh.prg Buchstabe 'H' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twnh.prg Buchstabe 'I' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twnh.prg Buchstabe 'J' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twnh.prg Buchstabe 'K' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twnh.prg Buchstabe 'L' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twnh.prg Buchstabe 'M' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twnh.prg Buchstabe 'O' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twnh.prg Buchstabe 'P' fuer damraskan_weaponsmith_01; Katalogname ddd.twnh.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "muspel_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twni.prg Buchstabe 'B' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twni.prg Buchstabe 'C' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twni.prg Buchstabe 'D' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twni.prg Buchstabe 'E' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twni.prg Buchstabe 'F' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twni.prg Buchstabe 'H' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twni.prg Buchstabe 'I' fuer muspel_armorer_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "muspel_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twni.prg Buchstabe 'B' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twni.prg Buchstabe 'C' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twni.prg Buchstabe 'D' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twni.prg Buchstabe 'E' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twni.prg Buchstabe 'F' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twni.prg Buchstabe 'G' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twni.prg Buchstabe 'H' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twni.prg Buchstabe 'I' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twni.prg Buchstabe 'J' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twni.prg Buchstabe 'K' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twni.prg Buchstabe 'L' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twni.prg Buchstabe 'M' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twni.prg Buchstabe 'O' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twni.prg Buchstabe 'P' fuer muspel_weaponsmith_01; Katalogname ddd.twni.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ],
+  "mubrak_armorer_01": [
+    {
+      "category": "armor",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "WAFFENROCK",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50588 (lokaler Index 19); ddd.twnj.prg Buchstabe 'B' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 19)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "LEDERR\u00dcSTUNG",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50589 (lokaler Index 20); ddd.twnj.prg Buchstabe 'C' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 20)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KETTENHEMD",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50590 (lokaler Index 21); ddd.twnj.prg Buchstabe 'D' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 21)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "SCHUPPENPANZER",
+      "base_price": 63,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50591 (lokaler Index 22); ddd.twnj.prg Buchstabe 'E' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 22)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "armor",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "RITTERR\u00dcSTUNG",
+      "base_price": 125,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50592 (lokaler Index 23); ddd.twnj.prg Buchstabe 'F' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 23)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 0,
+      "letter": "H",
+      "catalog_name": "KLEINER SCHILD",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50594 (lokaler Index 25); ddd.twnj.prg Buchstabe 'H' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 25)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "shield",
+      "catalog_index": 1,
+      "letter": "I",
+      "catalog_name": "GROSSER SCHILD",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50595 (lokaler Index 26); ddd.twnj.prg Buchstabe 'I' fuer mubrak_armorer_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 26)",
+      "confidence": "confirmed"
+    }
+  ],
+  "mubrak_weaponsmith_01": [
+    {
+      "category": "weapon",
+      "catalog_index": 1,
+      "letter": "B",
+      "catalog_name": "MESSER",
+      "base_price": 1,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50569 (lokaler Index 0); ddd.twnj.prg Buchstabe 'B' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 0)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 2,
+      "letter": "C",
+      "catalog_name": "DOLCH",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50570 (lokaler Index 1); ddd.twnj.prg Buchstabe 'C' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 1)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 3,
+      "letter": "D",
+      "catalog_name": "KURZSCHWERT",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50571 (lokaler Index 2); ddd.twnj.prg Buchstabe 'D' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 4,
+      "letter": "E",
+      "catalog_name": "HANDBEIL",
+      "base_price": 5,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50572 (lokaler Index 3); ddd.twnj.prg Buchstabe 'E' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 3)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 5,
+      "letter": "F",
+      "catalog_name": "SCHWERT",
+      "base_price": 13,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50573 (lokaler Index 4); ddd.twnj.prg Buchstabe 'F' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 4)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 6,
+      "letter": "G",
+      "catalog_name": "MORGENSTERN",
+      "base_price": 19,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50574 (lokaler Index 5); ddd.twnj.prg Buchstabe 'G' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 5)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 7,
+      "letter": "H",
+      "catalog_name": "KAMPFSTAB",
+      "base_price": 2,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50575 (lokaler Index 6); ddd.twnj.prg Buchstabe 'H' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 6)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 8,
+      "letter": "I",
+      "catalog_name": "BASTARDSCHWERT",
+      "base_price": 16,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50576 (lokaler Index 7); ddd.twnj.prg Buchstabe 'I' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 7)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 9,
+      "letter": "J",
+      "catalog_name": "STREITAXT",
+      "base_price": 23,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50577 (lokaler Index 8); ddd.twnj.prg Buchstabe 'J' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 8)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 10,
+      "letter": "K",
+      "catalog_name": "ZWEIH\u00c4NDER",
+      "base_price": 32,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50578 (lokaler Index 9); ddd.twnj.prg Buchstabe 'K' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 9)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 11,
+      "letter": "L",
+      "catalog_name": "SCHLEUDER",
+      "base_price": 3,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50579 (lokaler Index 10); ddd.twnj.prg Buchstabe 'L' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 10)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 12,
+      "letter": "M",
+      "catalog_name": "KURZBOGEN",
+      "base_price": 10,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50580 (lokaler Index 11); ddd.twnj.prg Buchstabe 'M' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 11)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 14,
+      "letter": "O",
+      "catalog_name": "LANGBOGEN",
+      "base_price": 25,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50582 (lokaler Index 13); ddd.twnj.prg Buchstabe 'O' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 13)",
+      "confidence": "confirmed"
+    },
+    {
+      "category": "weapon",
+      "catalog_index": 15,
+      "letter": "P",
+      "catalog_name": "ARMBRUST",
+      "base_price": 50,
+      "unlimited_stock": true,
+      "source_reference": "ddd.code.prg $C540 Basispreistabelle Adresse 50583 (lokaler Index 14); ddd.twnj.prg Buchstabe 'P' fuer mubrak_weaponsmith_01; Katalogname ddd.twnj.prg Z. 50000-50003 (lokaler Index 14)",
+      "confidence": "confirmed"
+    }
+  ]
+}

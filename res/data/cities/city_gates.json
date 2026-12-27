@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "notes": "Stadttore, die den Durchgang gegen Gold freigeben. Bislang nur Mubrak -- kein anderer Ortstreiber kennt das Schluesselwort STAD als Torfreigabe. Siehe docs/mubrak_city_toll_analysis.md.",
+  "city_gates": [
+    {
+      "gate_id": "mubrak_south_gate",
+      "city_id": "mubrak",
+      "keyword": "STAD",
+      "keyword_echo": "T",
+      "guard_role": "guard",
+      "price": 50,
+      "gate_tile_value": 21,
+      "floor_tile_value": 8,
+      "guard_moves": [
+        {
+          "from": {"x": 16, "y": 35},
+          "to": {"x": 15, "y": 35},
+          "npc_id": "mubrak_guard_09",
+          "poke_address_from": 7385,
+          "poke_address_to": 7384
+        },
+        {
+          "from": {"x": 17, "y": 35},
+          "to": {"x": 18, "y": 35},
+          "npc_id": "mubrak_guard_10",
+          "poke_address_from": 7386,
+          "poke_address_to": 7387
+        }
+      ],
+      "open_check_position": {"x": 16, "y": 35},
+      "source_reference": "source/full/ddd.twnj.prg lines 402, 1001-1011; Kartenpuffer ab 6144 ($1800), Offset = y*35 + x",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,5099 @@
+{
+  "replies": [
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "ABDULLAH"
+      ],
+      "npc_id": "ackbah_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "ALLES KLAR"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "AHANK"
+      ],
+      "npc_id": "ackbah_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "ackbah_guard_09",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "INFARKTUS"
+      ],
+      "npc_id": "ackbah_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH BIN BLIND",
+        "ABER ICH SEHE",
+        "ALLES"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "FATMA"
+      ],
+      "npc_id": "ackbah_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TRINK 'N BIER"
+      ],
+      "health_lines": [
+        "MIR GEHEN GUT"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ALI"
+      ],
+      "npc_id": "ackbah_innkeeper_01",
+      "profession_lines": [
+        "ICH KOCHEN GUT",
+        "ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "OPECS SEGEN",
+        "ÜBER DICH"
+      ],
+      "health_lines": [
+        "ICH LEBE IN",
+        "DEMUT"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "MOHAMMED"
+      ],
+      "npc_id": "ackbah_man_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "PROPHET",
+        "MAHALAHS"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "G64/ddd.twng.prg Z. 820-896 -- Referenzauflage: Z. 866 \"RASTULLAHS\", Z. 895 \"RASTULLAHS/SEGEN ÜBER/DICH\". Es gilt die G64 (Umbenennungen, Abweichung Nr. 171)."
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "ICH HABE VIEL",
+        "ZU TUN"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "RACHIM"
+      ],
+      "npc_id": "ackbah_stablehand_01",
+      "profession_lines": [
+        "ICH ZÜCHTE",
+        "PFERDE"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "MUSTAFA"
+      ],
+      "npc_id": "ackbah_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "ICH BIN ALT",
+        "UND WEISE"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "ÜSELGÜR"
+      ],
+      "npc_id": "ackbah_wise_man_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WEISER GURU"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "SO WEIT GUT"
+      ],
+      "location_id": "ackbah",
+      "name_lines": [
+        "ICH BIN ",
+        "CAMACH"
+      ],
+      "npc_id": "ackbah_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 11,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twng.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "ARCHAROR"
+      ],
+      "npc_id": "black_tower_archaror",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "BORALLUS"
+      ],
+      "npc_id": "black_tower_borallus",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "DIABOLUS"
+      ],
+      "npc_id": "black_tower_diabolus",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "FUCHAR"
+      ],
+      "npc_id": "black_tower_fuchar",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "FULMINICTUS"
+      ],
+      "npc_id": "black_tower_fulminictus",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "HORAX"
+      ],
+      "npc_id": "black_tower_horax",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "NECRONOMOS"
+      ],
+      "npc_id": "black_tower_necronomos",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT,",
+        "DANKE"
+      ],
+      "location_id": "black_tower",
+      "name_lines": [
+        "ICH BIN",
+        "ORTWIN"
+      ],
+      "npc_id": "black_tower_ortwin",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "SCHWARZEN",
+        "ZIRKELS"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnl.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH SINGE",
+        "JETZT WEITER"
+      ],
+      "health_lines": [
+        "PSST"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "DAKTEON"
+      ],
+      "npc_id": "castle_bard_01",
+      "profession_lines": [
+        "PSST"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "'SWAR MIR EINE",
+        "FREUDE, DICH",
+        "KENNENZULERNEN"
+      ],
+      "health_lines": [
+        "GUT - BIS ZUR",
+        "NÄCHSTEN WAHL"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN HELMUT,",
+        "ABER ALLE NENNEN",
+        "MICH 'BIRNE'"
+      ],
+      "npc_id": "castle_blue_suit_man_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "KANZLER IN",
+        "DIESER UNSERER",
+        "DIMENSION"
+      ],
+      "role_number": 13,
+      "self_introduction": false,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "ICH BIN ETWAS",
+        "IM STRESS"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "THEODORUS"
+      ],
+      "npc_id": "castle_cartographer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "GEOGRAPH"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN APPETIT"
+      ],
+      "health_lines": [
+        "BISSCHEN HEISS",
+        "IST'S HIER"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "COROLLUS"
+      ],
+      "npc_id": "castle_cook_01",
+      "profession_lines": [
+        "ICH MACHE HIER",
+        "DAS ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TSCHÜSS. VIEL-",
+        "LEICHT TREFFEN",
+        "WIR UNS MAL",
+        "BERUFLICH"
+      ],
+      "health_lines": [
+        "ICH BIN IMMER",
+        "BLUTGIERIG"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN VULTAN,",
+        "ABER MAN NENNT",
+        "MICH MEIST NUR",
+        "'DIE AXT'"
+      ],
+      "npc_id": "castle_executioner_01",
+      "profession_lines": [
+        "RATE MAL. MAN",
+        "SIEHT DOCH, DASS",
+        "ICH HENKER BIN"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "SEI TAPFER"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "ATOR"
+      ],
+      "npc_id": "castle_fighter_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "SCHWERTMEISTER"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH BEOBACHTE",
+        "DICH GENAU"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "GROSSARTIG"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN DER",
+        "SCHATZWÄCHTER"
+      ],
+      "npc_id": "castle_guard_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "SCHATZWÄCHTER"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_09",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_guard_10",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "HYPOCHONDRIUS"
+      ],
+      "npc_id": "castle_healer_01",
+      "profession_lines": [
+        "HEILEN IST MEIN",
+        "BERUF"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL SPASS",
+        "NOCH, HAHA"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "HARLEKIN"
+      ],
+      "npc_id": "castle_jester_01",
+      "profession_lines": [
+        "ICH HIER DER",
+        "HOFNARR"
+      ],
+      "role_number": 16,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "RETTE UNSERE",
+        "WELT"
+      ],
+      "health_lines": [
+        "MIR GEHT ES",
+        "ZWAR GUT, ABER",
+        "MEIN LAND IST",
+        "KRANK"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "CASIODORUS REX"
+      ],
+      "npc_id": "castle_king_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "KÖNIG DIESES",
+        "LANDES"
+      ],
+      "role_number": 12,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "LEBE WOHL"
+      ],
+      "health_lines": [
+        "GUT, DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "GUNLI"
+      ],
+      "npc_id": "castle_maid_01",
+      "profession_lines": [
+        "ICH BIN NUR",
+        "EINE MAGD"
+      ],
+      "role_number": 15,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ZAHLE PÜNKTLICH",
+        "DEINE STEUERN"
+      ],
+      "health_lines": [
+        "GEHT SO, DANKE",
+        "DER NACHFRAGE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "TORQUILL"
+      ],
+      "npc_id": "castle_officer_01",
+      "profession_lines": [
+        "ICH BIN DES",
+        "KÖNIGS SHERIFF"
+      ],
+      "role_number": 11,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GEHST DU JETZT",
+        "ENDLICH"
+      ],
+      "health_lines": [
+        "ICH BIN ER-",
+        "KÄLTET"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "HAFLAR"
+      ],
+      "npc_id": "castle_old_man_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "HAUSHOFMEISTER",
+        "DES KÖNIGS"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_patrol_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 6-7, 260, 820-896 und DATA 51000"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_patrol_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 6-7, 260, 820-896 und DATA 51000"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_patrol_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 6-7, 260, 820-896 und DATA 51000"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "SEHR GUT,",
+        "DANKE"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "castle_patrol_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 6-7, 260, 820-896 und DATA 51000"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH WERDE FÜR",
+        "DICH BETEN"
+      ],
+      "health_lines": [
+        "ICH BIN TOTAL",
+        "BESOFFEN VOM",
+        "MESSWEIN"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN PATER",
+        "ANTONIUS"
+      ],
+      "npc_id": "castle_priest_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "PRIESTER DIESES",
+        "SCHLOSSES"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "RETTE UNSERE",
+        "TOCHTER"
+      ],
+      "health_lines": [
+        "ICH BIN VER-",
+        "ZWEIFELT"
+      ],
+      "location_id": "castle",
+      "name_lines": [
+        "ICH BIN ",
+        "THEA"
+      ],
+      "npc_id": "castle_queen_01",
+      "profession_lines": [
+        "ICH BIN DIE",
+        "FRAU DES",
+        "KÖNIGS"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnc.prg lines 820-896",
+      "when_flag_set": [
+        {
+          "flag_id": "original_49358_dragon_claw_obtained_from_princess",
+          "lines": {
+            "health_lines": [
+              "GUT, DANKE"
+            ],
+            "farewell_lines": [
+              "LEBE WOHL"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "TEMUCHIN"
+      ],
+      "npc_id": "damraskan_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN HUNGER"
+      ],
+      "health_lines": [
+        "ALLES KLAR"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "TALENC"
+      ],
+      "npc_id": "damraskan_cook_01",
+      "profession_lines": [
+        "ICH BEREITE DAS",
+        "ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "DAS LICHT SEI",
+        "MIT DIR"
+      ],
+      "health_lines": [
+        "DEN UMSTÄNDEN",
+        "ENTSPRECHEND"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "MIKAH"
+      ],
+      "npc_id": "damraskan_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HEUTE BLAU,",
+        "UND MORGEN",
+        "BLAU..."
+      ],
+      "health_lines": [
+        "ISCH BIN",
+        "TOTAL ZU"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "EDIPON"
+      ],
+      "npc_id": "damraskan_drunkard_01",
+      "profession_lines": [
+        "ISCH BIN",
+        "ARBEITSCHLOS",
+        "UND SAUF' MIR",
+        "EIN' AN"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "damraskan_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "EXITUS"
+      ],
+      "npc_id": "damraskan_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH FÜHLE",
+        "GROSSES UNHEIL"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "ORPHA"
+      ],
+      "npc_id": "damraskan_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GEH' MAL WAS",
+        "TRINKEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "SELVER"
+      ],
+      "npc_id": "damraskan_innkeeper_01",
+      "profession_lines": [
+        "ICH BIN HIER",
+        "DER WIRT"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GRÜSS GOTT"
+      ],
+      "health_lines": [
+        "FEI GUAT"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "DER WASTL"
+      ],
+      "npc_id": "damraskan_leather_man_01",
+      "profession_lines": [
+        "I BIN A",
+        "BAYER"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GRÜSS GOTT"
+      ],
+      "health_lines": [
+        "FEI GUAT"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "DER WASTL"
+      ],
+      "npc_id": "damraskan_leather_man_02",
+      "profession_lines": [
+        "I BIN A",
+        "BAYER"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MACH'S GUT"
+      ],
+      "health_lines": [
+        "ICH BIN",
+        "ÜBERARBEITET"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "JOYLA"
+      ],
+      "npc_id": "damraskan_waitress_01",
+      "profession_lines": [
+        "ICH BEDIENE",
+        "UND SCHMEISSE",
+        "DIE BESOFFENEN",
+        "'RAUS"
+      ],
+      "role_number": 13,
+      "self_introduction": false,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "GRIF"
+      ],
+      "npc_id": "damraskan_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "GEHT SO"
+      ],
+      "location_id": "damraskan",
+      "name_lines": [
+        "ICH BIN ",
+        "SHANIN"
+      ],
+      "npc_id": "damraskan_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnh.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "GARWIN"
+      ],
+      "npc_id": "gaht_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HANDLE WEISE"
+      ],
+      "health_lines": [
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "BENNT"
+      ],
+      "npc_id": "gaht_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "ICH BIN GANZ",
+        "ZUFRIEDEN"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "IJALE"
+      ],
+      "npc_id": "gaht_elf_girl_01",
+      "profession_lines": [
+        "ICH BIN EINE",
+        "BARDIN"
+      ],
+      "role_number": 16,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH WILL, DASS",
+        "WIEDER DIE SONNE",
+        "SCHEINT. RETTE",
+        "UNSERE WELT"
+      ],
+      "health_lines": [
+        "ICH HABE EIN",
+        "WENIG WEIN GE-",
+        "TRUNKEN"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "THYRA"
+      ],
+      "npc_id": "gaht_elf_girl_02",
+      "profession_lines": [
+        "ICH BIN DIE",
+        "PRINZESSIN DER",
+        "ELFEN"
+      ],
+      "role_number": 15,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "gaht_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "APOTHEKUS"
+      ],
+      "npc_id": "gaht_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH BIN BLIND",
+        "ABER ICH SEHE",
+        "ALLES"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "CHREOLA"
+      ],
+      "npc_id": "gaht_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TRINK 'N BIER"
+      ],
+      "health_lines": [
+        "ICH BIN GANZ",
+        "ZUFRIEDEN"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "ELROND"
+      ],
+      "npc_id": "gaht_innkeeper_01",
+      "profession_lines": [
+        "ICH BEDIENE UND",
+        "MACH'S ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "ICH HABE VIEL",
+        "ZU TUN"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "ANATOL"
+      ],
+      "npc_id": "gaht_stablehand_01",
+      "profession_lines": [
+        "ICH ZÜCHTE",
+        "EINHÖRNER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "ELRIK"
+      ],
+      "npc_id": "gaht_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "THELOM"
+      ],
+      "npc_id": "gaht_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "MAN SCHLÄGT",
+        "SICH SO DURCH"
+      ],
+      "location_id": "gaht",
+      "name_lines": [
+        "ICH BIN ",
+        "QUESTOR"
+      ],
+      "npc_id": "gaht_young_elf_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "GEWANDTER DIEB"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnf.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "HARP"
+      ],
+      "npc_id": "mubrak_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HAB' MITLEID"
+      ],
+      "health_lines": [
+        "ICH HABE",
+        "HUNGER"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "ZAMAK"
+      ],
+      "npc_id": "mubrak_beggar_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "BETTLER"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HAU 'REIN"
+      ],
+      "health_lines": [
+        "MIR IST HEISS"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "RASKELL"
+      ],
+      "npc_id": "mubrak_cook_01",
+      "profession_lines": [
+        "ICH BEREITE DAS",
+        "ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_02",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_03",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_04",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_05",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_06",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "PECH IM SPIEL,",
+        "GLÜCK IN DER",
+        "LIEBE"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CALHAN"
+      ],
+      "npc_id": "mubrak_croupier_07",
+      "profession_lines": [
+        "ICH BIN DER",
+        "CROUPIER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "DAS LICHT SEI",
+        "MIT DIR"
+      ],
+      "health_lines": [
+        "DEN UMSTÄNDEN",
+        "ENTSPRECHEND"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "TELLUS"
+      ],
+      "npc_id": "mubrak_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TSCHÜS"
+      ],
+      "health_lines": [
+        "MIR IST KALT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN T'KUL"
+      ],
+      "npc_id": "mubrak_fire_devil_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DIENER FULGARS"
+      ],
+      "role_number": 8.5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ADIEU, CHERIE"
+      ],
+      "health_lines": [
+        "DAS GESCHÄFT",
+        "LÄUFT GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "JEANETTE"
+      ],
+      "npc_id": "mubrak_girl_01",
+      "profession_lines": [
+        "ICH VERKAUFE",
+        "MEINEN KÖRPER"
+      ],
+      "role_number": 13,
+      "self_introduction": false,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_09",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "mubrak_guard_10",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "KRUMMFUS"
+      ],
+      "npc_id": "mubrak_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "DAS RHEUMA",
+        "PLAGT MICH"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "MERRIL"
+      ],
+      "npc_id": "mubrak_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUCK DOCH MAL"
+      ],
+      "health_lines": [
+        "GEHT SO"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "CYDREN"
+      ],
+      "npc_id": "mubrak_man_01",
+      "profession_lines": [
+        "ICH LEITE DIESE",
+        "PEEP SHOW"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "LEBE WOHL"
+      ],
+      "health_lines": [
+        "BESCHISSEN"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ARNOR"
+      ],
+      "npc_id": "mubrak_player_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRIEGER"
+      ],
+      "role_number": 8.8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "DOMICK"
+      ],
+      "npc_id": "mubrak_player_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SPIELER"
+      ],
+      "role_number": 8.3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "ICH BIN",
+        "PLEITE"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN GREG"
+      ],
+      "npc_id": "mubrak_player_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SPIELER"
+      ],
+      "role_number": 8.1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VIEL GLÜCK"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKEGEHT SO"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "JERINT"
+      ],
+      "npc_id": "mubrak_player_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SPIELER"
+      ],
+      "role_number": 8.2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TSCHÜS"
+      ],
+      "health_lines": [
+        "ICH HABE",
+        "KOPFSCHMERZEN"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "LIZETH"
+      ],
+      "npc_id": "mubrak_waitress_01",
+      "profession_lines": [
+        "ICH BIN DIE",
+        "KELLNERIN"
+      ],
+      "role_number": 15,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "LAYTHON"
+      ],
+      "npc_id": "mubrak_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "GEHT SO"
+      ],
+      "location_id": "mubrak",
+      "name_lines": [
+        "ICH BIN ",
+        "SHERRAR"
+      ],
+      "npc_id": "mubrak_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnj.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "GWENDALL"
+      ],
+      "npc_id": "muspel_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN HUNGER"
+      ],
+      "health_lines": [
+        "ES MUSS JA"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "OSMOND"
+      ],
+      "npc_id": "muspel_cook_01",
+      "profession_lines": [
+        "ICH BEREITE DAS",
+        "ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "DAS LICHT SEI",
+        "MIT DIR"
+      ],
+      "health_lines": [
+        "DEN UMSTÄNDEN",
+        "ENTSPRECHEND"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "REWAN"
+      ],
+      "npc_id": "muspel_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "VERZIEH DICH"
+      ],
+      "health_lines": [
+        "ICH BIN",
+        "ETWAS MÜDE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "TRENCA"
+      ],
+      "npc_id": "muspel_dwarf_girl_01",
+      "profession_lines": [
+        "ICH TRINKE"
+      ],
+      "role_number": 13,
+      "self_introduction": false,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GLÜCK AUF"
+      ],
+      "health_lines": [
+        "GEHT SO"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "GUMBERT"
+      ],
+      "npc_id": "muspel_employee_01",
+      "profession_lines": [
+        "ICH BIN IM",
+        "BERGBAU TÄTIG"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_09",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_10",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "muspel_guard_11",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "VIRUS"
+      ],
+      "npc_id": "muspel_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH FÜHLE",
+        "GROSSES UNHEIL"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "HEBEN"
+      ],
+      "npc_id": "muspel_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "COGITO ERGO",
+        "SUM"
+      ],
+      "health_lines": [
+        "ES GEHT",
+        "MIR GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "JIOVAN"
+      ],
+      "npc_id": "muspel_old_man_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DENKER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "WEITERARBEITEN"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "EIN SCHMIED"
+      ],
+      "npc_id": "muspel_smith_08",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SCHMIED"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "THORMIN"
+      ],
+      "npc_id": "muspel_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "GEHT SO"
+      ],
+      "location_id": "muspel",
+      "name_lines": [
+        "ICH BIN ",
+        "ALFIN"
+      ],
+      "npc_id": "muspel_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twni.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "GUNDOLF"
+      ],
+      "npc_id": "trisdic_armorer",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TRINK 'N BIER"
+      ],
+      "health_lines": [
+        "ICH HAB' LEICHT",
+        "EINEN IM KAHN"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "QUORUS"
+      ],
+      "npc_id": "trisdic_cook_01",
+      "profession_lines": [
+        "ICH BEDIENE UND",
+        "MACH'S ESSEN"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "ESIK"
+      ],
+      "npc_id": "trisdic_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "trisdic_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "SIMULANTUS"
+      ],
+      "npc_id": "trisdic_healer_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "HEILER"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH BIN ALT",
+        "UND SCHWACH"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "AUGHRA"
+      ],
+      "npc_id": "trisdic_herbalist_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "KRÄUTERWEIB"
+      ],
+      "role_number": 14,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ISCH MUSCH",
+        "GLEICH KOTSCHEN,",
+        "RÜÜÜÜHHLPPSSS"
+      ],
+      "health_lines": [
+        "ISCH BIN TOTAL",
+        "BESCHOFFEN"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "ZACHARION"
+      ],
+      "npc_id": "trisdic_old_man_01",
+      "profession_lines": [
+        "ISCH TRINKE UM",
+        "SCHU VERGESCHEN.",
+        "HICKS"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "CASPARIUS"
+      ],
+      "npc_id": "trisdic_weaponsmith",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "ICH KANN NICHT",
+        "KLAGEN"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "ZAISTER"
+      ],
+      "npc_id": "trisdic_wizard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "LEBE WOHL"
+      ],
+      "health_lines": [
+        "ICH BIN SAUER"
+      ],
+      "location_id": "trisdic",
+      "name_lines": [
+        "ICH BIN ",
+        "HELENA"
+      ],
+      "npc_id": "trisdic_woman_01",
+      "profession_lines": [
+        "ICH SUCHE",
+        "MEINEN MANN"
+      ],
+      "role_number": 15,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnd.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "ASPENSOR"
+      ],
+      "npc_id": "white_circle_aspensor",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "CHROLON"
+      ],
+      "npc_id": "white_circle_chrolon",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "DISDYCHUS"
+      ],
+      "npc_id": "white_circle_disdychus",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "GARTHIM"
+      ],
+      "npc_id": "white_circle_garthim",
+      "profession_lines": [
+        "ICH BIN DER",
+        "MEISTER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "HARCON"
+      ],
+      "npc_id": "white_circle_harcon",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "JAANTH"
+      ],
+      "npc_id": "white_circle_jaanth",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN RALPH"
+      ],
+      "npc_id": "white_circle_ralph",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN ",
+        "SCHMENDRIK"
+      ],
+      "npc_id": "white_circle_schmendrik",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS JETZT",
+        "MEDITIEREN. GEH",
+        "IN FRIEDEN."
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "white_circle",
+      "name_lines": [
+        "ICH BIN VULPA"
+      ],
+      "npc_id": "white_circle_vulpa",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "ZAUBERER DES",
+        "WEISSEN",
+        "ZIRKELS"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twnk.prg lines 820-882"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN OLOF"
+      ],
+      "npc_id": "worthal_armorer_01",
+      "profession_lines": [
+        "ICH FERTIGE",
+        "RÜSTUNGEN"
+      ],
+      "role_number": 2,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN WIND"
+      ],
+      "health_lines": [
+        "ICH HABE HART",
+        "GEARBEITET"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "RAGNAR"
+      ],
+      "npc_id": "worthal_carpenter_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "WERFTMEISTER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN WIND"
+      ],
+      "health_lines": [
+        "ICH HABE HART",
+        "GEARBEITET"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "RAGNAR"
+      ],
+      "npc_id": "worthal_carpenter_02",
+      "profession_lines": [
+        "ICH BIN DER",
+        "WERFTMEISTER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTEN WIND"
+      ],
+      "health_lines": [
+        "ICH HABE HART",
+        "GEARBEITET"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "RAGNAR"
+      ],
+      "npc_id": "worthal_carpenter_03",
+      "profession_lines": [
+        "ICH BIN DER",
+        "WERFTMEISTER"
+      ],
+      "role_number": 9,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ISS TÜCHTIG"
+      ],
+      "health_lines": [
+        "GEHT SO, DANKE",
+        "DER NACHFRAGE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "KULINARUS"
+      ],
+      "npc_id": "worthal_cook_01",
+      "profession_lines": [
+        "RATE MAL - MAN",
+        "SIEHT DOCH, DASS",
+        "ICH HIER DAS",
+        "ESSEN MACHE"
+      ],
+      "role_number": 5,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "RICLAN"
+      ],
+      "npc_id": "worthal_druid_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "DRUIDE"
+      ],
+      "role_number": 10,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_moving_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_moving_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_02",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_03",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_04",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_05",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_06",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "ICH MUSS WEITER",
+        "WACHE SCHIEBEN"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET,",
+        "DANKE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "npc_id": "worthal_guard_07",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "WÄCHTER"
+      ],
+      "role_number": 1,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "HALTE DICH",
+        "IMMER GESUND"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "NATÜRLICH WOHL"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "APPENDICUS"
+      ],
+      "npc_id": "worthal_healer_01",
+      "profession_lines": [
+        "ICH BIN DER",
+        "HEILER DIESER",
+        "STADT"
+      ],
+      "role_number": 4,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "TRINK 'N BIER"
+      ],
+      "health_lines": [
+        "AUSGEZEICHNET"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "DOLPH"
+      ],
+      "npc_id": "worthal_innkeeper_01",
+      "profession_lines": [
+        "ICH BIN HIER",
+        "DER WIRT"
+      ],
+      "role_number": 7,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "GUTE REISE"
+      ],
+      "health_lines": [
+        "ICH BIN ETWAS",
+        "ANGETRUNKEN"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "KÄPT'N HOOK"
+      ],
+      "npc_id": "worthal_old_sailor_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "SEEMANN"
+      ],
+      "role_number": 6,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "KAUF DIR MAL 'N",
+        "PAAR HANTELN"
+      ],
+      "health_lines": [
+        "ICH FÜHLE MICH",
+        "SEHR STARK"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "ARNOLD"
+      ],
+      "npc_id": "worthal_strongman_01",
+      "profession_lines": [
+        "ICH BIN EIN",
+        "BODYBUILDER"
+      ],
+      "role_number": 8,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "BEEHRE MICH",
+        "BALD WIEDER"
+      ],
+      "health_lines": [
+        "GANZ GUT"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ERIK"
+      ],
+      "npc_id": "worthal_weaponsmith_01",
+      "profession_lines": [
+        "ICH MACHE UND",
+        "HANDLE MIT",
+        "WAFFEN"
+      ],
+      "role_number": 3,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    },
+    {
+      "confidence": "high",
+      "farewell_lines": [
+        "MÖGE DIE MAGIE",
+        "MIT DIR SEIN"
+      ],
+      "health_lines": [
+        "GEHT SO, DANKE",
+        "DER NACHFRAGE"
+      ],
+      "location_id": "worthal",
+      "name_lines": [
+        "ICH BIN ",
+        "TECCA"
+      ],
+      "npc_id": "worthal_wizard_01",
+      "profession_lines": [
+        "ICH BIN EINE",
+        "ZAUBERIN"
+      ],
+      "role_number": 16,
+      "self_introduction": true,
+      "source_reference": "source/full/ddd.twne.prg lines 820-896"
+    }
+  ],
+  "schema_version": 1
+}

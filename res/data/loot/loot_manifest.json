@@ -1,0 +1,46 @@
+{
+  "_comment": "Manifest fuer data/loot/*.json (Aufgabenstufe 2, siehe docs/combat_loot_analysis.md). Keine binaere Rohdatenextraktion noetig -- die Goldformel steht als lesbarer BASIC-Text vor, kein tools/extract_loot_data.py erforderlich (siehe Abschnitt 2.1 der Aufgabenstellung: 'Falls feste Tabellen vorhanden sind'; hier liegt eine Formel, keine feste Binaertabelle vor).",
+  "generated_by": "manuelle Transkription aus DDD-Quellcode.bas (Volltext gelesen, keine automatisierte Extraktion)",
+  "source_files": [
+    {
+      "relative_path": "source/full/DDD-Quellcode.bas",
+      "sha256": "db846b0b1614d392b9bc12265c12f82ae0c89466a1f229be085fccf2458992ad",
+      "relevant_lines": "Z. 69-72 (Goldwurf bei Kampfbeginn), Z. 150-153 (Flucht, kein Gold), Z. 156-158 (Sieg), Z. 255-261 (Goldgutschrift/-obergrenze), Z. 473 (FNR-Definition), Z. 504 (Gruppengroesse MZ), Z. 535-538 (Kategorie-Adresse 50900, identisch zur Goldformel)"
+    },
+    {
+      "relative_path": "manuals/manual.md",
+      "sha256": "cb841d0e2ccb3682991582fbad9c695ac17959a300b0ade4c3ba477d6ba24a1d",
+      "relevant_lines": "Z. 328-334 (Goldobergrenze 50000), Z. 2979-3001 (Sieg/Beute-Textbeleg, Tier-Ausnahme, Fluchtstrafe ohne Gold), Z. 3484 (SUCHEN-Funde automatisch genommen, nur zur Abgrenzung)"
+    },
+    {
+      "relative_path": "reverse-engineering-dschwen/FLAGS.md",
+      "sha256": "",
+      "relevant_lines": "Z. 77-82 (Cross-Validierung Speicheradressen 49238-49243: Erfahrung/Stufe/Gold LSB+MSB)"
+    }
+  ],
+  "table_count": 2,
+  "item_id_ranges": {
+    "note": "item_rolls ist in beiden Produktionstabellen leer (kein Original-Itemdrop nach Kampf belegt, siehe docs/combat_loot_analysis.md Abschnitt 0). Falls kuenftig befuellt, referenzieren item_id-Werte dieselben Bereiche wie data/items/weapons.json (0-18), armor.json, shields.json (siehe docs/equipment_system_analysis.md) -- keine neue ID-Zaehlung.",
+    "weapon_id_range": [
+      0,
+      18
+    ],
+    "armor_id_range": [
+      0,
+      6
+    ],
+    "shield_id_range": [
+      0,
+      1
+    ]
+  },
+  "gold_rule": {
+    "formula": "G = roll_base + INT(X * RND(TI) + 1), X = random_span_constant + level * (1 + group_size / group_size_divisor)",
+    "eligibility": "nur Kategorie Monster (category=1), siehe enemy_loot_tables.json",
+    "cap": 50000
+  },
+  "known_uncertainties": [
+    "Enemy-ID-Raum: LootCatalog.get_loot_table_for_enemy() erwartet den CombatEnemyStats-Tabellenindex (identisch zu CombatActorState.metadata['combat_index']), NICHT WorldEncounterData.enemy_original_id. Grund (praezisiert 2026-08-15): die beiden Werteraeume fallen bei der Wasserbegegnung TATSAECHLICH auseinander, aber nicht wegen eines Widerspruchs -- der Leittyp der Begegnung ist Index 2 (PIRATENSCHIFF), die kaempfenden Gruppenmitglieder sind Index 34 (RAEUBER) bzw. 36 (ZAUBERER); der Leittyp kaempft nie mit (Z. 511). Die Beute muss deshalb am tatsaechlichen Kampfgegner haengen, nicht am Leittyp. Der frueher hier zitierte 'Piratenschiff/RAEUBER-Widerspruch' (docs/world_encounter_analysis.md Offene Frage 7) war ein Etikettenfehler und ist aufgeloest, siehe docs/port_vs_original_deviations.md Nr. 63 -- die Entscheidung fuer combat_index bleibt davon unberuehrt und richtig.",
+    "GEKLAERT (nachgetragen 2026-08-20; stand hier als 'Gemischte Begegnungen (mehrere Gegnertypen pro Kampf) sind aktuell nicht modelliert -- die nur-erster-Gegnerslot-zaehlt-Regel (Z. 70 M(0)) ist dadurch ungetestet fuer den Mischfall'): gemischte Gruppen sind seit 2026-08-09 gebaut (EnemyGroupCompositionService/EnemyGroupComposition, Z. 504-514), und der Mischfall IST getestet -- test_loot_roll_service.gd 'test_roll_combat_loot_only_first_enemy_slot_decides_gold_eligibility' setzt ein Tier in Slot 0 und ein Monster in Slot 1 und prueft, dass es kein Gold gibt."
+  ]
+}

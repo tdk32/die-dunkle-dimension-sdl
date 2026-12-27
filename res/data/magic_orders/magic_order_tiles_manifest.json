@@ -1,0 +1,13 @@
+{
+  "converter": "extract_magic_order_maps.py",
+  "converter_version": "1.0.0",
+  "atlas": "assets/generated/magic_orders/magic_order_tiles.png",
+  "palette": "dschwen",
+  "tile_count_per_location": 256,
+  "location_count": 2,
+  "source_hashes": {
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.chrk.prg": "c7df5209bdaac82b48c9b0c9ab1bd9f41967addf7752a57cd6074bbf679b36df",
+    "source/full/ddd.chrl.prg": "d5555953a19402b31d7341f2824b38318603ed3e8b4326b302be599c7600119e"
+  }
+}

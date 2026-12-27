@@ -1,0 +1,403 @@
+{
+  "actor_tile_count": 6,
+  "source_graphic_ids": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    26
+  ],
+  "tile_size": {
+    "width": 16,
+    "height": 16
+  },
+  "atlas_size": {
+    "width": 96,
+    "height": 16
+  },
+  "palette_profile": "dschwen",
+  "background_color_index": 0,
+  "actors": [
+    {
+      "graphic_id": 27,
+      "atlas_position": {
+        "x": 0,
+        "y": 0
+      },
+      "foreground_color_index": 1,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 153,
+        "top_right": 154,
+        "bottom_left": 155,
+        "bottom_right": 156
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1226,
+        "top_right": 1234,
+        "bottom_left": 1242,
+        "bottom_right": 1250
+      },
+      "code_offsets": {
+        "foreground_color": 733,
+        "top_left": 989,
+        "top_right": 1245,
+        "bottom_left": 1501,
+        "bottom_right": 1757
+      },
+      "meaning": {
+        "display_name": "Spieler zu Fuss",
+        "travel_mode": "foot",
+        "confidence": "confirmed"
+      }
+    },
+    {
+      "graphic_id": 28,
+      "atlas_position": {
+        "x": 1,
+        "y": 0
+      },
+      "foreground_color_index": 15,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 161,
+        "top_right": 162,
+        "bottom_left": 163,
+        "bottom_right": 164
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1290,
+        "top_right": 1298,
+        "bottom_left": 1306,
+        "bottom_right": 1314
+      },
+      "code_offsets": {
+        "foreground_color": 734,
+        "top_left": 990,
+        "top_right": 1246,
+        "bottom_left": 1502,
+        "bottom_right": 1758
+      },
+      "meaning": {
+        "display_name": "Pferd",
+        "travel_mode": "horse",
+        "confidence": "confirmed"
+      }
+    },
+    {
+      "graphic_id": 29,
+      "atlas_position": {
+        "x": 2,
+        "y": 0
+      },
+      "foreground_color_index": 1,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 174,
+        "top_right": 162,
+        "bottom_left": 163,
+        "bottom_right": 164
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1394,
+        "top_right": 1298,
+        "bottom_left": 1306,
+        "bottom_right": 1314
+      },
+      "code_offsets": {
+        "foreground_color": 735,
+        "top_left": 991,
+        "top_right": 1247,
+        "bottom_left": 1503,
+        "bottom_right": 1759
+      },
+      "meaning": {
+        "display_name": "Einhorn",
+        "travel_mode": "unicorn",
+        "confidence": "confirmed"
+      }
+    },
+    {
+      "graphic_id": 30,
+      "atlas_position": {
+        "x": 3,
+        "y": 0
+      },
+      "foreground_color_index": 1,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 165,
+        "top_right": 166,
+        "bottom_left": 167,
+        "bottom_right": 168
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1322,
+        "top_right": 1330,
+        "bottom_left": 1338,
+        "bottom_right": 1346
+      },
+      "code_offsets": {
+        "foreground_color": 736,
+        "top_left": 992,
+        "top_right": 1248,
+        "bottom_left": 1504,
+        "bottom_right": 1760
+      },
+      "meaning": {
+        "display_name": "Schiff",
+        "travel_mode": "ship",
+        "confidence": "confirmed"
+      }
+    },
+    {
+      "graphic_id": 31,
+      "atlas_position": {
+        "x": 4,
+        "y": 0
+      },
+      "foreground_color_index": 1,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 245,
+        "top_right": 246,
+        "bottom_left": 247,
+        "bottom_right": 248
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1962,
+        "top_right": 1970,
+        "bottom_left": 1978,
+        "bottom_right": 1986
+      },
+      "code_offsets": {
+        "foreground_color": 737,
+        "top_left": 993,
+        "top_right": 1249,
+        "bottom_left": 1505,
+        "bottom_right": 1761
+      },
+      "meaning": {
+        "display_name": "Feuerechse / Flug",
+        "travel_mode": "flight",
+        "confidence": "confirmed"
+      }
+    },
+    {
+      "graphic_id": 26,
+      "atlas_position": {
+        "x": 5,
+        "y": 0
+      },
+      "foreground_color_index": 1,
+      "background_color_index": 0,
+      "character_indices": {
+        "top_left": 157,
+        "top_right": 158,
+        "bottom_left": 159,
+        "bottom_right": 160
+      },
+      "character_order": [
+        "top_left",
+        "top_right",
+        "bottom_left",
+        "bottom_right"
+      ],
+      "charset_offsets": {
+        "top_left": 1258,
+        "top_right": 1266,
+        "bottom_left": 1274,
+        "bottom_right": 1282
+      },
+      "code_offsets": {
+        "foreground_color": 732,
+        "top_left": 988,
+        "top_right": 1244,
+        "bottom_left": 1500,
+        "bottom_right": 1756
+      },
+      "meaning": {
+        "display_name": "Spieler liegend (betaeubt/tot)",
+        "travel_mode": null,
+        "confidence": "confirmed"
+      }
+    }
+  ],
+  "palette": [
+    {
+      "index": 0,
+      "name": "black",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "name": "white",
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "index": 2,
+      "name": "red",
+      "rgb": [
+        104,
+        55,
+        43
+      ]
+    },
+    {
+      "index": 3,
+      "name": "cyan",
+      "rgb": [
+        112,
+        164,
+        178
+      ]
+    },
+    {
+      "index": 4,
+      "name": "purple",
+      "rgb": [
+        111,
+        61,
+        134
+      ]
+    },
+    {
+      "index": 5,
+      "name": "green",
+      "rgb": [
+        88,
+        141,
+        67
+      ]
+    },
+    {
+      "index": 6,
+      "name": "blue",
+      "rgb": [
+        53,
+        40,
+        121
+      ]
+    },
+    {
+      "index": 7,
+      "name": "yellow",
+      "rgb": [
+        184,
+        199,
+        111
+      ]
+    },
+    {
+      "index": 8,
+      "name": "orange",
+      "rgb": [
+        111,
+        79,
+        37
+      ]
+    },
+    {
+      "index": 9,
+      "name": "brown",
+      "rgb": [
+        67,
+        57,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "light red",
+      "rgb": [
+        154,
+        103,
+        89
+      ]
+    },
+    {
+      "index": 11,
+      "name": "dark grey",
+      "rgb": [
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "index": 12,
+      "name": "grey",
+      "rgb": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "index": 13,
+      "name": "light green",
+      "rgb": [
+        154,
+        210,
+        132
+      ]
+    },
+    {
+      "index": 14,
+      "name": "light blue",
+      "rgb": [
+        108,
+        94,
+        181
+      ]
+    },
+    {
+      "index": 15,
+      "name": "light grey",
+      "rgb": [
+        149,
+        149,
+        149
+      ]
+    }
+  ]
+}

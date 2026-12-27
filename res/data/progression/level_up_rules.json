@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "rule_id": "casiodorus_rex_original",
+      "level_increment": 1,
+      "vitality_rule": {
+        "mode": "absolute_linear_by_level",
+        "base": 54,
+        "per_level": 45,
+        "target": "vitality_max"
+      },
+      "astral_rule": {
+        "mode": "unchanged"
+      },
+      "attribute_rules": {
+        "mode": "training_points",
+        "points_per_level": 2,
+        "target_field": "pending_attribute_training_points"
+      },
+      "attack_rule": {
+        "mode": "training_points",
+        "points_per_level": 1,
+        "target_field": "pending_combat_training_points",
+        "note": "twnc Z. 1206 POKE49344,PEEK(49344)+1 -- der Koenig vergibt je Stufe GENAU EINEN Kampfpunkt. Er ist kein reiner Angriffspunkt: ATOR laesst ihn wahlweise nach ATTA oder PARA fliessen. Bis zum 2026-08-22 stand daneben ein zweites parry_rule mit points_per_level 1 auf DASSELBE target_field; zusammen waeren das zwei Punkte je Stufe gewesen, doppelt so viel wie im Original (Abweichung Nr. 160). Gelesen wurde immer nur attack_rule, der Port war also richtig -- die Falle lag in den Daten. Wer hier eine zweite Regel auf dasselbe target_field legt, macht tests/test_progression_service.gd rot."
+      },
+      "healing_rule": {
+        "vitality": "unchanged",
+        "astral": "unchanged"
+      },
+      "status_clear_rules": [],
+      "maximum_values": {
+        "level": 21
+      },
+      "multiple_level_policy": "all_available",
+      "experience_policy": "retained",
+      "confirmation_required": false,
+      "source_reference": "source/full/ddd.twnc.prg lines 1204-1211",
+      "confidence": "high"
+    }
+  ]
+}

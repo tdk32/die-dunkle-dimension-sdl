@@ -1,0 +1,9 @@
+{
+  "_comment": "Originale Kampf-Goldformel (docs/combat_loot_analysis.md Abschnitt 3/4). G = roll_base + INT(X * RND(TI) + 1), X = random_span_constant + level * (1 + group_size / group_size_divisor). Gilt nur, wenn die Loot-Tabelle des ersten Gegners gold_rule.eligible=true setzt (Kategorie Monster, nicht Tier).",
+  "gold_cap": 50000,
+  "roll_base": 1,
+  "random_span_constant": 20,
+  "group_size_divisor": 16,
+  "source_reference": "DDD-Quellcode.bas Z. 70 (Formel), Z. 257 (Obergrenze 5E4), Z. 473 (FNR-Definition); manuals/manual.md Z. 328-334 (Obergrenze textlich bestaetigt)",
+  "confidence": "confirmed"
+}

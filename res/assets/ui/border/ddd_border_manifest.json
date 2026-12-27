@@ -1,0 +1,250 @@
+{
+  "converter": {
+	"name": "extract_ingame_border.py",
+	"version": "4.0.0"
+  },
+  "created_at_utc": "2026-08-01T12:57:31+00:00",
+  "source": {
+	"source/full/ddd.chra.prg": {
+	  "sha256": "54b7f2c0fb3d6a724f00ba12b047c476872881a7a8d3f4186b4790726abfbce9"
+	},
+	"source/full/ddd.chrm.prg": {
+	  "sha256": "b3d1dd962b23aa3e3cabe9a3ec8c001b4d6b6dc07b7f378175ccaf3cb552e6c5"
+	}
+  },
+  "originality_status": "Vollstaendig native C64-Zeichensatzdaten, live per VICE-MCP gegen eine laufende Dungeon-Sitzung verifiziert (Bildschirm-RAM- und Zeichensatzspeicher-Dump, siehe docs/ingame_border_analysis.md Abschnitt 0.3). Kanten, T-Stueck und alle fuenf Eckformen sind byte-identisch in ddd.chra.prg UND ddd.chrm.prg vorhanden; nur die beiden Namensbanner-Endkappen ($71/$24) weichen zwischen beiden Dateien ab und werden deshalb aus ddd.chrm.prg entnommen. Kein PC-Remake-Ersatz mehr (fruehere Version nutzte border.bmp fuer die Eckenkurve, siehe corner_source_fix_note).",
+  "corner_source_fix_note": "Fruehere Version (siehe Git-Historie) nahm an, es gebe keinen nativen Treffer fuer die Eckenkurve in ddd.chra.prg, und wich auf eine 2x2-mehrheitsentscheid-herunterskalierte border.bmp-Ressource (Remake) aus. Live-Verifikation via VICE-MCP widerlegt das: alle fuenf Eckformen ($70/$6D/$6E/$6B/$7D) sind exakte native Zeichen. Ausserdem kam eine bisher uebersehene fuenfte Eckform hinzu (Statusbox unten-links, $6B) -- fruehere Annahme war eine schlichte Kante ohne Rundung.",
+  "native_tile_size": {
+	"width": 8,
+	"height": 8
+  },
+  "runtime_tile_size": {
+	"width": 8,
+	"height": 8
+  },
+  "char_indices": {
+	"corner_top_left_map": 112,
+	"corner_bottom_left_map": 109,
+	"corner_top_right_status": 110,
+	"corner_bottom_left_status": 107,
+	"corner_bottom_right_shared": 125,
+	"edge_horizontal": 64,
+	"edge_vertical": 35,
+	"junction_t_down": 114,
+	"banner_endcap_left": 113,
+	"banner_endcap_right": 36
+  },
+  "border_color": {
+	"r": 108,
+	"g": 94,
+	"b": 181
+  },
+  "palette_profile": "screenshot_measured_not_dschwen_index",
+  "blocks": {
+	"map": {
+	  "region": {
+		"x": 0,
+		"y": 0,
+		"width": 24,
+		"height": 24
+	  },
+	  "tiles": [
+		{
+		  "name": "corner_top_left",
+		  "atlas_column": 0,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 0,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "edge_top",
+		  "atlas_column": 1,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 8,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "corner_top_right",
+		  "atlas_column": 2,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 16,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "edge_left",
+		  "atlas_column": 0,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 0,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "center",
+		  "atlas_column": 1,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 8,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "edge_right",
+		  "atlas_column": 2,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 16,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "corner_bottom_left",
+		  "atlas_column": 0,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 0,
+			"y": 16
+		  }
+		},
+		{
+		  "name": "edge_bottom",
+		  "atlas_column": 1,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 8,
+			"y": 16
+		  }
+		},
+		{
+		  "name": "corner_bottom_right",
+		  "atlas_column": 2,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 16,
+			"y": 16
+		  }
+		}
+	  ]
+	},
+	"status": {
+	  "region": {
+		"x": 24,
+		"y": 0,
+		"width": 24,
+		"height": 24
+	  },
+	  "tiles": [
+		{
+		  "name": "corner_top_left",
+		  "atlas_column": 0,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 24,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "edge_top",
+		  "atlas_column": 1,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 32,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "corner_top_right",
+		  "atlas_column": 2,
+		  "atlas_row": 0,
+		  "atlas_position": {
+			"x": 40,
+			"y": 0
+		  }
+		},
+		{
+		  "name": "edge_left",
+		  "atlas_column": 0,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 24,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "center",
+		  "atlas_column": 1,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 32,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "edge_right",
+		  "atlas_column": 2,
+		  "atlas_row": 1,
+		  "atlas_position": {
+			"x": 40,
+			"y": 8
+		  }
+		},
+		{
+		  "name": "corner_bottom_left",
+		  "atlas_column": 0,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 24,
+			"y": 16
+		  }
+		},
+		{
+		  "name": "edge_bottom",
+		  "atlas_column": 1,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 32,
+			"y": 16
+		  }
+		},
+		{
+		  "name": "corner_bottom_right",
+		  "atlas_column": 2,
+		  "atlas_row": 2,
+		  "atlas_position": {
+			"x": 40,
+			"y": 16
+		  }
+		}
+	  ]
+	}
+  },
+  "extra_tiles": {
+	"banner_endcap_left": {
+	  "region": {
+		"x": 48,
+		"y": 0,
+		"width": 8,
+		"height": 8
+	  }
+	},
+	"banner_endcap_right": {
+	  "region": {
+		"x": 56,
+		"y": 0,
+		"width": 8,
+		"height": 8
+	  }
+	}
+  },
+  "generated_files": [
+	"ddd_border_tiles.png",
+	"ddd_border_tiles.json",
+    "ddd_border_manifest.json"
+  ]
+}

@@ -1,0 +1,1811 @@
+{
+  "schema_version": 2,
+  "converter": "extract_skull_keep_credits.py",
+  "converter_version": "2.7.0",
+  "glyph_size": 8,
+  "palette": "dschwen",
+  "picture_count": 8,
+  "pictures": [
+    {
+      "picture_id": "flier_block_63",
+      "path": "res://assets/generated/skull_keep/credits_flier_block_63.png",
+      "mode": "screen",
+      "basic_lines": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        5130,
+        5132
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5130-5132 (emporgeschleuderter Spieler, Spritedatenblock aus dem Ortszeichensatz, Z. 7-11)",
+      "columns": 4,
+      "rows": 4,
+      "origin_x": 10,
+      "origin_y": 10,
+      "sprite_block": 63,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "flier_block_15",
+      "path": "res://assets/generated/skull_keep/credits_flier_block_15.png",
+      "mode": "screen",
+      "basic_lines": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        5130,
+        5132
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5130-5132 (emporgeschleuderter Spieler, Spritedatenblock aus dem Ortszeichensatz, Z. 7-11)",
+      "columns": 4,
+      "rows": 4,
+      "origin_x": 10,
+      "origin_y": 10,
+      "sprite_block": 15,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "demon_scream",
+      "path": "res://assets/generated/skull_keep/credits_demon_scream.png",
+      "mode": "window",
+      "basic_lines": [
+        5020,
+        5021,
+        5022
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5020-5022 (Schriftzug: der Schrei des Erzdaemons)",
+      "columns": 16,
+      "rows": 5,
+      "origin_x": 0,
+      "origin_y": 0,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "exploding_crystal",
+      "path": "res://assets/generated/skull_keep/credits_exploding_crystal.png",
+      "mode": "screen",
+      "basic_lines": [
+        5100,
+        5102,
+        5104,
+        5106,
+        5108,
+        5110,
+        5112,
+        5114
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5062-5114 (die Festung im Meer, von oben)",
+      "columns": 22,
+      "rows": 22,
+      "origin_x": 1,
+      "origin_y": 1,
+      "frames": 8,
+      "frame_seconds": 0.2,
+      "backdrop": true,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "light_burst_white",
+      "path": "res://assets/generated/skull_keep/credits_light_burst_white.png",
+      "mode": "screen",
+      "basic_lines": [
+        5134
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5134-5136 (Strahlenkranz, zweifarbiges Aufblitzen nach der Sprite-Animation)",
+      "columns": 2,
+      "rows": 2,
+      "origin_x": 11,
+      "origin_y": 11,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "light_burst_cyan",
+      "path": "res://assets/generated/skull_keep/credits_light_burst_cyan.png",
+      "mode": "screen",
+      "basic_lines": [
+        5134,
+        5136
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5134-5136 (Strahlenkranz, zweifarbiges Aufblitzen nach der Sprite-Animation)",
+      "columns": 2,
+      "rows": 2,
+      "origin_x": 11,
+      "origin_y": 11,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "the_end",
+      "path": "res://assets/generated/skull_keep/credits_the_end.png",
+      "mode": "screen",
+      "basic_lines": [
+        5255
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5255 (Schlusswort in der Kartenmitte)",
+      "columns": 14,
+      "rows": 1,
+      "origin_x": 5,
+      "origin_y": 11,
+      "confidence": "high"
+    },
+    {
+      "picture_id": "crystal_sea",
+      "path": "res://assets/generated/skull_keep/credits_crystal_sea.png",
+      "mode": "screen",
+      "basic_lines": [
+        5064,
+        5066
+      ],
+      "source_reference": "ddd.twnq.prg Z. 5064-5066 (das Meer um die Festung)",
+      "columns": 22,
+      "rows": 22,
+      "origin_x": 1,
+      "origin_y": 1,
+      "frames": 8,
+      "frame_seconds": 0.2,
+      "backdrop": true,
+      "confidence": "high"
+    }
+  ],
+  "fall_into_nothing": {
+    "effect_id": "skull_keep_fall_into_nothing",
+    "source_reference": "ddd.twnq.prg Z. 5220-5232 mit ddd.scrl.prg $C120/$C1C7/$C1DA (Sturz ins Nichts)",
+    "colour_table": [
+      0,
+      2,
+      10,
+      7,
+      0,
+      6,
+      4,
+      10,
+      0,
+      11,
+      12,
+      15,
+      0,
+      6,
+      14,
+      3,
+      0,
+      6,
+      5,
+      13,
+      0,
+      9,
+      8,
+      7
+    ],
+    "pointer_top": 1,
+    "pointer_bottom": 13,
+    "field": {
+      "column": 1,
+      "row": 1,
+      "width": 22,
+      "height": 22
+    },
+    "figure": {
+      "column": 11,
+      "row": 11,
+      "phases": [
+        "res://assets/generated/skull_keep/credits_fall_figure_0.png",
+        "res://assets/generated/skull_keep/credits_fall_figure_1.png",
+        "res://assets/generated/skull_keep/credits_fall_figure_2.png",
+        "res://assets/generated/skull_keep/credits_fall_figure_3.png"
+      ]
+    },
+    "stages": [
+      {
+        "basic_line": 5222,
+        "steps": 0,
+        "until_key": true,
+        "figure": true,
+        "colour_index": 1,
+        "seconds": 0.198
+      },
+      {
+        "basic_line": 5224,
+        "steps": 13,
+        "figure": true,
+        "colour_index": 15,
+        "seconds": 0.13066666666666665
+      },
+      {
+        "basic_line": 5226,
+        "steps": 19,
+        "figure": true,
+        "colour_index": 12,
+        "seconds": 0.11366666666666667
+      },
+      {
+        "basic_line": 5228,
+        "steps": 25,
+        "figure": true,
+        "clear_after": true,
+        "colour_index": 11,
+        "seconds": 0.094
+      },
+      {
+        "basic_line": 5230,
+        "steps": 126,
+        "figure": false,
+        "shrinking_from": 25.0,
+        "shrinking_step": 0.2,
+        "total_seconds": 6.333333333333333
+      },
+      {
+        "basic_line": 5232,
+        "steps": 100,
+        "figure": false,
+        "seconds": 0.014333333333333333,
+        "total_seconds": 1.4333333333333333
+      }
+    ]
+  },
+  "sequence_source": "ddd.twnq.prg Z. 5010-5256",
+  "step_count": 316,
+  "sequence": [
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_tiles:-1,0,30;-2,0,23;-1,1,51;-2,1,34",
+      "basic_line": 5000
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "crystal",
+      "color_index": 3,
+      "basic_line": 5000
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_crystal_activated",
+      "basic_line": 5004
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.33,
+      "basic_line": 5006
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "crystal",
+      "color_index": 1,
+      "basic_line": 5006
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 1.04,
+      "basic_line": 5006
+    },
+    {
+      "kind": "LINE",
+      "text": "GESCHAFFT! DER",
+      "role": "GREETING",
+      "basic_line": 5010
+    },
+    {
+      "kind": "LINE",
+      "text": "KRISTALL GLÜHT",
+      "role": "GREETING",
+      "basic_line": 5010
+    },
+    {
+      "kind": "LINE",
+      "text": "AUF UND VER-",
+      "role": "GREETING",
+      "basic_line": 5011
+    },
+    {
+      "kind": "LINE",
+      "text": "SCHMILZT MIT DEM",
+      "role": "GREETING",
+      "basic_line": 5011
+    },
+    {
+      "kind": "LINE",
+      "text": "SPLITTER WIEDER",
+      "role": "GREETING",
+      "basic_line": 5012
+    },
+    {
+      "kind": "LINE",
+      "text": "ZU EINER EIN-",
+      "role": "GREETING",
+      "basic_line": 5012
+    },
+    {
+      "kind": "LINE",
+      "text": "HEIT. GLEICH-",
+      "role": "GREETING",
+      "basic_line": 5013
+    },
+    {
+      "kind": "LINE",
+      "text": "ZEITIG SPÜRST",
+      "role": "GREETING",
+      "basic_line": 5013
+    },
+    {
+      "kind": "LINE",
+      "text": "DU, WIE SICH IN",
+      "role": "GREETING",
+      "basic_line": 5014
+    },
+    {
+      "kind": "LINE",
+      "text": "IHM EINE UNVOR-",
+      "role": "GREETING",
+      "basic_line": 5014
+    },
+    {
+      "kind": "LINE",
+      "text": "STELLBAR STARKE",
+      "role": "GREETING",
+      "basic_line": 5015
+    },
+    {
+      "kind": "LINE",
+      "text": "MACHT ANSAMMELT.",
+      "role": "GREETING",
+      "basic_line": 5015
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5016
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5016
+    },
+    {
+      "kind": "LINE",
+      "text": "DER ERZDÄMON",
+      "role": "GREETING",
+      "basic_line": 5016
+    },
+    {
+      "kind": "LINE",
+      "text": "BRÜLLT EIN",
+      "role": "GREETING",
+      "basic_line": 5016
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_tiles:-3,-2,8;0,-2,4",
+      "basic_line": 5018
+    },
+    {
+      "kind": "LINE",
+      "text": "VERZWEIFELTES",
+      "role": "GREETING",
+      "basic_line": 5018
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5020
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "demon_scream",
+      "basic_line": 5020
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5024
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5024
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5024
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5024
+    },
+    {
+      "kind": "LINE",
+      "text": "DANN EXPLODIERT",
+      "role": "GREETING",
+      "basic_line": 5024
+    },
+    {
+      "kind": "LINE",
+      "text": "DER KRISTALL",
+      "role": "GREETING",
+      "basic_line": 5024
+    },
+    {
+      "kind": "LINE",
+      "text": "FÖRMLICH IN",
+      "role": "GREETING",
+      "basic_line": 5026
+    },
+    {
+      "kind": "LINE",
+      "text": "EINEM REINEN",
+      "role": "GREETING",
+      "basic_line": 5026
+    },
+    {
+      "kind": "LINE",
+      "text": "WEISSEN LICHT...",
+      "role": "GREETING",
+      "basic_line": 5028
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5028
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5028
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_crystal_explodes",
+      "basic_line": 5030
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "background",
+      "color_index": 1,
+      "basic_line": 5030
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 2.61,
+      "basic_line": 5032
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 10,
+      "basic_line": 5032
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.28,
+      "basic_line": 5034
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 7,
+      "basic_line": 5034
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.488,
+      "basic_line": 5035
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 10,
+      "basic_line": 5035
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.28,
+      "basic_line": 5036
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 2,
+      "basic_line": 5036
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.28,
+      "basic_line": 5037
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 9,
+      "basic_line": 5037
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.28,
+      "basic_line": 5038
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "landscape",
+      "color_index": 11,
+      "basic_line": 5038
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.28,
+      "basic_line": 5038
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_tiles:-3,-2,1;0,-2,1",
+      "basic_line": 5040
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.36,
+      "basic_line": 5040
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "background",
+      "color_index": 3,
+      "basic_line": 5040
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave",
+      "basic_line": 5042
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.15,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave_row:0",
+      "basic_line": 5046
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.406,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave_row:1",
+      "basic_line": 5046
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.427,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave_row:2",
+      "basic_line": 5046
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.427,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave_row:3",
+      "basic_line": 5046
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.417,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_shockwave_row:4",
+      "basic_line": 5046
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.264,
+      "basic_line": 5046
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "background",
+      "color_index": 14,
+      "basic_line": 5046
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_hero_vanishes",
+      "basic_line": 5048
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.49,
+      "basic_line": 5048
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "background",
+      "color_index": 6,
+      "basic_line": 5048
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.5,
+      "basic_line": 5048
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5048
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5048
+    },
+    {
+      "kind": "SCREEN_COLOR",
+      "target": "background",
+      "color_index": 0,
+      "basic_line": 5050
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5050
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5050
+    },
+    {
+      "kind": "LINE",
+      "text": "DIE MACHT DES",
+      "role": "GREETING",
+      "basic_line": 5050
+    },
+    {
+      "kind": "LINE",
+      "text": "KRISTALLS HAT",
+      "role": "GREETING",
+      "basic_line": 5050
+    },
+    {
+      "kind": "LINE",
+      "text": "DEN DÄMON WIEDER",
+      "role": "GREETING",
+      "basic_line": 5052
+    },
+    {
+      "kind": "LINE",
+      "text": "IN DIE FINSTEREN",
+      "role": "GREETING",
+      "basic_line": 5052
+    },
+    {
+      "kind": "LINE",
+      "text": "ABGRÜNDE DER",
+      "role": "GREETING",
+      "basic_line": 5054
+    },
+    {
+      "kind": "LINE",
+      "text": "HÖLLE GESCHLEU-",
+      "role": "GREETING",
+      "basic_line": 5054
+    },
+    {
+      "kind": "LINE",
+      "text": "DERT, AUS DENEN",
+      "role": "GREETING",
+      "basic_line": 5056
+    },
+    {
+      "kind": "LINE",
+      "text": "ER KAM.",
+      "role": "GREETING",
+      "basic_line": 5056
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5058
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5058
+    },
+    {
+      "kind": "LINE",
+      "text": "MIT DEM DÄMON",
+      "role": "GREETING",
+      "basic_line": 5058
+    },
+    {
+      "kind": "LINE",
+      "text": "VERSCHWINDET",
+      "role": "GREETING",
+      "basic_line": 5058
+    },
+    {
+      "kind": "LINE",
+      "text": "AUCH ALLES ÜBEL,",
+      "role": "GREETING",
+      "basic_line": 5058
+    },
+    {
+      "kind": "LINE",
+      "text": "DAS DAS GLEICH-",
+      "role": "GREETING",
+      "basic_line": 5060
+    },
+    {
+      "kind": "LINE",
+      "text": "GEWICHT DER WELT",
+      "role": "GREETING",
+      "basic_line": 5060
+    },
+    {
+      "kind": "LINE",
+      "text": "STÖRTE...",
+      "role": "GREETING",
+      "basic_line": 5062
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5062
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5062
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.09,
+      "basic_line": 5064
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_map_off",
+      "basic_line": 5064
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.79,
+      "basic_line": 5064
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "crystal_sea",
+      "basic_line": 5066
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1,
+      "basic_line": 5066
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "exploding_crystal",
+      "basic_line": 5100
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.07,
+      "basic_line": 5114
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5114
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5114
+    },
+    {
+      "kind": "LINE",
+      "text": "AUCH DU WIRST",
+      "role": "SPEECH",
+      "basic_line": 5114
+    },
+    {
+      "kind": "LINE",
+      "text": "VON DER KRAFT",
+      "role": "SPEECH",
+      "basic_line": 5116
+    },
+    {
+      "kind": "LINE",
+      "text": "DES KRISTALLS",
+      "role": "SPEECH",
+      "basic_line": 5116
+    },
+    {
+      "kind": "LINE",
+      "text": "ERFASST UND",
+      "role": "SPEECH",
+      "basic_line": 5118
+    },
+    {
+      "kind": "LINE",
+      "text": "EMPORGESCHLEU-",
+      "role": "SPEECH",
+      "basic_line": 5118
+    },
+    {
+      "kind": "LINE",
+      "text": "DERT.",
+      "role": "SPEECH",
+      "basic_line": 5120
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5120
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5120
+    },
+    {
+      "kind": "LINE",
+      "text": "AUS GROSSER",
+      "role": "SPEECH",
+      "basic_line": 5120
+    },
+    {
+      "kind": "LINE",
+      "text": "HÖHE KANNST",
+      "role": "SPEECH",
+      "basic_line": 5120
+    },
+    {
+      "kind": "LINE",
+      "text": "DU BEOBACHTEN,",
+      "role": "SPEECH",
+      "basic_line": 5121
+    },
+    {
+      "kind": "LINE",
+      "text": "WIE DIE VOM",
+      "role": "SPEECH",
+      "basic_line": 5121
+    },
+    {
+      "kind": "LINE",
+      "text": "DÄMON UM DEN",
+      "role": "SPEECH",
+      "basic_line": 5122
+    },
+    {
+      "kind": "LINE",
+      "text": "KRISTALL ERRICH-",
+      "role": "SPEECH",
+      "basic_line": 5122
+    },
+    {
+      "kind": "LINE",
+      "text": "TETE SCHÄDEL-",
+      "role": "SPEECH",
+      "basic_line": 5123
+    },
+    {
+      "kind": "LINE",
+      "text": "FESTE ZERSTÖRT",
+      "role": "SPEECH",
+      "basic_line": 5123
+    },
+    {
+      "kind": "LINE",
+      "text": "WIRD...",
+      "role": "SPEECH",
+      "basic_line": 5124
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5124
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5124
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1,
+      "basic_line": 5130
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_sunlight_returns",
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_15",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "flier_block_63",
+      "basic_line": 5132
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.1025,
+      "basic_line": 5132
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "light_burst_white",
+      "basic_line": 5134
+    },
+    {
+      "kind": "DELAY",
+      "seconds": 0.56,
+      "basic_line": 5134
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "light_burst_cyan",
+      "basic_line": 5134
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5136
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5136
+    },
+    {
+      "kind": "LINE",
+      "text": "DIE WOLKENDECKE",
+      "role": "SPEECH",
+      "basic_line": 5136
+    },
+    {
+      "kind": "LINE",
+      "text": "REISST AUF,",
+      "role": "SPEECH",
+      "basic_line": 5136
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5136
+    },
+    {
+      "kind": "LINE",
+      "text": "UND HELLES",
+      "role": "SPEECH",
+      "basic_line": 5138
+    },
+    {
+      "kind": "LINE",
+      "text": "SONNENLICHT",
+      "role": "SPEECH",
+      "basic_line": 5138
+    },
+    {
+      "kind": "LINE",
+      "text": "ÜBERFLUTET DAS",
+      "role": "SPEECH",
+      "basic_line": 5138
+    },
+    {
+      "kind": "LINE",
+      "text": "LAND. DAS",
+      "role": "SPEECH",
+      "basic_line": 5140
+    },
+    {
+      "kind": "LINE",
+      "text": "GLEICHGEWICHT",
+      "role": "SPEECH",
+      "basic_line": 5140
+    },
+    {
+      "kind": "LINE",
+      "text": "IST WIEDERHER-",
+      "role": "SPEECH",
+      "basic_line": 5140
+    },
+    {
+      "kind": "LINE",
+      "text": "GESTELLT UND",
+      "role": "SPEECH",
+      "basic_line": 5142
+    },
+    {
+      "kind": "LINE",
+      "text": "DIESE DIMENSION",
+      "role": "SPEECH",
+      "basic_line": 5142
+    },
+    {
+      "kind": "LINE",
+      "text": "IST NUN NICHT",
+      "role": "SPEECH",
+      "basic_line": 5144
+    },
+    {
+      "kind": "LINE",
+      "text": "LÄNGER DUNKEL.",
+      "role": "SPEECH",
+      "basic_line": 5144
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5144
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5144
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5146
+    },
+    {
+      "kind": "LINE",
+      "text": "DEINE AUFGABE",
+      "role": "SPEECH",
+      "basic_line": 5146
+    },
+    {
+      "kind": "LINE",
+      "text": "HIER IST SOMIT",
+      "role": "SPEECH",
+      "basic_line": 5146
+    },
+    {
+      "kind": "LINE",
+      "text": "ERFÜLLT.",
+      "role": "SPEECH",
+      "basic_line": 5148
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5148
+    },
+    {
+      "kind": "LINE",
+      "text": "DU HAST GEWON-",
+      "role": "SPEECH",
+      "basic_line": 5148
+    },
+    {
+      "kind": "LINE",
+      "text": "NEN, ABER WAS",
+      "role": "SPEECH",
+      "basic_line": 5149
+    },
+    {
+      "kind": "LINE",
+      "text": "WIRD AUS DIR..?",
+      "role": "SPEECH",
+      "basic_line": 5149
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5149
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5149
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5200
+    },
+    {
+      "kind": "LINE",
+      "text": "DU PASST NUN",
+      "role": "NARRATOR",
+      "basic_line": 5200
+    },
+    {
+      "kind": "LINE",
+      "text": "NICHT MEHR IN",
+      "role": "NARRATOR",
+      "basic_line": 5202
+    },
+    {
+      "kind": "LINE",
+      "text": "DAS GLEICHGE-",
+      "role": "NARRATOR",
+      "basic_line": 5202
+    },
+    {
+      "kind": "LINE",
+      "text": "WICHT DIESER",
+      "role": "NARRATOR",
+      "basic_line": 5204
+    },
+    {
+      "kind": "LINE",
+      "text": "WELT. DIE KRAFT",
+      "role": "NARRATOR",
+      "basic_line": 5204
+    },
+    {
+      "kind": "LINE",
+      "text": "DES KRISTALLS",
+      "role": "NARRATOR",
+      "basic_line": 5206
+    },
+    {
+      "kind": "LINE",
+      "text": "NIMMT DIR AUCH",
+      "role": "NARRATOR",
+      "basic_line": 5206
+    },
+    {
+      "kind": "LINE",
+      "text": "ALL DEINE HIER",
+      "role": "NARRATOR",
+      "basic_line": 5208
+    },
+    {
+      "kind": "LINE",
+      "text": "ERWORBENEN DINGE",
+      "role": "NARRATOR",
+      "basic_line": 5208
+    },
+    {
+      "kind": "LINE",
+      "text": "UND FÄHIGKEITEN.",
+      "role": "NARRATOR",
+      "basic_line": 5210
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5210
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5210
+    },
+    {
+      "kind": "LINE",
+      "text": "DU WIRST AUS",
+      "role": "NARRATOR",
+      "basic_line": 5210
+    },
+    {
+      "kind": "LINE",
+      "text": "DIESER WELT ZU-",
+      "role": "NARRATOR",
+      "basic_line": 5212
+    },
+    {
+      "kind": "LINE",
+      "text": "RÜCKGESCHLEUDERT",
+      "role": "NARRATOR",
+      "basic_line": 5212
+    },
+    {
+      "kind": "LINE",
+      "text": "IN DAS UNEND-",
+      "role": "NARRATOR",
+      "basic_line": 5214
+    },
+    {
+      "kind": "LINE",
+      "text": "LICHE WIRBELNDE",
+      "role": "NARRATOR",
+      "basic_line": 5214
+    },
+    {
+      "kind": "LINE",
+      "text": "NICHTS AUS ZEIT",
+      "role": "NARRATOR",
+      "basic_line": 5216
+    },
+    {
+      "kind": "LINE",
+      "text": "UND RAUM...",
+      "role": "NARRATOR",
+      "basic_line": 5216
+    },
+    {
+      "kind": "EFFECT",
+      "event_id": "skull_keep_fall_into_nothing",
+      "basic_line": 5220
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5240
+    },
+    {
+      "kind": "LINE",
+      "text": "WO DU WOHL",
+      "role": "NARRATOR",
+      "basic_line": 5240
+    },
+    {
+      "kind": "LINE",
+      "text": "LANDEN WIRST?",
+      "role": "NARRATOR",
+      "basic_line": 5240
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5242
+    },
+    {
+      "kind": "LINE",
+      "text": "WIEDER ZU HAUSE?",
+      "role": "NARRATOR",
+      "basic_line": 5242
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5244
+    },
+    {
+      "kind": "LINE",
+      "text": "VIELLEICHT...",
+      "role": "NARRATOR",
+      "basic_line": 5244
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "WAIT",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5246
+    },
+    {
+      "kind": "LINE",
+      "text": "...VIELLEICHT",
+      "role": "NARRATOR",
+      "basic_line": 5246
+    },
+    {
+      "kind": "LINE",
+      "text": "ABER AUCH SCHON",
+      "role": "NARRATOR",
+      "basic_line": 5248
+    },
+    {
+      "kind": "LINE",
+      "text": "IM ZWEITEN TEIL",
+      "role": "NARRATOR",
+      "basic_line": 5248
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5250
+    },
+    {
+      "kind": "LINE",
+      "text": "  DIE SCHWARZE",
+      "role": "INPUT",
+      "basic_line": 5250
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5250
+    },
+    {
+      "kind": "LINE",
+      "text": "    FESTUNG",
+      "role": "INPUT",
+      "basic_line": 5252
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5252
+    },
+    {
+      "kind": "LINE",
+      "text": "   -DEMNÄCHST",
+      "role": "NARRATOR",
+      "basic_line": 5252
+    },
+    {
+      "kind": "LINE",
+      "text": "   AUF DIESEM",
+      "role": "NARRATOR",
+      "basic_line": 5254
+    },
+    {
+      "kind": "LINE",
+      "text": "   BILDSCHIRM",
+      "role": "NARRATOR",
+      "basic_line": 5254
+    },
+    {
+      "kind": "PICTURE",
+      "picture_id": "the_end",
+      "basic_line": 5255
+    },
+    {
+      "kind": "BLANK",
+      "basic_line": 5256
+    }
+  ],
+  "source_hashes": {
+    "source/full/ddd.twnq.prg": "1fe54684902746fbb57f22d8ffea5ab8e182f938be0c772d04b28210b5a41e90",
+    "source/full/ddd.chrq.prg": "7d8db2af0aee4106b0cb966026455568a842315ac0ebf05571233cd2283fe087",
+    "source/full/ddd.scrl.prg": "c357638609bd73a368bd6e49a0d9ad26bd072e3d456129d098256d8e7fd85164"
+  },
+  "notes": "Die Bilder sind vorgerendert, weil sie PETSCII-Grafikzeichen im Reverse-Video benutzen -- der Ingame-Bitmapfont kennt beides nicht (siehe docs/skull_keep_analysis.md Abschnitt 10)."
+}

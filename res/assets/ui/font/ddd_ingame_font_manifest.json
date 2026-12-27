@@ -1,0 +1,48 @@
+{
+  "converter": {
+    "name": "extract_ingame_font.py",
+    "version": "2.2.0"
+  },
+  "created_at_utc": "2026-12-23T20:21:22+00:00",
+  "source": {
+    "source/full/ddd.chra.prg": {
+      "sha256": "54b7f2c0fb3d6a724f00ba12b047c476872881a7a8d3f4186b4790726abfbce9"
+    },
+    "source/full/ddd.chro.prg": {
+      "sha256": "da516653edcbeb54e5265839169e4e52a0ecbe2cb7f0387f81b52fcaa110bc86",
+      "role": "Gegenpruefung der Rahmenglyphen 35/64/109/110/112/125 (Abweichung Nr. 341): byteidentisch mit ddd.chra.prg, sonst bricht der Konverter ab."
+    }
+  },
+  "frame_glyph_codepoints": {
+    "35": 9553,
+    "64": 9552,
+    "112": 9556,
+    "110": 9559,
+    "109": 9562,
+    "125": 9565
+  },
+  "originality_status": "Originaler C64-Zeichensatz des Spiels (ddd.chra.prg, 'Charset A - Overworld', siehe reverse-engineering-dschwen/DDDFILES.md), dieselbe Quelldatei, die bereits fuer die Weltkarten-Tile-Extraktion verwendet wird (tools/extract_world_tiles.py). Kein PC-Remake-Ersatz. Glyphenformen empirisch mit den unskalierten 320x200-Referenzscreenshots game_screen_example1.png, game_screen_example2_druid.png und game_screen_people1.png abgeglichen (identische geschraegte Null, identisches Dreieck-Symbol, identische Buchstabenformen).",
+  "glyph_size": {
+    "width": 8,
+    "height": 8
+  },
+  "downscale_rationale": "Keines noetig: die Quelle ist bereits nativ 8x8 Pixel je Zeichen -- exakt die verbindliche C64-Bildschirmbasis dieses Projekts (siehe AGENTS.md). Der fruehere Ansatz mit DDD_Font.pcx (16x16 PC-Remake-Bitmap) benoetigte einen verlustbehafteten 2x2-Mehrheitsentscheid-Downscale, der insbesondere Umlaut-Punkte sichtbar verwaschen liess; dieser native Zeichensatz umgeht das Problem vollstaendig.",
+  "atlas_size": {
+    "width": 128,
+    "height": 128
+  },
+  "character_mapping": "Spielspezifisches Layout, kein CP437/PETSCII-Standard (siehe Moduldokumentation in tools/extract_ingame_font.py). Index 0 = Dreieck-Aufzaehlungszeichen, 1-26 = A-Z (nur Grossbuchstaben), 27-29 = \u00c4/\u00d6/\u00dc, danach Satzzeichen, 48-57 = Ziffern 0-9, 58-63 = : ; < = > ?. Ab Index 64 reine Kachelgrafik (siehe tools/extract_world_tiles.py, gleiche Quelldatei).",
+  "codepoint_encoding_note": "'codepoint' ist der tatsaechliche Unicode-Codepunkt des dargestellten Zeichens (kompatibel mit Godots String.unicode_at()). 'chra_byte' ist die Position im nativen Zeichensatz (bestimmt die Atlasposition). Nur Indizes mit eindeutig identifizierbarer Bedeutung sind gemappt; die uebrigen Kachelgrafiken ab Index 64 tauchen nicht in 'glyphs' auf. Die Rahmenglyphen 35/64/109/110/112/125 sind auf die Unicode-Kastenzeichen U+2551/2550/255A/2557/2554/255D gemappt (Nr. 341).",
+  "known_deviations": {
+    "0": "Kein Standardzeichen: rechtsweisendes Dreieck, dient als Aufzaehlungs-/Cursorsymbol.",
+    "48": "Ziffer '0' traegt eine diagonale Schraegstrich-Verzierung (geschraegte Null)."
+  },
+  "palette_profile": "monochrome_ink_on_transparent",
+  "palette_note": "Glyphen sind reines Weiss (255,255,255,255) auf transparentem Hintergrund. Die Textfarbe je Statuszeile wird zur Laufzeit per modulate gesetzt, siehe docs/ingame_screen_layout_analysis.md fuer die aus dem Referenzscreenshot abgeleiteten dschwen-Palettenfarben je Feld.",
+  "generated_files": [
+    "ddd_ingame_font.png",
+    "ddd_ingame_font.json",
+    "ddd_ingame_font_manifest.json"
+  ],
+  "glyph_count": 70
+}

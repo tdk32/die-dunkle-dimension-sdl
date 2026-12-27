@@ -1,0 +1,64 @@
+{
+  "armor_count": 7,
+  "armor": [
+    {
+      "index": 0,
+      "name": "KLEIDUNG",
+      "minimum_strength": 2,
+      "armor_value": 0,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 1,
+      "name": "WAFFENROCK",
+      "minimum_strength": 7,
+      "armor_value": 1,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 2,
+      "name": "LEDERR\u00dcSTUNG",
+      "minimum_strength": 8,
+      "armor_value": 2,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 3,
+      "name": "KETTENHEMD",
+      "minimum_strength": 10,
+      "armor_value": 3,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 4,
+      "name": "SCHUPPENPANZ.",
+      "minimum_strength": 12,
+      "armor_value": 4,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 5,
+      "name": "RITTERR\u00dcSTUNG",
+      "minimum_strength": 14,
+      "armor_value": 5,
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed"
+    },
+    {
+      "index": 6,
+      "name": "MAG. R\u00dcSTUNG",
+      "minimum_strength": 16,
+      "armor_value": 6,
+      "manual_table_note": "Die Ruestungentabelle in manuals/Loesung_und_Tabellen.pdf nennt Schutzfaktor 7 und Eigengewicht 16. Der Schutzfaktor ist im Original der INDEX der angelegten Ruestung (twna Z. 254 RS=J, Z. 187 ZZ=RS) -- Index 6 heisst 6, das Handbuch irrt. Beim Eigengewicht stimmen Handbuch und Referenzauflage (16) ueberein; die G64 traegt an $C585 eine 13. Auftraggeberentscheidung 2026-08-23: es bleibt bei 16 -- wo Handbuch UND Referenzauflage uebereinstimmen, ist die G64-Abweichung eine Balanceaenderung und keine Korrektur (siehe AGENTS.md). Praktisch wirkungslos, weil minimum_strength_override ohnehin ab Staerke > 9 greift.",
+      "source_reference": "ddd.code.prg $C540 (Mindeststaerke); Name aus DDD-Quellcode.bas DATA Z. 595; Ruestungswert = Index selbst (kein separates Werte-Table, siehe docs/equipment_system_analysis.md Abschnitt 2)",
+      "confidence": "confirmed",
+      "minimum_strength_override": 9,
+      "minimum_strength_override_note": "DDD-Quellcode.bas Z. 251: ab Staerke > 9 wird die regul\u00e4re Mindeststaerkepruefung uebersprungen (Sonderregel nur fuer Magische Ruestung)."
+    }
+  ]
+}

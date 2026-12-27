@@ -1,0 +1,40 @@
+{
+  "converter": "extract_city_water_lava_animation.py",
+  "converter_version": "1.1.0",
+  "base_converter": "extract_city_maps.py",
+  "analysis_document": "docs/water_animation_original_analysis.md",
+  "atlas": "assets/generated/cities/city_tiles.png",
+  "palette": "dschwen",
+  "tile_count_per_city": 256,
+  "city_count": 8,
+  "rows_per_city": 16,
+  "animated_tile_frame_counts": {
+    "0": 16,
+    "1": 8,
+    "2": 8,
+    "10": 8
+  },
+  "animation_frame_duration_seconds": 0.2,
+  "animation_frame_duration_basis": "12 Original-IRQs bei angenommenen PAL-50Hz",
+  "per_city_measured_cycle_length": {
+    "trisdic": 16,
+    "worthal": 16,
+    "gaht": 16,
+    "ackbah": 16,
+    "damraskan": 16,
+    "muspel": 16,
+    "mubrak": 16,
+    "castle": 16
+  },
+  "source_hashes": {
+    "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+    "source/full/ddd.chrd.prg": "7517a588b8b291d657c96f1511063ab1dd21d644fa32e14e21a93e18389d70bd",
+    "source/full/ddd.chre.prg": "a8bbd7ab69314a7128dfebcb03f25f102d2795c22082631922d591f3f6ff1278",
+    "source/full/ddd.chrf.prg": "52af23d9b423f8383302c640fa9d1bbcf9ff6688922c7114c27cab7a3bd757ec",
+    "source/full/ddd.chrg.prg": "13508a2e2c9d05ddfab5dc4a2cf830309d22dd6ce903a6057a86cea77440d7af",
+    "source/full/ddd.chrh.prg": "a95d6517bab76ab26cc86249a00f88f39a270e34ffeb3f3702d8a31cdf6178e7",
+    "source/full/ddd.chri.prg": "23bb98ddff8069bbfac1b99c38f818c261f9f57e5c04feae7c8a7264adc0ee0c",
+    "source/full/ddd.chrj.prg": "0740242d6ce6aa8cb8afb452f9c6c5a0a88b21dd68b3828b8a671194468d53b8",
+    "source/full/ddd.chrc.prg": "6c1ec400ee8aadaa816601bee512e1fb292f5d7a8bc7840bc0d3c1af9089f242"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "converter": {
+    "name": "extract_combat_enemy_stats.py",
+    "version": "1.0.0"
+  },
+  "analysis_source": "docs/combat_turn_system_analysis.md",
+  "sources": {
+    "source/full/ddd.code.prg": {
+      "sha256": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+      "expected_size": 2706
+    }
+  },
+  "code_load_address": "0xC540",
+  "code_header_bytes": 2,
+  "tables": {
+    "minimum_level": 50596,
+    "experience_reward": 50634,
+    "vitality_max": 50672,
+    "attack_damage_base": 50710,
+    "armor": 50748,
+    "attack_stat": 50786,
+    "parry_stat": 50824,
+    "special_ability_id": 50862,
+    "category": 50900,
+    "movement_type": 50938
+  },
+  "unarmed_damage_table_address": 50512,
+  "monster_count": 38,
+  "indices_unique": true,
+  "names_unique": true,
+  "stats_sha256": "54aff968b065b90b9f1f798fdb6a739592ed16c4f31f51c7a173ec373bff4255",
+  "generated_files": [
+    "combat_enemy_stats.json",
+    "combat_enemy_stats_manifest.json"
+  ],
+  "originality_status": "Alle Werte direkt aus ddd.code.prg gelesen, keine geschaetzten/erfundenen Zahlen.",
+  "known_uncertainties": [
+    "Bedeutung der special_ability_id-Werte ausserhalb der vier ausschliessenden IDs (6,7,8,13) ist nicht einzeln entschluesselt -- fuer reine Nahkampfgegner ohne Belang.",
+    "Zur Seeschlange stand hier bis 2026-08-19 'Kampfgrafik unresolved -- Index 36 (ZAUBERER) und Index 3 (SEESCHLANGE) sind beide vorhanden, aber keinem als die Kampfgrafik zugeordnet'. Das ist widerlegt: Index 3 IST die Seeschlange, und ihre Grafik ist Tile 35 (ddd.twna.prg Z. 519 zeichnet 'M(I)+32'). Index 36 (ZAUBERER) gehoert zur Wasserbegegnung mit Leittyp K=2 und hat mit ihr nichts zu tun (Z. 505-507). Fuer diese Tabelle bleibt damit keine Unsicherheit offen; siehe assets/combat/actors/combat_actors.json und docs/mixed_enemy_groups_analysis.md Abschnitt 3.2."
+  ]
+}

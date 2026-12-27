@@ -1,0 +1,64 @@
+{
+  "trainers": [
+    {
+      "id": "ator",
+      "display_name": "Ator",
+      "title": "Schwertmeister",
+      "city_id": "castle",
+      "npc_id": "castle_fighter_01",
+      "training_rule_ids": ["attack_ator", "parry_ator"],
+      "keyword": "TRAI",
+      "dialogue_keys": ["SCHW", "TRAI", "ANGR", "VERT"],
+      "source_reference": "ddd.twnc.prg Z. 265 (Rolle H=7, Tile J=18), Z. 1070-1087 (Dialog)",
+      "confidence": "high"
+    },
+    {
+      "id": "arnold",
+      "display_name": "Arnold",
+      "title": "Bodybuilder",
+      "city_id": "worthal",
+      "npc_id": "worthal_strongman_01",
+      "training_rule_ids": ["strength_arnold"],
+      "keyword": "TRAI",
+      "dialogue_keys": ["BODY", "SCHW", "TRAI"],
+      "source_reference": "ddd.twne.prg Z. 276 (Rolle H=8, Tile J=114), Z. 1144-1145 (SCHW), Z. 1150-1166 (Dialog)",
+      "confidence": "high"
+    },
+    {
+      "id": "questor",
+      "display_name": "Questor",
+      "title": "Dieb",
+      "city_id": "gaht",
+      "npc_id": "gaht_young_elf_01",
+      "training_rule_ids": ["dexterity_questor"],
+      "keyword": "DIEB",
+      "dialogue_keys": ["DIEB"],
+      "source_reference": "ddd.twnf.prg Z. 264 (Rolle H=6, Tile J=16, X=27, Y=31 -- X/Y sind hier die Spielerposition beim Ansprechen, nicht die NPC-Position; der NPC selbst steht westlich davon), Z. 1100-1117 (Dialog); verifizierte Kartenposition (26,31) durch tools/extract_city_maps.py Rolle 'young_elf', siehe docs/training_system_analysis.md.",
+      "confidence": "high"
+    },
+    {
+      "id": "ueselguer",
+      "display_name": "Üselgür",
+      "title": "Guru",
+      "city_id": "ackbah",
+      "npc_id": "ackbah_wise_man_01",
+      "training_rule_ids": ["charisma_ueselguer"],
+      "keyword": "CHAR",
+      "dialogue_keys": ["GURU", "CHAR"],
+      "source_reference": "ddd.twng.prg Z. 266 (Rolle H=6, Tile J=114), Z. 1100-1117 (Dialog)",
+      "confidence": "high"
+    },
+    {
+      "id": "jiovan",
+      "display_name": "Jiovan",
+      "title": "Denker",
+      "city_id": "muspel",
+      "npc_id": "muspel_old_man_01",
+      "training_rule_ids": ["intelligence_jiovan"],
+      "keyword": "KLUG",
+      "dialogue_keys": ["DENK", "KLUG"],
+      "source_reference": "ddd.twni.prg Z. 267 (Rolle H=8, Tile J=16, Y>30), Z. 1300-1322 (Dialog)",
+      "confidence": "high"
+    }
+  ]
+}

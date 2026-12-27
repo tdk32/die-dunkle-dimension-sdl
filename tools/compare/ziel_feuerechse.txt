@@ -1,0 +1,154 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+set quest_item_state.amounts {"crystal_shard": 1, "dragon_claw": 1, "glass_flute": 1, "blasrohr": 1, "elbenbogen": 1, "eichendolch": 1}
+place 14 res://scenes/locations/fire_castle.tscn 29 29
+wait 60
+shot 0001_start
+key K
+wait 60
+shot 0002_K
+key Up
+wait 60
+shot 0003_Up
+key Up
+wait 60
+shot 0004_Up
+wait 12
+shot 0005_flug
+wait 12
+shot 0006_flug
+wait 12
+shot 0007_flug
+wait 12
+shot 0008_flug
+wait 12
+shot 0009_flug
+wait 12
+shot 0010_flug
+wait 12
+shot 0011_flug
+wait 12
+shot 0012_flug
+wait 12
+shot 0013_flug
+wait 12
+shot 0014_flug
+wait 12
+shot 0015_flug
+wait 12
+shot 0016_flug
+wait 12
+shot 0017_flug
+wait 12
+shot 0018_flug
+wait 12
+shot 0019_flug
+wait 12
+shot 0020_flug
+wait 12
+shot 0021_flug
+wait 12
+shot 0022_flug
+wait 12
+shot 0023_flug
+wait 12
+shot 0024_flug
+wait 12
+shot 0025_flug
+wait 12
+shot 0026_flug
+wait 12
+shot 0027_flug
+wait 12
+shot 0028_flug
+wait 12
+shot 0029_flug
+wait 12
+shot 0030_flug
+wait 12
+shot 0031_flug
+wait 12
+shot 0032_flug
+wait 12
+shot 0033_flug
+wait 12
+shot 0034_flug
+wait 12
+shot 0035_flug
+wait 12
+shot 0036_flug
+wait 12
+shot 0037_flug
+wait 12
+shot 0038_flug
+wait 12
+shot 0039_flug
+wait 12
+shot 0040_flug
+wait 12
+shot 0041_flug
+wait 12
+shot 0042_flug
+wait 12
+shot 0043_flug
+wait 12
+shot 0044_flug
+key Up
+wait 60
+shot 0045_Up
+key L
+wait 60
+shot 0046_L
+key Up
+wait 60
+shot 0047_Up
+key Left
+wait 60
+shot 0048_Left
+key L
+wait 60
+shot 0049_L
+key Down
+wait 60
+shot 0050_Down
+key B
+wait 60
+shot 0051_B
+place 14 res://scenes/locations/fire_castle.tscn 17 36
+wait 60
+key Down
+wait 90
+shot 0052_Down
+key J
+wait 90
+shot 0053_J
+key Down
+wait 90
+shot 0054_Down
+wait 60
+shot ende
+save 1

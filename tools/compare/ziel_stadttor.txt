@@ -1,0 +1,63 @@
+wait 10
+newgame
+set character.gold 20000
+set character.food 40
+set character.vitality 60
+set character.vitality_max 300
+set character.astral_energy 90
+set character.astral_energy_max 99
+set character.strength 16
+set character.dexterity 16
+set character.intelligence 17
+set character.charisma 9
+set character.attack 14
+set character.defense 14
+set character.poison_level 2
+set character.pending_combat_training_points 6
+set character.pending_attribute_training_points 6
+set character.owned_weapon_ids [0,2,5,9]
+set character.owned_armor_ids [0,2,4]
+set character.owned_shield_ids [0,1]
+set character.known_spell_ids [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16]
+set character.ingredient_quantities [30,30,30,30,30,30,30,30]
+set character.experience 9000
+set character.vitality 300
+set character.owned_weapon_ids [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+set character.owned_armor_ids [0,1,2,3,4,5,6]
+place 9 res://scenes/cities/mubrak.tscn 16 34
+wait 30
+key K
+wait 90
+shot 0001_K
+key Down
+wait 90
+shot 0002_Down
+key S
+wait 3
+key T
+wait 3
+key A
+wait 3
+key D
+wait 3
+key Enter
+wait 200
+shot 0003_STAD
+key J
+wait 300
+shot 0004_J
+key Down
+wait 60
+shot 0005_Down
+key Down
+wait 60
+shot 0006_Down
+key Down
+wait 60
+shot 0007_Down
+key Up
+wait 60
+shot 0008_Up
+wait 60
+shot ende
+save 1

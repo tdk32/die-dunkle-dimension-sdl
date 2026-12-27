@@ -1,0 +1,119 @@
+{
+  "converter": "extract_magic_order_maps.py",
+  "converter_version": "1.0.0",
+  "source_paths": [
+    "source/full/ddd.mapk.prg",
+    "source/full/ddd.mapl.prg",
+    "source/full/ddd.chrk.prg",
+    "source/full/ddd.chrl.prg",
+    "source/full/ddd.twnk.prg",
+    "source/full/ddd.twnl.prg",
+    "source/full/ddd.code.prg"
+  ],
+  "load_addresses": {
+    "maps": "0x1800",
+    "charsets": "0x0800",
+    "code": "0xc540"
+  },
+  "map_dimensions": {
+    "width": 35,
+    "height": 43
+  },
+  "location_count": 2,
+  "locations": [
+    {
+      "location_id": "white_circle",
+      "area_id": 10,
+      "display_name": "Tempel des Weissen Zirkels",
+      "order": "weisse_magie",
+      "world_position": {
+        "x": 87,
+        "y": 12
+      },
+      "world_tile_id": 16,
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800",
+        "tile_format": "one unsigned byte per map cell, row-major",
+        "map_offset_formula": "2 + y * 35 + x"
+      },
+      "tile_count": 1505,
+      "npc_count": 9,
+      "exit_count": 1,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapk.prg": "c7d117f6e5595efa2e9317fd34020d6c69c1e28102777e1a74fc035b7127c725",
+        "source/full/ddd.chrk.prg": "c7df5209bdaac82b48c9b0c9ab1bd9f41967addf7752a57cd6074bbf679b36df",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+        "source/full/ddd.twnk.prg": "99a005eca8d61b1b9b18b2370d1e7840b12a3ce3f514bd56484beecd746f6195"
+      },
+      "generated_files": [
+        "data/magic_orders/white_circle.json",
+        "assets/generated/magic_orders/magic_order_tiles.png",
+        "data/magic_orders/magic_order_tile_catalog.json",
+        "data/magic_orders/magic_order_tiles.json",
+        "data/magic_orders/magic_order_tiles_manifest.json",
+        "data/magic_orders/spell_teachers.json",
+        "data/magic_orders/spell_offers.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "medium (Original-Tuervariable BB in ddd.twnk.prg nie gesetzt, daher als 0 angenommen -- siehe Analyse)",
+        "npc_positions": "high",
+        "npc_functions": "high"
+      }
+    },
+    {
+      "location_id": "black_tower",
+      "area_id": 11,
+      "display_name": "Turm des Schwarzen Zirkels",
+      "order": "schwarze_magie",
+      "world_position": {
+        "x": 37,
+        "y": 63
+      },
+      "world_tile_id": 15,
+      "source_offsets": {
+        "map_prg_header": 2,
+        "map_payload_start": 2,
+        "map_payload_length": 1505,
+        "load_address": "0x1800",
+        "tile_format": "one unsigned byte per map cell, row-major",
+        "map_offset_formula": "2 + y * 35 + x"
+      },
+      "tile_count": 1505,
+      "npc_count": 8,
+      "exit_count": 1,
+      "width": 35,
+      "height": 43,
+      "sha256": {
+        "source/full/ddd.mapl.prg": "302d60b459d51c393e99e733e64c4444511c12b5bf79766ef158c7524e8aa3d3",
+        "source/full/ddd.chrl.prg": "d5555953a19402b31d7341f2824b38318603ed3e8b4326b302be599c7600119e",
+        "source/full/ddd.code.prg": "1d038728018e92b6db79162e784b39657dbb65c6079b405a0438411b0e8fd874",
+        "source/full/ddd.twnl.prg": "5490543a826b87156846daee9b0cbd66144ec2bc90ea28a78eaf28b4f0a67a1b"
+      },
+      "generated_files": [
+        "data/magic_orders/black_tower.json",
+        "assets/generated/magic_orders/magic_order_tiles.png",
+        "data/magic_orders/magic_order_tile_catalog.json",
+        "data/magic_orders/magic_order_tiles.json",
+        "data/magic_orders/magic_order_tiles_manifest.json",
+        "data/magic_orders/spell_teachers.json",
+        "data/magic_orders/spell_offers.json"
+      ],
+      "confidence": {
+        "map_tiles": "high",
+        "collision": "medium (Original-Tuervariable BB in ddd.twnl.prg nie gesetzt, daher als 0 angenommen -- siehe Analyse)",
+        "npc_positions": "high",
+        "npc_functions": "high"
+      }
+    }
+  ],
+  "uncertainties": [
+    "Kartenformat 35x43 ist aus Dateigroessengleichheit mit den Staedten hergeleitet (docs/magic_orders_and_spell_learning_analysis.md Abschnitt 2), nicht durch ein zweites unabhaengiges Verfahren bestaetigt.",
+    "Original-Kollisionsvariable BB wird in ddd.twnk.prg/ddd.twnl.prg nie gesetzt und daher als BASIC-Standardwert 0 behandelt (siehe unresolved_values je Ort)."
+  ]
+}
