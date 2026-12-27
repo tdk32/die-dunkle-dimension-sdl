@@ -6,7 +6,7 @@
 #include <new>
 
 #include "engine/hashing.h"
-#include "engine/variant.h"
+#include "engine/object.h"  // zaehlt die Verweise in Variant; ohne sie bindet der Mac nicht
 
 namespace ddd {
 
