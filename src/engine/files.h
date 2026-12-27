@@ -32,5 +32,7 @@ void add_root(const String& directory);
 String resource_path(const String& path);
 // `res://`-Pfade, die gelesen werden sollten, aber nirgends lagen.
 std::set<std::string>& missing();
+// Ordner der Spieldaten, deren Inhalt aufgelistet wurde (nur fuer den Testlauf)
+std::set<std::string>& listed();
 
 } // namespace ddd::files

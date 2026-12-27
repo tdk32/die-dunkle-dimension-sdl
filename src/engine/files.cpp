@@ -159,11 +159,14 @@ fs::path real_path(const String& path) {
     return to_path(is_resource(path) ? resource_path(path) : ProjectSettings::globalize_path(path));
 }
 
-void note_missing(const String& path) {
+void note(std::set<std::string>& where, const String& path) {
     static std::mutex guard;
     const std::lock_guard lock(guard);
     if (is_resource(path))
-        missing().insert(path.utf8());
+        where.insert(path.utf8());
+}
+void note_missing(const String& path) {
+    note(missing(), path);
 }
 
 } // namespace
@@ -173,6 +176,11 @@ void add_root(const String& directory) {
 }
 
 std::set<std::string>& missing() {
+    static std::set<std::string> value;
+    return value;
+}
+
+std::set<std::string>& listed() {
     static std::set<std::string> value;
     return value;
 }
@@ -227,6 +235,7 @@ bool is_directory(const String& given) {
 
 Entries list(const String& given) {
     const String path = named(given);
+    note(listed(), path);
     std::map<std::string, bool> found;
     std::error_code error;
     if (is_resource(path) && uses_pack())

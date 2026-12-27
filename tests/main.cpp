@@ -143,6 +143,9 @@ bool needs_godot_project(const std::string& test) {
     // Zaehlen die Berichte im Ordner docs, von dem hier nur ein Teil liegt
     if (test == "test_the_implementation_document_genre_is_large_enough_to_matter" || test == "test_every_audit_document_carries_the_snapshot_notice")
         return true;
+    // Den Ordner gibt es auch hier (Effektdateien), aber ohne Quelltext: wer ihn durchsucht, meint das GDScript
+    if (std::ranges::any_of(files::listed(), [](const std::string& path) { return path.starts_with("res://scripts"); }))
+        return true;
     return std::ranges::any_of(files::missing(), [](const std::string& path) {
         return path.starts_with("res://scripts") || path.starts_with("res://docs") || path.starts_with("res://tools") || path.starts_with("res://tests/test_") ||
                path.starts_with("res://tests/greeting_");
@@ -253,6 +256,7 @@ int main(int argc, char** argv) {
             suite->reset();
             const Int errors = script_error_count();
             files::missing().clear();
+            files::listed().clear();
             step([&] { suite->setup(); });
             step([&] { test(&*suite); });
             step([&] { suite->teardown(); });

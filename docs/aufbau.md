@@ -53,7 +53,7 @@ Daten.
     ctest --test-dir build/win -j 8
     bash tools/run_tests.sh [Teil des Dateinamens]
 
-94 der übersetzten Tests lesen Quelltext, Berichte oder Werkzeuge des Godot-Projekts. Sie sagen nichts über diese Fassung und werden
+92 der übersetzten Tests lesen Quelltext, Berichte oder Werkzeuge des Godot-Projekts. Sie sagen nichts über diese Fassung und werden
 übersprungen, solange `DDD_GODOT` nicht gesetzt ist.
 
 ## Vergleich mit der Godot-Fassung
