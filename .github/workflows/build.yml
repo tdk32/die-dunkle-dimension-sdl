@@ -30,6 +30,16 @@ jobs:
         env: { SDL_VIDEO_DRIVER: dummy }
       - run: cpack -C Release
         working-directory: build/ci
+      # Das fertige Paket: Signatur unversehrt, alte Fassungen von macOS erlaubt, startet aus einem fremden Ordner
+      - if: runner.os == 'macOS'
+        run: |
+          mkdir "$RUNNER_TEMP/probe" && cd "$RUNNER_TEMP/probe" && unzip -q "$GITHUB_WORKSPACE"/build/ci/*.zip && cd */
+          codesign --verify --deep --strict --verbose=2 die-dunkle-dimension.app
+          vtool -show-build die-dunkle-dimension.app/Contents/MacOS/die-dunkle-dimension | tee fassung.txt
+          grep -q "minos 13.3" fassung.txt
+          DDD_USER_DIR="$RUNNER_TEMP/staende" SDL_VIDEO_DRIVER=dummy die-dunkle-dimension.app/Contents/MacOS/die-dunkle-dimension \
+            "--replay=$GITHUB_WORKSPACE/tools/compare/start.txt" "--out=$RUNNER_TEMP" > lauf.txt 2>&1 || { cat lauf.txt; exit 1; }
+          cat lauf.txt; ! grep -q FEHLER lauf.txt
       - uses: actions/upload-artifact@v7
         with:
           name: die-dunkle-dimension-${{ runner.os }}
