@@ -60,7 +60,7 @@ fight by walking off the edge of the field.
 You need CMake 3.25 or newer and a C++20 compiler. CMake uses SDL 3 from your system or downloads it and links it statically.
 
     cmake -S . -B build/game -DCMAKE_BUILD_TYPE=Release
-    cmake --build build/game --config Release --parallel
+    cmake --build build/game --config Release --parallel 4
     ctest --test-dir build/game -C Release -j 8
     cpack --config build/game/CPackConfig.cmake -C Release
 

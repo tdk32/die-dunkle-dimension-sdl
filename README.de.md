@@ -59,7 +59,7 @@ jeder, `WIED` oder die Eingabetaste beendet das Gespräch. Aus dem Kampf fliehst
 Nötig sind CMake ab 3.25 und ein C++20-Compiler. SDL 3 nimmt CMake aus dem System oder lädt es herunter und bindet es fest ein.
 
     cmake -S . -B build/game -DCMAKE_BUILD_TYPE=Release
-    cmake --build build/game --config Release --parallel
+    cmake --build build/game --config Release --parallel 4
     ctest --test-dir build/game -C Release -j 8
     cpack --config build/game/CPackConfig.cmake -C Release
 

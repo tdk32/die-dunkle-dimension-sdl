@@ -14,6 +14,7 @@ jobs:
       matrix:
         os: [windows-latest, ubuntu-22.04, macos-latest]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
       # Umgebungen, die SDL unter Linux zur Laufzeit nutzt; ohne diese Pakete liesse es sie beim Bau weg
@@ -23,7 +24,8 @@ jobs:
           libxrandr-dev libxcursor-dev libxfixes-dev libxi-dev libxss-dev libxtst-dev libxkbcommon-dev libwayland-dev libdecor-0-dev libegl1-mesa-dev
           libgles2-mesa-dev libdrm-dev libgbm-dev libdbus-1-dev libudev-dev
       - run: cmake -S . -B build/ci -DCMAKE_BUILD_TYPE=Release -DDDD_DEBUG_INFO=OFF
-      - run: cmake --build build/ci --config Release --parallel
+      # Mit fester Zahl: ohne sie startet make alles auf einmal, und der Speicher reicht nicht
+      - run: cmake --build build/ci --config Release --parallel 4
       - run: ctest --test-dir build/ci -C Release -j 4 --output-on-failure
         env: { SDL_VIDEO_DRIVER: dummy }
       - run: cpack -C Release
