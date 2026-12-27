@@ -1,9 +1,14 @@
 #include "engine/string.h"
 
 #include <algorithm>
+#include <cerrno>
 #include <charconv>
+#include <cstdlib>
 #include <cstring>
 #include <new>
+#ifdef __APPLE__
+#include <xlocale.h>
+#endif
 
 #include "engine/hashing.h"
 #include "engine/object.h"  // zaehlt die Verweise in Variant; ohne sie bindet der Mac nicht
@@ -316,16 +321,64 @@ bool String::is_valid_int() const {
     return !text.empty() && std::all_of(text.begin(), text.end(), [](char32_t c) { return c >= '0' && c <= '9'; });
 }
 
+namespace {
+
+// Liest die Kommazahl am Anfang des Textes, unabhaengig von der Landessprache; liefert, wie viele Zeichen dazugehoeren (0: keine Zahl
+// oder zu gross).
+std::size_t parse_float(std::string_view text, double& value) {
+    std::size_t end = 0, digits = 0;
+    const auto skip_digits = [&] {
+        for (; end < text.size() && text[end] >= '0' && text[end] <= '9'; ++end)
+            ++digits;
+    };
+    end += !text.empty() && text[0] == '-';
+    skip_digits();
+    if (end < text.size() && text[end] == '.') {
+        ++end;
+        skip_digits();
+    }
+    if (digits == 0)
+        return 0;
+    if (const std::size_t before = end; end < text.size() && (text[end] == 'e' || text[end] == 'E')) {
+        ++end;
+        end += end < text.size() && (text[end] == '-' || text[end] == '+');
+        digits = 0;
+        skip_digits();
+        if (digits == 0)
+            end = before;
+    }
+#if defined(__APPLE__) || defined(DDD_STRTOD)
+    // `std::from_chars` fuer Kommazahlen gibt es dort erst ab macOS 26
+    const std::string number(text.substr(0, end));
+    errno = 0;
+#ifdef __APPLE__
+    const double read = strtod_l(number.c_str(), nullptr, nullptr);
+#else
+    const double read = std::strtod(number.c_str(), nullptr);
+#endif
+    if (errno == ERANGE)
+        return 0;
+    value = read;
+#else
+    double read = 0;
+    if (std::from_chars(text.data(), text.data() + end, read).ec != std::errc())
+        return 0;
+    value = read;
+#endif
+    return end;
+}
+
+} // namespace
+
 bool String::is_valid_float() const {
     const std::string text = utf8();
     std::string_view rest = text;
     if (!rest.empty() && (rest.front() == '-' || rest.front() == '+'))
         rest.remove_prefix(1);
-    if (rest.empty() || (!std::isdigit(static_cast<unsigned char>(rest.front())) && rest.front() != '.'))
+    if (rest.empty() || rest.front() == '-')
         return false;
     double value = 0;
-    const auto result = std::from_chars(rest.data(), rest.data() + rest.size(), value);
-    return result.ec == std::errc() && result.ptr == rest.data() + rest.size();
+    return parse_float(rest, value) == rest.size();
 }
 
 Int String::to_int() const {
@@ -343,9 +396,8 @@ Int String::to_int() const {
 
 double String::to_float() const {
     const std::string text = strip_edges().utf8();
-    const char* begin = text.data() + (!text.empty() && text[0] == '+');
     double value = 0;
-    std::from_chars(begin, text.data() + text.size(), value);
+    parse_float(std::string_view(text).substr(!text.empty() && text[0] == '+'), value);
     return value;
 }
 

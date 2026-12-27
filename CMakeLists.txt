@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.25)
 if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
     set(CMAKE_BUILD_TYPE Release CACHE STRING "" FORCE)
 endif()
-# Aelteste unterstuetzte Fassung von macOS; sonst liefe das Programm nur auf der des Baurechners. Vor 13.3 fehlt std::to_chars fuer Kommazahlen
+# Aelteste unterstuetzte Fassung von macOS; sonst liefe das Programm nur auf der des Baurechners
 if(NOT DEFINED CMAKE_OSX_DEPLOYMENT_TARGET)
     set(CMAKE_OSX_DEPLOYMENT_TARGET 13.3 CACHE STRING "")
 endif()
